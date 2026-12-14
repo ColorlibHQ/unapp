@@ -1,0 +1,24 @@
+/* Search with the button inside: core strips the field's outline and draws the
+   box on the wrapper, so the ring goes on the wrapper. Inside that white box
+   the button's ring is back on a light ground, so it returns to primary. */
+.wp-block-search__button-inside .wp-block-search__inside-wrapper:has(> .wp-block-search__input:focus-visible) {
+	outline: 2px solid var(--wp--preset--color--primary);
+	outline-offset: 2px;
+}
+
+:where(.is-style-section-dark, .is-style-section-gradient, .wp-block-cover, [class*="-gradient-background"],
+	.has-primary-background-color, .has-secondary-background-color, .has-accent-background-color,
+	.has-contrast-background-color, .has-dark-background-color)
+	.wp-block-search__button-inside .wp-block-search__inside-wrapper:has(> .wp-block-search__input:focus-visible) {
+	outline-color: currentColor;
+}
+
+.wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__button:focus-visible {
+	outline-color: var(--wp--preset--color--primary);
+}
+
+/* Search with the button inside draws the box on its wrapper, which core
+   paints white. */
+.wp-block-search__button-inside .wp-block-search__inside-wrapper {
+	background-color: var(--wp--preset--color--base);
+}

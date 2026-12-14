@@ -1,0 +1,24 @@
+/* ==========================================================================
+   Pattern utilities
+   Small helpers used by patterns that theme.json cannot express. Each is a
+   plain class set on the block, so block markup stays valid.
+   ========================================================================== */
+
+/* Social links: core paints each service its brand colour in the logos-only
+   style at the same specificity as the block's own colour class, so the winner
+   depends on stylesheet order. Make the chosen palette colour win outright. */
+.wp-block-social-links.is-style-logos-only .wp-social-link.has-base-color.has-base-color {
+	color: var(--wp--preset--color--base);
+}
+
+.wp-block-social-links.is-style-logos-only .wp-social-link.has-muted-color.has-muted-color {
+	color: var(--wp--preset--color--muted);
+}
+
+.wp-block-social-links.is-style-logos-only .wp-social-link.has-contrast-color.has-contrast-color {
+	color: var(--wp--preset--color--contrast);
+}
+
+.wp-block-social-links.is-style-logos-only .wp-social-link.has-primary-color.has-primary-color {
+	color: var(--wp--preset--color--primary);
+}

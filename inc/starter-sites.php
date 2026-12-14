@@ -42,6 +42,7 @@ function unapp_get_starter_sites() {
 			'type'     => 'typography-1-product',
 			'swatches' => array( '#5468d8', '#4aca85' ),
 			'home'     => 'unapp/demo-saas',
+			'footer'   => 'unapp/footer',
 			'thumb'    => 'saas',
 			'pages'    => array(
 				'features' => array(

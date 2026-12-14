@@ -47,7 +47,26 @@ try {
 		}
 		$registry->register( $data['slug'], array( 'title' => $data['title'], 'content' => $content ) );
 	}
+	require $root . '/.dev/tests/performance.php';
+	// Older SaaS imports could inherit the file without a saved footer part.
+	$footer_choice = static function ( $version, $slug ) use ( $root ) {
+		$setup = static function () use ( $version ) { return $version ? array( 'home' => 2, 'version' => $version ) : array(); };
+		$active = static function () use ( $slug ) { return $slug ? array( 'slug' => $slug ) : array(); };
+		add_filter( 'pre_option_' . UNAPP_SETUP_OPTION, $setup );
+		add_filter( 'pre_option_' . UNAPP_STARTER_OPTION, $active );
+		ob_start();
+		include $root . '/patterns/hidden-default-footer.php';
+		$markup = trim( ob_get_clean() );
+		remove_filter( 'pre_option_' . UNAPP_SETUP_OPTION, $setup );
+		remove_filter( 'pre_option_' . UNAPP_STARTER_OPTION, $active );
+		return parse_blocks( $markup )[0]['attrs']['slug'] ?? '';
+	};
+	$expect( 'unapp/footer' === $footer_choice( '2.6.0', 'saas' ), 'old SaaS import retains full footer' );
+	$expect( 'unapp/footer' === $footer_choice( '2.6.0', '' ), 'old automatic setup retains full footer' );
+	$expect( 'unapp/footer-bar' === $footer_choice( '', '' ), 'no setup uses compact footer' );
+	$expect( 'unapp/footer-bar' === $footer_choice( UNAPP_VERSION, '' ), 'new automatic setup uses compact footer' );
 	$sites = unapp_get_starter_sites();
+	$expect( 'unapp/footer' === $sites['saas']['footer'], 'new SaaS imports explicitly select full footer' );
 	foreach ( $sites as $slug => $site ) {
 		$result = unapp_prepare_starter( $site );
 		$expect( 'shop' === $slug ? is_wp_error( $result ) && 'unapp_missing_requirement' === $result->get_error_code() : is_array( $result ), "preflight: $slug " . ( is_wp_error( $result ) ? $result->get_error_message() : '' ) );

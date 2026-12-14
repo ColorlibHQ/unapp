@@ -1,0 +1,135 @@
+/* Even grids. WP's grid layout keeps a fixed column count at every width, which
+   strands the last item on its own row on smaller screens. These classes step
+   the columns down through counts that always divide the item count evenly. */
+.wp-block-group.unapp-grid-4 {
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.wp-block-group.unapp-grid-3 {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 1000px) {
+	.wp-block-group.unapp-grid-4,
+	.wp-block-group.unapp-grid-3 {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	/* An odd number of items cannot pair up without stranding the last one, so
+	   those grids stay three across until they can go straight to one. */
+	.wp-block-group.unapp-grid-3:has(> :last-child:nth-child(odd)) {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 739px) {
+	.wp-block-group.unapp-grid-3:has(> :last-child:nth-child(odd)) {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+@media (max-width: 560px) {
+	.wp-block-group.unapp-grid-4,
+	.wp-block-group.unapp-grid-3 {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+/* Logo cloud: an even grid so no logo is left stranded on its own row —
+   six across, then three, then two. */
+.wp-block-group.unapp-logo-cloud {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	align-items: center;
+	justify-items: center;
+}
+
+@media (max-width: 900px) {
+	.wp-block-group.unapp-logo-cloud {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 480px) {
+	.wp-block-group.unapp-logo-cloud {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+.unapp-logo-cloud img {
+	max-width: 100%;
+}
+
+/* Logo cloud: quiet, monochrome marks that pick up the palette on hover. */
+.unapp-logo-cloud img {
+	opacity: 0.55;
+	filter: grayscale(1);
+	transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+.unapp-logo-cloud:hover img {
+	opacity: 0.75;
+}
+
+/* Composition patterns
+   ------------------------------------------------------------------------
+   Behaviour the block editor cannot express: a sticky explanation column, a
+   logo marquee, and the monthly/yearly price switch. All three degrade to a
+   sensible static layout with no JavaScript and no motion. */
+
+.unapp-sticky {
+	position: sticky;
+	top: var(--wp--preset--spacing--50);
+}
+
+@media (max-width: 781px) {
+	.unapp-sticky {
+		position: static;
+	}
+}
+
+.unapp-marquee {
+	overflow: hidden;
+	mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+	-webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.unapp-marquee__track {
+	width: max-content;
+	animation: unapp-marquee 46s linear infinite;
+}
+
+.unapp-marquee__track figure {
+	margin: 0;
+	flex: 0 0 auto;
+	opacity: 0.55;
+	filter: grayscale(1);
+}
+
+/* Pause for a pointer and for the keyboard alike: a logo that is a link must
+   hold still while it has focus. */
+.unapp-marquee:hover .unapp-marquee__track,
+.unapp-marquee:focus-within .unapp-marquee__track {
+	animation-play-state: paused;
+}
+
+@keyframes unapp-marquee {
+	from { transform: translateX(0); }
+	to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.unapp-marquee__track {
+		animation: none;
+		flex-wrap: wrap;
+		justify-content: center;
+		width: auto;
+	}
+}
+
+/* Native Grid controls own the desktop count; the theme only stacks on phones. */
+@media (max-width: 739px) {
+	.wp-block-group.unapp-section-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}

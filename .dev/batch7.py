@@ -170,3 +170,14 @@ for slug, title, inside, desc in (
     write_pattern(slug, title=title, cats="unapp, footer", keywords="footer, branding, navigation, template part",
                   desc=desc, body=body, block_types="core/template-part/footer")
 print("native header and footer presets written")
+
+# An older SaaS import could inherit parts/footer.html without a saved part.
+# Resolve that case without writing to the database or changing the bar preset.
+write_pattern("hidden-default-footer", title="Footer", cats="footer", keywords="footer", inserter=False,
+              desc="Site footer.", php_prelude="""$unapp_setup         = get_option( 'unapp_front_page_setup', array() );
+$unapp_site          = get_option( 'unapp_active_starter', array() );
+$unapp_legacy_footer = ! empty( $unapp_setup['home'] )
+	&& 'saas' === ( $unapp_site['slug'] ?? 'saas' )
+	&& version_compare( $unapp_setup['version'] ?? '0', '2.6.1-rc.1', '<' );""",
+              body="<?php if ( $unapp_legacy_footer ) : ?>\n" + pattern_ref("unapp/footer")
+                   + "\n<?php else : ?>\n" + pattern_ref("unapp/footer-bar") + "\n<?php endif; ?>")

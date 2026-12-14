@@ -1,0 +1,40 @@
+/* Query pagination reads as one control group. */
+.wp-block-query-pagination {
+	gap: 0.4rem;
+}
+
+.wp-block-query-pagination-numbers {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.4rem;
+}
+
+.wp-block-query-pagination :is(.page-numbers, .wp-block-query-pagination-previous, .wp-block-query-pagination-next) {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 2.5em;
+	padding: 0.45em 0.85em;
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: 999px;
+	text-decoration: none;
+	line-height: 1;
+}
+
+.wp-block-query-pagination .page-numbers.dots {
+	min-width: 0;
+	padding-inline: 0.35em;
+	border-color: transparent;
+}
+
+.wp-block-query-pagination .page-numbers.current {
+	background-color: var(--wp--preset--color--primary);
+	border-color: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--base);
+}
+
+.wp-block-query-pagination :is(a.page-numbers, a.wp-block-query-pagination-previous, a.wp-block-query-pagination-next):hover {
+	background-color: var(--wp--preset--color--surface);
+	border-color: var(--wp--preset--color--muted);
+}

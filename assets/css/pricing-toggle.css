@@ -1,0 +1,24 @@
+/* Price switch: monthly is what renders without JavaScript. */
+.unapp-price__yearly {
+	display: none;
+}
+
+.unapp-period__to-monthly {
+	display: none;
+}
+
+[data-unapp-period="yearly"] .unapp-price__yearly {
+	display: inline;
+}
+
+[data-unapp-period="yearly"] .unapp-price__monthly {
+	display: none;
+}
+
+[data-unapp-period="yearly"] .unapp-period__to-yearly {
+	display: none;
+}
+
+[data-unapp-period="yearly"] .unapp-period__to-monthly {
+	display: inline;
+}

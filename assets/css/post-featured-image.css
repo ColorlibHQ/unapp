@@ -1,0 +1,14 @@
+/* Post card thumbnails: clip and gently zoom on hover. */
+.wp-block-post-featured-image {
+	overflow: hidden;
+}
+
+.wp-block-post-featured-image img {
+	transition: transform 0.4s ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.wp-block-post:hover .wp-block-post-featured-image img {
+		transform: scale(1.03);
+	}
+}

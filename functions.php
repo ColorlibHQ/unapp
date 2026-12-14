@@ -50,10 +50,11 @@ add_action( 'after_setup_theme', 'unapp_setup' );
  *
  * Always the parent's style.css. get_stylesheet_uri() points at the child
  * theme's file when one is active, which silently dropped the parent's rules
- * (header, alignment, query cards, the price toggle) from every child theme.
+ * (header, alignment and query cards) from every child theme.
  * A child's own style.css is added after it, so its rules still win.
  */
 function unapp_enqueue_styles() {
+	// Keep the shared sheet cacheable across pages and the initial HTML small.
 	wp_enqueue_style( 'unapp-style', get_parent_theme_file_uri( 'style.css' ), array(), UNAPP_VERSION );
 
 	if ( is_child_theme() ) {
@@ -66,6 +67,53 @@ function unapp_enqueue_styles() {
 	}
 }
 add_action( 'wp_enqueue_scripts', 'unapp_enqueue_styles' );
+
+/**
+ * Prioritize only the bundled Latin face used by the default heading preset.
+ * Site Editor overrides, typography variations and child themes own their fonts.
+ */
+function unapp_preload_heading( $resources ) {
+	if ( is_admin() || is_child_theme() || ! is_array( $resources ) ) {
+		return $resources;
+	}
+
+	$heading = wp_get_global_styles( array( 'elements', 'heading', 'typography' ) );
+	if ( '600' !== (string) ( $heading['fontWeight'] ?? '' ) || 'var(--wp--preset--font-family--heading)' !== ( $heading['fontFamily'] ?? '' ) ) {
+		return $resources;
+	}
+
+	// Read the current preview's settings, including any late theme.json filters.
+	$settings = WP_Theme_JSON_Resolver::get_merged_data()->get_settings();
+	$families = $settings['typography']['fontFamilies'] ?? array();
+	$face     = 'assets/fonts/poppins/poppins-600-latin.woff2';
+	$found    = false;
+	foreach ( $families['custom'] ?? array() as $family ) {
+		if ( 'heading' === ( $family['slug'] ?? '' ) ) {
+			return $resources;
+		}
+	}
+	foreach ( $families['theme'] ?? array() as $family ) {
+		if ( 'heading' === ( $family['slug'] ?? '' ) ) {
+			foreach ( $family['fontFace'] ?? array() as $font ) {
+				if ( in_array( 'file:./' . $face, (array) ( $font['src'] ?? array() ), true ) ) {
+					$found = true;
+					break 2;
+				}
+			}
+		}
+	}
+	if ( ! $found ) {
+		return $resources;
+	}
+	$resources[] = array(
+		'href'        => get_parent_theme_file_uri( $face ),
+		'as'          => 'font',
+		'type'        => 'font/woff2',
+		'crossorigin' => 'anonymous',
+	);
+	return $resources;
+}
+add_filter( 'wp_preload_resources', 'unapp_preload_heading' );
 
 /**
  * WooCommerce compatibility styles, loaded only when WooCommerce is active.
@@ -87,8 +135,8 @@ add_action( 'wp_enqueue_scripts', 'unapp_woocommerce_styles', 20 );
 /**
  * Register block styles and their per-block stylesheets.
  *
- * Styles registered with wp_enqueue_block_style() are only loaded (and inlined,
- * because a `path` is given) on pages that actually render that block.
+ * Styles registered with wp_enqueue_block_style() are loaded on demand
+ * and eligible for inlining within WordPress's stylesheet budget.
  */
 function unapp_block_styles() {
 	$styles = array(
@@ -147,6 +195,33 @@ function unapp_block_styles() {
 		),
 	);
 
+	// These core blocks need CSS but have no extra style variations.
+	foreach ( array( 'post-featured-image', 'accordion', 'social-links', 'gallery', 'post-template', 'query-pagination', 'search' ) as $name ) {
+		$styles[ 'core/' . $name ] = array(
+			'stylesheet' => $name,
+			'variations' => array(),
+		);
+	}
+
+	$classes = array(
+		'core/group'     => array(
+			'unapp-grid-3'           => 'pattern-layouts',
+			'unapp-grid-4'           => 'pattern-layouts',
+			'unapp-section-grid'     => 'pattern-layouts',
+			'unapp-logo-cloud'       => 'pattern-layouts',
+			'unapp-marquee'          => 'pattern-layouts',
+			'unapp-marquee__track'   => 'pattern-layouts',
+			'unapp-sticky'           => 'pattern-layouts',
+			'unapp-starter-hero'     => 'starter',
+			'unapp-business-profile' => 'starter',
+			'unapp-form-slot'        => 'starter',
+		),
+		'core/columns'   => array( 'unapp-client-row' => 'starter', 'unapp-hours-row' => 'starter' ),
+		'core/buttons'   => array( 'unapp-starter-actions' => 'starter' ),
+		'core/button'    => array( 'unapp-period' => 'pricing-toggle' ),
+		'core/paragraph' => array( 'unapp-price' => 'pricing-toggle' ),
+	);
+
 	foreach ( $styles as $block => $config ) {
 		foreach ( $config['variations'] as $name => $label ) {
 			register_block_style(
@@ -156,6 +231,14 @@ function unapp_block_styles() {
 					'label' => $label,
 				)
 			);
+		}
+
+		// The other variations need no CSS until their class is present.
+		if ( $config['variations'] && 'core/columns' !== $block ) {
+			foreach ( array_keys( $config['variations'] ) as $name ) {
+				$classes[ $block ][ 'is-style-' . $name ] = $config['stylesheet'];
+			}
+			continue;
 		}
 
 		$handle = 'unapp-' . $config['stylesheet'];
@@ -169,8 +252,43 @@ function unapp_block_styles() {
 			)
 		);
 	}
+
+	// Make every style available when a user inserts a block in the editor.
+	$editor_files = array();
+	foreach ( $classes as $block => $map ) {
+		$editor_files = array_merge( $editor_files, array_values( $map ) );
+		add_filter(
+			'render_block_' . $block,
+			static function ( $html, $parsed ) use ( $map ) {
+				$classes = $parsed['attrs']['className'] ?? '';
+				if ( '' === $html || ! is_string( $classes ) || '' === $classes ) {
+					return $html;
+				}
+				foreach ( preg_split( '/\s+/', $classes ) as $class ) {
+					if ( ! isset( $map[ $class ] ) ) {
+						continue;
+					}
+					$file   = 'assets/css/' . $map[ $class ] . '.css';
+					$handle = 'unapp-' . $map[ $class ];
+					if ( wp_style_is( $handle ) ) {
+						continue;
+					}
+					wp_enqueue_style( $handle, get_theme_file_uri( $file ), array(), UNAPP_VERSION );
+					wp_style_add_data( $handle, 'path', get_theme_file_path( $file ) );
+				}
+				return $html;
+			},
+			10,
+			2
+		);
+	}
+	foreach ( array_unique( $editor_files ) as $file ) {
+		add_editor_style( 'assets/css/' . $file . '.css' );
+	}
 }
 add_action( 'init', 'unapp_block_styles' );
+
+require get_parent_theme_file_path( 'inc/navigation.php' );
 
 /**
  * Register pattern categories used by the theme's patterns.
@@ -395,6 +513,75 @@ function unapp_skip_unsupported_blocks( $block_content, $block ) {
 add_filter( 'render_block', 'unapp_skip_unsupported_blocks', 10, 2 );
 
 /**
+ * Pass layout hints down one grid card or column at render time. Moving the
+ * photo in the editor changes the hint without changing saved image markup.
+ */
+function unapp_photo_layout( $block, $source, $parent ) {
+	if ( ! $parent ) {
+		return $block;
+	}
+	$type = $block['blockName'] ?? '';
+	if ( 'core/group' === $type && 'core/group' === $parent->name ) {
+		$classes = $parent->attributes['className'] ?? '';
+		if ( is_string( $classes ) && preg_match( '/(?:^|\s)unapp-grid-([34])(?:\s|$)/', $classes, $match ) ) {
+			$block['unapp_grid'] = (int) $match[1];
+		}
+	} elseif ( 'core/image' === $type ) {
+		if ( 'core/column' === $parent->name ) {
+			$width = $parent->attributes['width'] ?? '';
+			if ( is_string( $width ) && preg_match( '/^\d{1,2}(?:\.\d+)?%$/', $width ) ) {
+				$block['unapp_column'] = (int) ceil( (float) $width );
+			}
+		} elseif ( ! empty( $parent->parsed_block['unapp_grid'] ) ) {
+			$block['unapp_grid'] = $parent->parsed_block['unapp_grid'];
+		}
+	}
+	return $block;
+}
+add_filter( 'render_block_data', 'unapp_photo_layout', 10, 3 );
+
+/**
+ * Offer smaller copies of the bundled photos. Keep the original URL for
+ * browsers without srcset and leave user uploads and CDN rewrites alone.
+ */
+function unapp_photo_sources( $tags, $relative, $base, $block ) {
+	static $column_sizes = array();
+
+	if ( null !== $tags->get_attribute( 'srcset' ) || null !== $tags->get_attribute( 'sizes' )
+		|| ! preg_match( '#^assets/images/showcase/([a-z0-9-]+)\.webp$#D', $relative, $match ) ) {
+		return;
+	}
+	$sources = array();
+	foreach ( array( 480, 800 ) as $width ) {
+		$file = 'assets/images/showcase/sizes/' . $match[1] . '-' . $width . '.webp';
+		if ( is_readable( get_parent_theme_file_path( $file ) ) ) {
+			$sources[] = $base . $file . ' ' . $width . 'w';
+		}
+	}
+	if ( ! $sources ) {
+		return;
+	}
+	$sources[] = $base . $relative . ' 1200w';
+	$column    = (int) ( $block['unapp_column'] ?? 0 );
+	$grid      = (int) ( $block['unapp_grid'] ?? 0 );
+	$sizes     = '(max-width: 1200px) 100vw, 1200px';
+	if ( 3 === $grid || 4 === $grid ) {
+		// Match pattern-layouts.css, including the single-column odd grid.
+		$sizes = sprintf( '(max-width: %dpx) calc(100vw - 3rem), (max-width: 1000px) 50vw, (max-width: 1280px) %dvw, %dpx', 3 === $grid ? 739 : 560, ceil( 100 / $grid ), 1200 / $grid );
+		// Reuse a larger hero candidate when its photo appears again in a gallery.
+		$sizes = $column_sizes[ $relative ] ?? $sizes;
+	} elseif ( $column > 0 && $column <= 100 ) {
+		// Native Columns stack at 781px. Allow for the standard page gutters.
+		$sizes = sprintf( '(max-width: 781px) calc(100vw - 3rem), (max-width: 1280px) %dvw, %dpx', $column, 12 * $column );
+		if ( $column >= 45 ) {
+			$column_sizes[ $relative ] = $sizes;
+		}
+	}
+	$tags->set_attribute( 'srcset', implode( ', ', $sources ) );
+	$tags->set_attribute( 'sizes', $sizes );
+}
+
+/**
  * Give the theme's own images width and height attributes when they render.
  *
  * core/image's save() never writes them, so a pattern cannot carry them (the
@@ -405,9 +592,10 @@ add_filter( 'render_block', 'unapp_skip_unsupported_blocks', 10, 2 );
  * file itself, for images served from this theme's assets/images only.
  *
  * @param string $block_content Rendered block HTML.
+ * @param array  $block         Parsed image block.
  * @return string
  */
-function unapp_theme_image_size( $block_content ) {
+function unapp_theme_image_size( $block_content, $block = array() ) {
 	if ( false === strpos( $block_content, '/assets/images/' ) ) {
 		return $block_content;
 	}
@@ -425,6 +613,9 @@ function unapp_theme_image_size( $block_content ) {
 		}
 
 		$relative = substr( strtok( $src, '?' ), strlen( $base ) );
+		if ( false !== strpos( $relative, '..' ) || false !== strpos( $relative, '\\' ) ) {
+			continue;
+		}
 
 		if ( ! array_key_exists( $relative, $sizes ) ) {
 			$file              = get_parent_theme_file_path( $relative );
@@ -450,6 +641,10 @@ function unapp_theme_image_size( $block_content ) {
 			continue;
 		}
 
+		if ( 1200.0 === $size[0] && 900.0 === $size[1] && $src === $base . $relative && 'core/image' === ( $block['blockName'] ?? '' ) ) {
+			unapp_photo_sources( $tags, $relative, $base, $block );
+		}
+
 		// Logo rows set only a height; scale the width attribute to match it, or
 		// the browser would stretch the logo to the file's full width.
 		$style = (string) $tags->get_attribute( 'style' );
@@ -463,7 +658,7 @@ function unapp_theme_image_size( $block_content ) {
 
 	return $tags->get_updated_html();
 }
-add_filter( 'render_block_core/image', 'unapp_theme_image_size' );
+add_filter( 'render_block_core/image', 'unapp_theme_image_size', 10, 2 );
 add_filter( 'render_block_core/cover', 'unapp_theme_image_size' );
 
 /**

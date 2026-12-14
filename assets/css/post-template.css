@@ -1,0 +1,25 @@
+/* ==========================================================================
+   Post grids (Query Loop)
+   Cards in a row share one height, so meta, titles and "Read more" line up
+   whether or not a post has a featured image.
+   ========================================================================== */
+.wp-block-post-template.is-layout-grid > li {
+	display: flex;
+}
+
+.wp-block-post-template.is-layout-grid > li > .wp-block-group {
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+}
+
+.wp-block-post-template.is-layout-grid .wp-block-post-excerpt {
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+}
+
+.wp-block-post-template.is-layout-grid .wp-block-post-excerpt__more-text {
+	margin-top: auto;
+	padding-top: 0.75em;
+}

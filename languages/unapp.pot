@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Unapp 2.6.0\n"
+"Project-Id-Version: Unapp 2.6.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/unapp\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-28T08:51:53+00:00\n"
+"POT-Creation-Date: 2026-12-14T17:29:43+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: unapp\n"
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the theme
 #: style.css
-msgid "Unapp is a lightweight, block-based WordPress theme with thirteen one-click starter sites — SaaS, portfolio, church, blog, fitness, restaurant, agency, shop, property, practice, courses, events and finance. Built for the Site Editor with 140+ section patterns, twelve colour palettes and five typography presets you can mix, seven section styles and eleven block styles. WooCommerce templates included. Self-hosted variable fonts, no page-builder framework, no jQuery, no icon fonts."
+msgid "Unapp is a free WordPress block theme with 19 starter sites and 232 section patterns. Preview your logo, colors and content before applying a starter, then customize your site in the WordPress Site Editor. Includes WooCommerce templates, locally hosted fonts, 12 color palettes and five typography presets. No page builder required."
 msgstr ""
 
 #. Author of the theme
@@ -39,324 +39,324 @@ msgstr ""
 msgid "https://colorlib.com"
 msgstr ""
 
-#: functions.php:98
+#: functions.php:146
 msgctxt "Block style label"
 msgid "Checklist"
 msgstr ""
 
-#: functions.php:99
+#: functions.php:147
 msgctxt "Block style label"
 msgid "Dashed"
 msgstr ""
 
-#: functions.php:100
+#: functions.php:148
 msgctxt "Block style label"
 msgid "Numbered steps"
 msgstr ""
 
-#: functions.php:101
+#: functions.php:149
 msgctxt "Block style label"
 msgid "Two columns"
 msgstr ""
 
-#: functions.php:107
+#: functions.php:155
 msgctxt "Block style label"
 msgid "Device frame"
 msgstr ""
 
-#: functions.php:108
+#: functions.php:156
 msgctxt "Block style label"
 msgid "Browser frame"
 msgstr ""
 
-#: functions.php:109
+#: functions.php:157
 msgctxt "Block style label"
 msgid "Framed"
 msgstr ""
 
-#: functions.php:115
+#: functions.php:163
 msgctxt "Block style label"
 msgid "Testimonial card"
 msgstr ""
 
-#: functions.php:121
+#: functions.php:169
 msgctxt "Block style label"
 msgid "FAQ card"
 msgstr ""
 
-#: functions.php:127
+#: functions.php:175
 msgctxt "Block style label"
 msgid "Comparison"
 msgstr ""
 
-#: functions.php:133
+#: functions.php:181
 msgctxt "Block style label"
 msgid "Gradient line"
 msgstr ""
 
-#: functions.php:139
+#: functions.php:187
 msgctxt "Block style label"
 msgid "Text link with arrow"
 msgstr ""
 
-#: functions.php:145
+#: functions.php:193
 msgctxt "Block style label"
 msgid "Divided"
 msgstr ""
 
-#: functions.php:184
+#: functions.php:302
 msgctxt "Block pattern category"
 msgid "Unapp"
 msgstr ""
 
-#: functions.php:185
+#: functions.php:303
 msgid "Every Unapp section: heroes, features, pricing, social proof, company and calls to action."
 msgstr ""
 
-#: functions.php:188
+#: functions.php:306
 msgctxt "Block pattern category"
 msgid "Unapp: Heroes"
 msgstr ""
 
-#: functions.php:189
+#: functions.php:307
 msgid "Opening sections for a landing page."
 msgstr ""
 
-#: functions.php:192
+#: functions.php:310
 msgctxt "Block pattern category"
 msgid "Unapp: Features"
 msgstr ""
 
-#: functions.php:193
+#: functions.php:311
 msgid "Ways to explain what the product does."
 msgstr ""
 
-#: functions.php:196
+#: functions.php:314
 msgctxt "Block pattern category"
 msgid "Unapp: Social proof"
 msgstr ""
 
-#: functions.php:197
+#: functions.php:315
 msgid "Testimonials, logos, ratings and customer stories."
 msgstr ""
 
-#: functions.php:200
+#: functions.php:318
 msgctxt "Block pattern category"
 msgid "Unapp: Pricing"
 msgstr ""
 
-#: functions.php:201
+#: functions.php:319
 msgid "Plan tables and comparisons."
 msgstr ""
 
-#: functions.php:204
+#: functions.php:322
 msgctxt "Block pattern category"
 msgid "Unapp: Calls to action"
 msgstr ""
 
-#: functions.php:205
+#: functions.php:323
 msgid "Conversion sections: sign-up bands, newsletters and app downloads."
 msgstr ""
 
-#: functions.php:208
+#: functions.php:326
 msgctxt "Block pattern category"
 msgid "Unapp: Content & blog"
 msgstr ""
 
-#: functions.php:209
+#: functions.php:327
 msgid "Post loops, author boxes, changelogs and documentation."
 msgstr ""
 
-#: functions.php:212
+#: functions.php:330
 msgctxt "Block pattern category"
 msgid "Unapp: Company"
 msgstr ""
 
-#: functions.php:213
+#: functions.php:331
 msgid "About, team, values, careers, offices and press."
 msgstr ""
 
-#: functions.php:216
+#: functions.php:334
 msgctxt "Block pattern category"
 msgid "Unapp: Utility"
 msgstr ""
 
-#: functions.php:217
+#: functions.php:335
 msgid "Contact, FAQ, legal and help-centre sections."
 msgstr ""
 
-#: functions.php:220
+#: functions.php:338
 msgctxt "Block pattern category"
 msgid "Unapp: Portfolio"
 msgstr ""
 
-#: functions.php:221
+#: functions.php:339
 msgid "Sections for designers, studios and freelancers: work grids, rates and process."
 msgstr ""
 
-#: functions.php:224
+#: functions.php:342
 msgctxt "Block pattern category"
 msgid "Unapp: Church"
 msgstr ""
 
-#: functions.php:225
+#: functions.php:343
 msgid "Sections for a church site: service times, ministries, staff, giving and first-visit answers."
 msgstr ""
 
-#: functions.php:228
+#: functions.php:346
 msgctxt "Block pattern category"
 msgid "Unapp: Fitness"
 msgstr ""
 
-#: functions.php:229
+#: functions.php:347
 msgid "Sections for gyms and studios: timetables, coaches, memberships and member stories."
 msgstr ""
 
-#: functions.php:232
+#: functions.php:350
 msgctxt "Block pattern category"
 msgid "Unapp: Finance"
 msgstr ""
 
-#: functions.php:233
+#: functions.php:351
 msgid "Sections for advisers and accountants: services, process, fees, credentials and risk warnings."
 msgstr ""
 
-#: functions.php:236
+#: functions.php:354
 msgctxt "Block pattern category"
 msgid "Unapp: Restaurant"
 msgstr ""
 
-#: functions.php:237
+#: functions.php:355
 msgid "Sections for restaurants and cafés: menus, opening hours, the kitchen and reviews."
 msgstr ""
 
-#: functions.php:240
+#: functions.php:358
 msgctxt "Block pattern category"
 msgid "Unapp: Agency"
 msgstr ""
 
-#: functions.php:241
+#: functions.php:359
 msgid "Sections for studios and agencies: capabilities, clients, engagements and enquiries."
 msgstr ""
 
-#: functions.php:244
+#: functions.php:362
 msgctxt "Block pattern category"
 msgid "Unapp: Shop"
 msgstr ""
 
-#: functions.php:245
+#: functions.php:363
 msgid "Storefront sections for WooCommerce: featured products, promises, the workshop and delivery answers."
 msgstr ""
 
-#: functions.php:248
+#: functions.php:366
 msgctxt "Block pattern category"
 msgid "Unapp: Property"
 msgstr ""
 
-#: functions.php:249
+#: functions.php:367
 msgid "Sections for estate agents: listings, published fees and valuation enquiries."
 msgstr ""
 
-#: functions.php:252
+#: functions.php:370
 msgctxt "Block pattern category"
 msgid "Unapp: Practice"
 msgstr ""
 
-#: functions.php:253
+#: functions.php:371
 msgid "Sections for clinics and practices: treatments, clinicians, patient questions and opening hours."
 msgstr ""
 
-#: functions.php:256
+#: functions.php:374
 msgctxt "Block pattern category"
 msgid "Unapp: Courses"
 msgstr ""
 
-#: functions.php:257
+#: functions.php:375
 msgid "Sections for course providers: timetables, tutors and booking answers."
 msgstr ""
 
-#: functions.php:260
+#: functions.php:378
 msgctxt "Block pattern category"
 msgid "Unapp: Events"
 msgstr ""
 
-#: functions.php:261
+#: functions.php:379
 msgid "Sections for conferences and events: programmes, speakers, tickets and venue details."
 msgstr ""
 
-#: functions.php:264
+#: functions.php:382
 msgctxt "Block pattern category"
 msgid "Unapp: Home Services"
 msgstr ""
 
-#: functions.php:265
+#: functions.php:383
 msgid "Repairs, maintenance, service areas and quote enquiries."
 msgstr ""
 
-#: functions.php:268
+#: functions.php:386
 msgctxt "Block pattern category"
 msgid "Unapp: Coach & Consultant"
 msgstr ""
 
-#: functions.php:269
+#: functions.php:387
 msgid "Coaching services, practical consulting and discovery-call enquiries."
 msgstr ""
 
-#: functions.php:272
+#: functions.php:390
 msgctxt "Block pattern category"
 msgid "Unapp: Photographer"
 msgstr ""
 
-#: functions.php:273
+#: functions.php:391
 msgid "Image-led work, commissions, the approach and photography enquiries."
 msgstr ""
 
-#: functions.php:276
+#: functions.php:394
 msgctxt "Block pattern category"
 msgid "Unapp: Nonprofit"
 msgstr ""
 
-#: functions.php:277
+#: functions.php:395
 msgid "Community programmes, volunteering, openness and ways to support."
 msgstr ""
 
-#: functions.php:280
+#: functions.php:398
 msgctxt "Block pattern category"
 msgid "Unapp: Cleaning"
 msgstr ""
 
-#: functions.php:281
+#: functions.php:399
 msgid "Home and workplace cleaning, checklists and quote requests."
 msgstr ""
 
-#: functions.php:284
+#: functions.php:402
 msgctxt "Block pattern category"
 msgid "Unapp: Salon & Barber"
 msgstr ""
 
-#: functions.php:285
+#: functions.php:403
 msgid "Hair services, visit information and appointment requests."
 msgstr ""
 
-#: functions.php:288
+#: functions.php:406
 msgctxt "Block pattern category"
 msgid "Unapp: Blog & magazine"
 msgstr ""
 
-#: functions.php:289
+#: functions.php:407
 msgid "Editorial furniture: mastheads, category tiles, author introductions and subscribe panels."
 msgstr ""
 
-#: functions.php:292
+#: functions.php:410
 msgctxt "Block pattern category"
 msgid "Unapp: Full pages"
 msgstr ""
 
-#: functions.php:293
+#: functions.php:411
 msgid "Complete page layouts. Insert one into an empty page to start from a finished design."
 msgstr ""
 
-#: functions.php:558
+#: functions.php:753
 msgid "Yearly billing"
 msgstr ""
 
@@ -373,9 +373,9 @@ msgid "Location or address"
 msgstr ""
 
 #: inc/business-profile.php:8
-#: inc/starter-sites.php:462
-#: inc/starter-sites.php:516
-#: inc/starter-sites.php:543
+#: inc/starter-sites.php:463
+#: inc/starter-sites.php:517
+#: inc/starter-sites.php:544
 #: patterns/footer-finance.php:43
 msgid "Services"
 msgstr ""
@@ -416,14 +416,14 @@ msgstr ""
 
 #: inc/business-profile.php:199
 #: inc/personalized-preview.php:77
-#: inc/starter-sites.php:60
-#: inc/starter-sites.php:87
-#: inc/starter-sites.php:118
-#: inc/starter-sites.php:141
-#: inc/starter-sites.php:168
-#: inc/starter-sites.php:331
-#: inc/starter-sites.php:551
-#: inc/starter-sites.php:1008
+#: inc/starter-sites.php:61
+#: inc/starter-sites.php:88
+#: inc/starter-sites.php:119
+#: inc/starter-sites.php:142
+#: inc/starter-sites.php:169
+#: inc/starter-sites.php:332
+#: inc/starter-sites.php:552
+#: inc/starter-sites.php:1009
 #: patterns/footer.php:64
 msgid "Contact"
 msgstr ""
@@ -880,7 +880,7 @@ msgstr ""
 #: inc/design.php:255
 #: inc/setup-wizard.php:229
 #: inc/starter-history.php:177
-#: inc/starter-sites.php:1374
+#: inc/starter-sites.php:1375
 msgid "You are not allowed to change the site design."
 msgstr ""
 
@@ -891,15 +891,15 @@ msgstr ""
 #: inc/design.php:139
 #: inc/launch-checklist.php:50
 #: inc/launch-recommendations.php:136
-#: inc/starter-sites.php:1311
+#: inc/starter-sites.php:1312
 msgid "Header"
 msgstr ""
 
 #: inc/design.php:139
 #: inc/launch-checklist.php:50
 #: inc/launch-recommendations.php:136
-#: inc/starter-sites.php:1242
-#: inc/starter-sites.php:1244
+#: inc/starter-sites.php:1243
+#: inc/starter-sites.php:1245
 msgid "Footer"
 msgstr ""
 
@@ -983,8 +983,8 @@ msgid "Start with your branding, choose a header and footer, then refine the det
 msgstr ""
 
 #: inc/design.php:279
-#: inc/starter-sites.php:1358
 #: inc/starter-sites.php:1359
+#: inc/starter-sites.php:1360
 msgid "Starter Sites"
 msgstr ""
 
@@ -1109,20 +1109,20 @@ msgid "Email us"
 msgstr ""
 
 #: inc/finish.php:11
-#: inc/starter-sites.php:285
+#: inc/starter-sites.php:286
 #: patterns/medical-hours-h1.php:35
 #: patterns/medical-hours.php:35
 msgid "Book an appointment"
 msgstr ""
 
 #: inc/finish.php:11
-#: inc/starter-sites.php:497
+#: inc/starter-sites.php:498
 msgid "Get a quote"
 msgstr ""
 
 #: inc/finish.php:11
 #: inc/starter-finder.php:6
-#: inc/starter-sites.php:228
+#: inc/starter-sites.php:229
 msgid "Shop"
 msgstr ""
 
@@ -1174,7 +1174,7 @@ msgstr ""
 
 #: inc/finish.php:304
 #: inc/launch-checklist.php:352
-#: inc/starter-sites.php:1562
+#: inc/starter-sites.php:1563
 msgid "Choose a starter"
 msgstr ""
 
@@ -1463,7 +1463,7 @@ msgid "Home"
 msgstr ""
 
 #: inc/front-page-setup.php:147
-#: inc/starter-sites.php:861
+#: inc/starter-sites.php:862
 msgctxt "Title of the posts page created on activation"
 msgid "Blog"
 msgstr ""
@@ -1816,7 +1816,7 @@ msgid "Review suggestions (%d)"
 msgstr ""
 
 #: inc/personalized-preview.php:10
-#: inc/starter-sites.php:617
+#: inc/starter-sites.php:618
 msgid "Choose an image from your Media Library for the logo."
 msgstr ""
 
@@ -1831,7 +1831,7 @@ msgid "That starter site does not exist."
 msgstr ""
 
 #: inc/personalized-preview.php:82
-#: inc/starter-sites.php:1027
+#: inc/starter-sites.php:1028
 msgid "Blog"
 msgstr ""
 
@@ -2365,7 +2365,7 @@ msgid "No starters match. Try a broader search or clear the category."
 msgstr ""
 
 #: inc/starter-history.php:19
-#: inc/starter-sites.php:607
+#: inc/starter-sites.php:608
 msgid "Another starter is being built. Wait for it to finish before trying again."
 msgstr ""
 
@@ -2441,13 +2441,13 @@ msgid "A starter page could not be prepared."
 msgstr ""
 
 #: inc/starter-import.php:82
-#: inc/starter-sites.php:896
+#: inc/starter-sites.php:897
 msgid "The starter style could not be loaded."
 msgstr ""
 
 #: inc/starter-import.php:103
 #: inc/starter-import.php:134
-#: inc/starter-sites.php:606
+#: inc/starter-sites.php:607
 msgid "This setup was undone. Choose a starter again to create a new site."
 msgstr ""
 
@@ -2468,7 +2468,7 @@ msgid "Home"
 msgstr ""
 
 #: inc/starter-preview.php:51
-#: inc/starter-sites.php:1316
+#: inc/starter-sites.php:1317
 #: patterns/header.php:30
 msgctxt "Header call-to-action button"
 msgid "Get Premium"
@@ -2487,7 +2487,7 @@ msgid "Back to starters"
 msgstr ""
 
 #: inc/starter-preview.php:157
-#: inc/starter-sites.php:1517
+#: inc/starter-sites.php:1518
 msgid "Set up this starter"
 msgstr ""
 
@@ -2504,53 +2504,53 @@ msgctxt "Header call-to-action button"
 msgid "Explore plans"
 msgstr ""
 
-#: inc/starter-sites.php:48
+#: inc/starter-sites.php:49
 msgid "Features"
 msgstr ""
 
-#: inc/starter-sites.php:52
+#: inc/starter-sites.php:53
 msgid "Pricing"
 msgstr ""
 
-#: inc/starter-sites.php:56
-#: inc/starter-sites.php:83
-#: inc/starter-sites.php:137
-#: inc/starter-sites.php:547
+#: inc/starter-sites.php:57
+#: inc/starter-sites.php:84
+#: inc/starter-sites.php:138
+#: inc/starter-sites.php:548
 #: patterns/footer-blog.php:46
 #: patterns/footer-portfolio.php:46
 msgid "About"
 msgstr ""
 
-#: inc/starter-sites.php:66
+#: inc/starter-sites.php:67
 msgid "Portfolio"
 msgstr ""
 
-#: inc/starter-sites.php:67
+#: inc/starter-sites.php:68
 msgid "Work first: a project grid, how you run a job, rates, a client quote and what you are booking."
 msgstr ""
 
-#: inc/starter-sites.php:68
-#: inc/starter-sites.php:222
+#: inc/starter-sites.php:69
+#: inc/starter-sites.php:223
 #: patterns/footer-agency.php:47
 msgid "Start a project"
 msgstr ""
 
-#: inc/starter-sites.php:79
-#: inc/starter-sites.php:214
+#: inc/starter-sites.php:80
+#: inc/starter-sites.php:215
 #: patterns/footer-agency.php:44
 msgid "Work"
 msgstr ""
 
-#: inc/starter-sites.php:93
+#: inc/starter-sites.php:94
 msgid "Church"
 msgstr ""
 
-#: inc/starter-sites.php:94
+#: inc/starter-sites.php:95
 msgid "Service times, what to expect on a first visit, ministries, staff, events, giving and directions."
 msgstr ""
 
-#: inc/starter-sites.php:95
-#: inc/starter-sites.php:106
+#: inc/starter-sites.php:96
+#: inc/starter-sites.php:107
 #: patterns/church-cta.php:27
 #: patterns/church-story-h1.php:35
 #: patterns/church-story.php:35
@@ -2558,76 +2558,76 @@ msgstr ""
 msgid "Plan your visit"
 msgstr ""
 
-#: inc/starter-sites.php:110
+#: inc/starter-sites.php:111
 msgid "About us"
 msgstr ""
 
-#: inc/starter-sites.php:114
+#: inc/starter-sites.php:115
 #: patterns/footer-church.php:47
 msgid "Give"
 msgstr ""
 
-#: inc/starter-sites.php:124
+#: inc/starter-sites.php:125
 msgid "Blog & magazine"
 msgstr ""
 
-#: inc/starter-sites.php:125
+#: inc/starter-sites.php:126
 msgid "A masthead, a featured post, category tiles that read your real categories, and a subscribe band."
 msgstr ""
 
-#: inc/starter-sites.php:126
+#: inc/starter-sites.php:127
 #: patterns/blog-about-h1.php:45
 #: patterns/blog-about.php:45
 msgid "Subscribe"
 msgstr ""
 
-#: inc/starter-sites.php:147
+#: inc/starter-sites.php:148
 msgid "Fitness studio"
 msgstr ""
 
-#: inc/starter-sites.php:148
+#: inc/starter-sites.php:149
 msgid "A class timetable, coaches, membership prices, member stories and a free first session."
 msgstr ""
 
-#: inc/starter-sites.php:149
+#: inc/starter-sites.php:150
 #: patterns/fitness-schedule-h1.php:39
 #: patterns/fitness-schedule.php:39
 msgid "Book a class"
 msgstr ""
 
-#: inc/starter-sites.php:160
+#: inc/starter-sites.php:161
 #: patterns/footer-fitness.php:44
 msgid "Timetable"
 msgstr ""
 
-#: inc/starter-sites.php:164
+#: inc/starter-sites.php:165
 #: patterns/footer-fitness.php:45
 msgid "Memberships"
 msgstr ""
 
-#: inc/starter-sites.php:174
+#: inc/starter-sites.php:175
 msgid "Restaurant"
 msgstr ""
 
-#: inc/starter-sites.php:175
+#: inc/starter-sites.php:176
 msgid "A cover hero, the week’s menu, the kitchen, reviews, opening hours and a booking band."
 msgstr ""
 
-#: inc/starter-sites.php:176
+#: inc/starter-sites.php:177
 #: patterns/restaurant-hero.php:32
 msgid "Request a table"
 msgstr ""
 
-#: inc/starter-sites.php:187
+#: inc/starter-sites.php:188
 msgid "Menu"
 msgstr ""
 
-#: inc/starter-sites.php:191
+#: inc/starter-sites.php:192
 #: patterns/footer-restaurant.php:46
 msgid "The kitchen"
 msgstr ""
 
-#: inc/starter-sites.php:195
+#: inc/starter-sites.php:196
 #: patterns/footer-restaurant.php:45
 #: patterns/restaurant-cta.php:27
 #: patterns/restaurant-hours-h1.php:35
@@ -2635,475 +2635,475 @@ msgstr ""
 msgid "Book a table"
 msgstr ""
 
-#: inc/starter-sites.php:201
+#: inc/starter-sites.php:202
 msgid "Agency"
 msgstr ""
 
-#: inc/starter-sites.php:202
+#: inc/starter-sites.php:203
 msgid "A service-business website with a featured project, capabilities, published rates, the team and an enquiry form."
 msgstr ""
 
-#: inc/starter-sites.php:203
+#: inc/starter-sites.php:204
 #: patterns/agency-hero.php:32
 msgid "Get an estimate"
 msgstr ""
 
-#: inc/starter-sites.php:218
+#: inc/starter-sites.php:219
 msgid "Studio"
 msgstr ""
 
-#: inc/starter-sites.php:229
+#: inc/starter-sites.php:230
 msgid "A storefront: hero, newest products, the promises that matter, how it is made and delivery answers. Needs WooCommerce."
 msgstr ""
 
-#: inc/starter-sites.php:230
+#: inc/starter-sites.php:231
 #: patterns/shop-cta.php:27
 msgid "Shop everything"
 msgstr ""
 
-#: inc/starter-sites.php:242
+#: inc/starter-sites.php:243
 #: patterns/footer-shop.php:45
 msgid "How it is made"
 msgstr ""
 
-#: inc/starter-sites.php:246
+#: inc/starter-sites.php:247
 #: patterns/footer-shop.php:46
 msgid "Delivery and returns"
 msgstr ""
 
-#: inc/starter-sites.php:250
+#: inc/starter-sites.php:251
 msgid "New in"
 msgstr ""
 
-#: inc/starter-sites.php:256
+#: inc/starter-sites.php:257
 msgid "Property"
 msgstr ""
 
-#: inc/starter-sites.php:257
+#: inc/starter-sites.php:258
 msgid "An estate agency: current listings with prices on them, published fees and a valuation enquiry."
 msgstr ""
 
-#: inc/starter-sites.php:258
-#: inc/starter-sites.php:277
+#: inc/starter-sites.php:259
+#: inc/starter-sites.php:278
 #: patterns/footer-realestate.php:45
 msgid "Book a valuation"
 msgstr ""
 
-#: inc/starter-sites.php:269
+#: inc/starter-sites.php:270
 #: patterns/footer-realestate.php:43
 msgid "For sale"
 msgstr ""
 
-#: inc/starter-sites.php:273
+#: inc/starter-sites.php:274
 #: patterns/footer-finance.php:44
 #: patterns/footer-realestate.php:44
 msgid "Our fees"
 msgstr ""
 
-#: inc/starter-sites.php:283
+#: inc/starter-sites.php:284
 msgid "Practice"
 msgstr ""
 
-#: inc/starter-sites.php:284
+#: inc/starter-sites.php:285
 msgid "A clinic or dental practice: treatments in plain English, clinicians with qualifications, patient questions and opening hours."
 msgstr ""
 
-#: inc/starter-sites.php:296
+#: inc/starter-sites.php:297
 #: patterns/footer-medical.php:42
 msgid "Treatments"
 msgstr ""
 
-#: inc/starter-sites.php:300
+#: inc/starter-sites.php:301
 #: patterns/footer-finance.php:45
 #: patterns/footer-medical.php:43
 msgid "The team"
 msgstr ""
 
-#: inc/starter-sites.php:304
+#: inc/starter-sites.php:305
 msgid "Find us"
 msgstr ""
 
-#: inc/starter-sites.php:310
-#: inc/starter-sites.php:323
+#: inc/starter-sites.php:311
+#: inc/starter-sites.php:324
 msgid "Courses"
 msgstr ""
 
-#: inc/starter-sites.php:311
+#: inc/starter-sites.php:312
 msgid "A course provider: the term’s timetable with prices, the tutors who teach it and how booking works."
 msgstr ""
 
-#: inc/starter-sites.php:312
+#: inc/starter-sites.php:313
 #: patterns/education-cta.php:27
 msgid "See the courses"
 msgstr ""
 
-#: inc/starter-sites.php:327
+#: inc/starter-sites.php:328
 #: patterns/footer-education.php:44
 msgid "Tutors"
 msgstr ""
 
-#: inc/starter-sites.php:337
+#: inc/starter-sites.php:338
 msgid "Conference"
 msgstr ""
 
-#: inc/starter-sites.php:338
+#: inc/starter-sites.php:339
 msgid "A two-day event: the programme, announced speakers, three ticket tiers and the venue with its access provision."
 msgstr ""
 
-#: inc/starter-sites.php:339
+#: inc/starter-sites.php:340
 #: patterns/events-hero.php:32
 msgid "Explore tickets"
 msgstr ""
 
-#: inc/starter-sites.php:350
+#: inc/starter-sites.php:351
 #: patterns/footer-events.php:43
 msgid "Programme"
 msgstr ""
 
-#: inc/starter-sites.php:354
+#: inc/starter-sites.php:355
 #: patterns/footer-events.php:45
 msgid "Tickets"
 msgstr ""
 
-#: inc/starter-sites.php:358
+#: inc/starter-sites.php:359
 msgid "Venue and access"
 msgstr ""
 
-#: inc/starter-sites.php:364
+#: inc/starter-sites.php:365
 msgid "Coach & Consultant"
 msgstr ""
 
-#: inc/starter-sites.php:365
+#: inc/starter-sites.php:366
 msgid "Business coaching and consulting: ways to work together, the approach, a clear process and discovery-call requests."
 msgstr ""
 
-#: inc/starter-sites.php:366
+#: inc/starter-sites.php:367
 #: patterns/coach-cta.php:27
 #: patterns/coach-hero.php:32
 msgid "Request a discovery call"
 msgstr ""
 
-#: inc/starter-sites.php:377
+#: inc/starter-sites.php:378
 msgid "Work together"
 msgstr ""
 
-#: inc/starter-sites.php:381
-#: inc/starter-sites.php:408
+#: inc/starter-sites.php:382
+#: inc/starter-sites.php:409
 msgid "The approach"
 msgstr ""
 
-#: inc/starter-sites.php:385
+#: inc/starter-sites.php:386
 msgid "Start a conversation"
 msgstr ""
 
-#: inc/starter-sites.php:391
+#: inc/starter-sites.php:392
 msgid "Photographer"
 msgstr ""
 
-#: inc/starter-sites.php:392
+#: inc/starter-sites.php:393
 msgid "An image-led portfolio with landscape, still-life and architecture studies, commissions, the approach and project enquiries."
 msgstr ""
 
-#: inc/starter-sites.php:393
+#: inc/starter-sites.php:394
 #: patterns/photographer-cta.php:27
 #: patterns/photographer-hero.php:32
 msgid "Discuss a project"
 msgstr ""
 
-#: inc/starter-sites.php:404
+#: inc/starter-sites.php:405
 #: patterns/footer-portfolio.php:44
 msgid "Selected work"
 msgstr ""
 
-#: inc/starter-sites.php:412
+#: inc/starter-sites.php:413
 #: patterns/footer-portfolio.php:47
 msgid "Enquiries"
 msgstr ""
 
-#: inc/starter-sites.php:418
+#: inc/starter-sites.php:419
 msgid "Nonprofit"
 msgstr ""
 
-#: inc/starter-sites.php:419
+#: inc/starter-sites.php:420
 msgid "Community programmes, volunteering, practical support and giving enquiries, with clear information about how to get involved."
 msgstr ""
 
-#: inc/starter-sites.php:420
-#: inc/starter-sites.php:439
+#: inc/starter-sites.php:421
+#: inc/starter-sites.php:440
 #: patterns/nonprofit-hero.php:32
 msgid "Ways to support"
 msgstr ""
 
-#: inc/starter-sites.php:431
+#: inc/starter-sites.php:432
 msgid "Programmes"
 msgstr ""
 
-#: inc/starter-sites.php:435
+#: inc/starter-sites.php:436
 msgid "About our work"
 msgstr ""
 
-#: inc/starter-sites.php:443
+#: inc/starter-sites.php:444
 #: patterns/nonprofit-cta.php:27
 msgid "Get involved"
 msgstr ""
 
-#: inc/starter-sites.php:449
+#: inc/starter-sites.php:450
 msgid "Home Services"
 msgstr ""
 
-#: inc/starter-sites.php:450
+#: inc/starter-sites.php:451
 msgid "A local repair and maintenance business: practical services, how quotes work, service areas and clear phone/email enquiries. No required plugins."
 msgstr ""
 
-#: inc/starter-sites.php:451
-#: inc/starter-sites.php:470
+#: inc/starter-sites.php:452
+#: inc/starter-sites.php:471
 #: patterns/home-services-cta.php:27
 #: patterns/home-services-hero.php:32
 msgid "Request a quote"
 msgstr ""
 
-#: inc/starter-sites.php:466
+#: inc/starter-sites.php:467
 msgid "Where we work"
 msgstr ""
 
-#: inc/starter-sites.php:476
+#: inc/starter-sites.php:477
 msgid "Cleaning"
 msgstr ""
 
-#: inc/starter-sites.php:477
+#: inc/starter-sites.php:478
 msgid "Home and small workplace cleaning: service checklists, quote and visit arrangements, service areas and direct contact. No required plugins."
 msgstr ""
 
-#: inc/starter-sites.php:478
+#: inc/starter-sites.php:479
 #: patterns/cleaning-cta.php:27
 #: patterns/cleaning-hero.php:32
 msgid "Get a cleaning quote"
 msgstr ""
 
-#: inc/starter-sites.php:489
+#: inc/starter-sites.php:490
 msgid "Cleaning services"
 msgstr ""
 
-#: inc/starter-sites.php:493
+#: inc/starter-sites.php:494
 msgid "Areas and visits"
 msgstr ""
 
-#: inc/starter-sites.php:503
+#: inc/starter-sites.php:504
 msgid "Salon & Barber"
 msgstr ""
 
-#: inc/starter-sites.php:504
+#: inc/starter-sites.php:505
 msgid "An independent hair studio: cuts, styling, barbering and colour consultations, visit information and appointment requests. No required plugins."
 msgstr ""
 
-#: inc/starter-sites.php:505
+#: inc/starter-sites.php:506
 #: patterns/salon-cta.php:27
 #: patterns/salon-hero.php:32
 msgid "Request an appointment"
 msgstr ""
 
-#: inc/starter-sites.php:520
+#: inc/starter-sites.php:521
 msgid "Visit the studio"
 msgstr ""
 
-#: inc/starter-sites.php:524
+#: inc/starter-sites.php:525
 msgid "Appointments"
 msgstr ""
 
-#: inc/starter-sites.php:530
+#: inc/starter-sites.php:531
 msgid "Finance & advisory"
 msgstr ""
 
-#: inc/starter-sites.php:531
+#: inc/starter-sites.php:532
 msgid "Credentials, plain-English services, how advice works, fees, advisers and the risk warning."
 msgstr ""
 
-#: inc/starter-sites.php:532
+#: inc/starter-sites.php:533
 #: patterns/finance-contact-h1.php:32
 #: patterns/finance-contact.php:32
 #: patterns/footer-finance.php:46
 msgid "Book a call"
 msgstr ""
 
-#: inc/starter-sites.php:604
+#: inc/starter-sites.php:605
 msgid "The site changed after setup. Undo was stopped to protect your edits. Use page and style revisions for individual changes."
 msgstr ""
 
-#: inc/starter-sites.php:605
+#: inc/starter-sites.php:606
 msgid "This setup is no longer available to undo. Refresh the starter screen."
 msgstr ""
 
-#: inc/starter-sites.php:608
+#: inc/starter-sites.php:609
 msgid "Setup could not finish. Your previous site settings and design were restored. New starter pages are in the Trash. Please try again."
 msgstr ""
 
-#: inc/starter-sites.php:609
+#: inc/starter-sites.php:610
 msgid "Setup could not finish and some changes could not be restored. Check Pages, the Site Editor and Settings → Reading before trying again."
 msgstr ""
 
-#: inc/starter-sites.php:610
+#: inc/starter-sites.php:611
 msgid "A required starter section is missing. Reinstall the theme or starter pack, then try again."
 msgstr ""
 
-#: inc/starter-sites.php:611
+#: inc/starter-sites.php:612
 msgid "The starter page template is unavailable. Reinstall the theme, then try again."
 msgstr ""
 
-#: inc/starter-sites.php:612
+#: inc/starter-sites.php:613
 msgid "The starter style is missing or invalid. Reinstall the theme, then try again."
 msgstr ""
 
-#: inc/starter-sites.php:613
+#: inc/starter-sites.php:614
 msgid "Check your public email address and phone number, then try setup again."
 msgstr ""
 
-#: inc/starter-sites.php:614
+#: inc/starter-sites.php:615
 msgid "Check the homepage section choices for this starter and try again."
 msgstr ""
 
-#: inc/starter-sites.php:615
+#: inc/starter-sites.php:616
 msgid "Give each service card a name and description, or leave both fields blank, then try setup again."
 msgstr ""
 
-#: inc/starter-sites.php:616
+#: inc/starter-sites.php:617
 msgid "Use service cards offered by the selected starter, then try setup again."
 msgstr ""
 
-#: inc/starter-sites.php:618
+#: inc/starter-sites.php:619
 msgid "Choose an available main action in setup."
 msgstr ""
 
-#: inc/starter-sites.php:619
+#: inc/starter-sites.php:620
 msgid "Check the public contact details, booking URL or published Shop page for your main action."
 msgstr ""
 
-#: inc/starter-sites.php:620
+#: inc/starter-sites.php:621
 msgid "Use a complete http or https URL for the main action."
 msgstr ""
 
-#: inc/starter-sites.php:626
+#: inc/starter-sites.php:627
 msgid "This starter needs a plugin that is not active yet. Install and activate it, then build the site again."
 msgstr ""
 
-#: inc/starter-sites.php:629
+#: inc/starter-sites.php:630
 msgid "That starter site could not be applied. Please try again."
 msgstr ""
 
-#: inc/starter-sites.php:660
+#: inc/starter-sites.php:661
 msgid "A starter page could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:667
+#: inc/starter-sites.php:668
 msgid "The blog page could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:692
+#: inc/starter-sites.php:693
 msgid "The starter settings could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:903
-#: inc/starter-sites.php:914
-#: inc/starter-sites.php:943
+#: inc/starter-sites.php:904
+#: inc/starter-sites.php:915
+#: inc/starter-sites.php:944
 msgid "The starter styles could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:1034
+#: inc/starter-sites.php:1035
 msgid "The starter menu is empty."
 msgstr ""
 
-#: inc/starter-sites.php:1053
+#: inc/starter-sites.php:1054
 msgid "Starter site menu"
 msgstr ""
 
-#: inc/starter-sites.php:1076
+#: inc/starter-sites.php:1077
 msgid "The starter menu could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:1170
+#: inc/starter-sites.php:1171
 msgid "A template part could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:1229
+#: inc/starter-sites.php:1230
 msgid "A template part pattern could not be loaded."
 msgstr ""
 
-#: inc/starter-sites.php:1333
+#: inc/starter-sites.php:1334
 msgid "The starter header could not be prepared."
 msgstr ""
 
-#: inc/starter-sites.php:1413
+#: inc/starter-sites.php:1414
 msgid "Set up your site"
 msgstr ""
 
-#: inc/starter-sites.php:1442
+#: inc/starter-sites.php:1443
 msgid "Unapp starter sites"
 msgstr ""
 
-#: inc/starter-sites.php:1444
+#: inc/starter-sites.php:1445
 msgid "Each starter builds a complete site for one kind of business: a colour palette, a typeface, a home page and its supporting pages, and a matching menu. Setting one up takes three short steps — the starter, your name and look, then anything it needs installing. No page, post or image is ever deleted. The starter replaces the site's styles, header and footer, and the previous versions stay in their revision history."
 msgstr ""
 
 #. translators: %s: link to the site front page.
-#: inc/starter-sites.php:1452
+#: inc/starter-sites.php:1453
 #, php-format
 msgid "Starter site applied. <a href=\"%s\">Finish your website</a>."
 msgstr ""
 
-#: inc/starter-sites.php:1458
+#: inc/starter-sites.php:1459
 msgid "Setup undone. Your previous design and front-page settings are restored."
 msgstr ""
 
 #. translators: %s: starter site name.
-#: inc/starter-sites.php:1489
+#: inc/starter-sites.php:1490
 #, php-format
 msgid "The home page the %s starter builds"
 msgstr ""
 
-#: inc/starter-sites.php:1496
+#: inc/starter-sites.php:1497
 msgid "Applied"
 msgstr ""
 
-#: inc/starter-sites.php:1503
+#: inc/starter-sites.php:1504
 msgid "Free · Native blocks · No required plugins"
 msgstr ""
 
 #. translators: %s: plugin name.
-#: inc/starter-sites.php:1503
+#: inc/starter-sites.php:1504
 #, php-format
 msgid "Free · Requires %s"
 msgstr ""
 
 #. translators: %d: supporting pages available with the full website option.
-#: inc/starter-sites.php:1509
+#: inc/starter-sites.php:1510
 #, php-format
 msgid "One-page or full site · %d supporting page"
 msgid_plural "One-page or full site · %d supporting pages"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/starter-sites.php:1515
+#: inc/starter-sites.php:1516
 msgid "Preview"
 msgstr ""
 
-#: inc/starter-sites.php:1517
+#: inc/starter-sites.php:1518
 msgid "Set up again"
 msgstr ""
 
 #. translators: %s: plugin name, e.g. WooCommerce.
-#: inc/starter-sites.php:1523
+#: inc/starter-sites.php:1524
 #, php-format
 msgid "Needs %s, which the setup offers to install"
 msgstr ""
 
-#: inc/starter-sites.php:1533
+#: inc/starter-sites.php:1534
 msgid "Apply without setup"
 msgstr ""
 
-#: inc/starter-sites.php:1563
+#: inc/starter-sites.php:1564
 msgid "Name and look"
 msgstr ""
 
-#: inc/starter-sites.php:1564
+#: inc/starter-sites.php:1565
 msgid "Finish"
 msgstr ""
 
@@ -9436,6 +9436,7 @@ msgid "© %1$s %2$s"
 msgstr ""
 
 #: patterns/footer.php
+#: patterns/hidden-default-footer.php
 msgctxt "Pattern title"
 msgid "Footer"
 msgstr ""
@@ -9765,6 +9766,11 @@ msgstr ""
 #: patterns/hidden-comments.php
 msgctxt "Pattern description"
 msgid "Comments list, pagination and comment form."
+msgstr ""
+
+#: patterns/hidden-default-footer.php
+msgctxt "Pattern description"
+msgid "Site footer."
 msgstr ""
 
 #: patterns/hidden-post-meta.php
