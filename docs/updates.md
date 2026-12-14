@@ -28,7 +28,7 @@ on the Starter Sites screen — which would otherwise describe a twice-daily
 request that no longer happens. The header is the switch; there is not a second
 one to remember.
 
-For 2.6.0, the packaged theme's only REQUIRED finding is the external Update
+For 2.6.1, the packaged theme's only REQUIRED finding is the external Update
 URI. Private preview frames produce informational notices. The preview title
 uses WordPress's native document-title hook. Re-check the packaged ZIP whenever
 the updater, preview documents, headers or build script change.
@@ -50,10 +50,10 @@ A live response:
 ```json
 {
 	"slug": "unapp",
-	"version": "2.5.1",
+	"version": "2.6.1",
 	"url": "https://colorlib.com/wp/themes/unapp/",
-	"package": "https://downloads.colorlib.com/wp/unapp/unapp-2.5.1.zip",
-	"tested": "7.0",
+	"package": "https://updates.colorlib.com/package/theme/unapp/2.6.1.zip",
+	"tested": "7.2",
 	"requires": "6.6",
 	"requires_php": "7.4",
 	"autoupdate": false
@@ -89,18 +89,18 @@ depends on being able to deploy code:
 
 # Upload. Filenames carry the version, so nothing is ever overwritten and no
 # Cloudflare cache purge is needed.
-rclone copyto /tmp/unapp-build/unapp-2.5.1.zip \
-  r2pro:colorlib-downloads/wp/unapp/unapp-2.5.1.zip
+rclone copyto /tmp/unapp-build/unapp-2.6.1.zip \
+  r2pro:colorlib-downloads/wp/unapp/unapp-2.6.1.zip
 
 # In ~/Projects/colorlib-updates: publish the row. This HEAD-checks the package
 # first and refuses to publish a release pointing at a missing or non-zip file.
-node release.mjs --product theme/unapp --version 2.5.1 \
-  --package https://downloads.colorlib.com/wp/unapp/unapp-2.5.1.zip \
+node release.mjs --product theme/unapp --version 2.6.1 \
+  --package https://downloads.colorlib.com/wp/unapp/unapp-2.6.1.zip \
   --url https://colorlib.com/wp/themes/unapp/ \
-  --tested 7.0 --requires 6.6 --requires-php 7.4
+  --tested 7.2 --requires 6.6 --requires-php 7.4
 ```
 
-Every site sees the new version within twelve hours, on its own schedule.
+WordPress normally checks twice a day. Keep the feed’s `autoupdate` flag false to respect individual site preferences. Verify both opt-in and opt-out behavior with the WordPress automatic updater on an isolated installation.
 
 ### Reading the numbers
 
@@ -121,7 +121,7 @@ The update request is also the only install count there is. It carries:
 | --- | --- | --- |
 | `theme` | `unapp` | Which product |
 | `version` | `2.5.0` | To know what an install is upgrading from |
-| `wp` | `7.1` | Which WordPress versions still need supporting |
+| `wp` | `7.2` | Which WordPress versions still need supporting |
 | `php` | `8.5` | When the PHP floor can safely be raised |
 | `locale` | `en_US` | Which translations are worth commissioning |
 | `multisite` | `0` | Whether multisite bugs matter |

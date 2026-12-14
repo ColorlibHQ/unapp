@@ -90,12 +90,12 @@ Spacing that is not on the scale is refused at build time, sections alternate th
 - **232 inserter patterns and 19 niche starter sites**, grouped into native inserter categories (Heroes, Features, Social proof, Pricing, Calls to action, Content & blog, Company, Utility, Portfolio, Church, Fitness, Finance, Blog & magazine, Full pages).
 - **Section styles** for Group/Columns/Column: Card, Soft background, Dark, Gradient, Frosted glass, Outline, Elevated. **Block styles**: List (Checklist, Dashed, Numbered steps, Two columns), Image (Device frame, Browser frame, Framed), Quote (Testimonial card), Details (FAQ card), Table (Comparison), Separator (Gradient line), Button (Text link with arrow), Columns (Divided).
 - **Mix-and-match styles**: 12 colour palettes × 5 typography presets = 60 combinations, plus 12 curated looks. Colour and typography are separate partials in `styles/colors/` and `styles/typography/`.
-- **Performance**: six self-hosted font families (woff2, latin + latin-ext subsets, ~530 KB total, only the active pair downloads), AVIF images, fluid type, small scripts loaded where their controls or counters are used, per-block CSS loaded on demand.
+- **Performance**: The default design uses system body text and one local Poppins weight. Bundled photos have responsive sources. Block styles load on demand. See the [WordPress 7.2 mobile comparison](https://colorlib.com/wp/free-wordpress-themes/#mobile-comparison) and [release validation](https://github.com/ColorlibHQ/unapp/blob/master/docs/releases/2.6.1.md).
 - **Security**: escaped pattern output and direct-file guards. Fonts and images are local; automatic update checks make the documented requests described in `docs/updates.md`.
 
 ## Requirements
 
-- WordPress 6.6+ (theme.json v3, section styles) — tested up to 7.1
+- WordPress 6.6+ (theme.json v3, section styles) — tested up to 7.2
 - PHP 7.4+
 
 ## Structure
