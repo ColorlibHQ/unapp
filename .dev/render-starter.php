@@ -28,7 +28,7 @@ try {
 	add_filter( 'pre_option_active_plugins', static function () { return getenv( 'UNAPP_PREVIEW_WOO' ) ? array( 'woocommerce/woocommerce.php' ) : array(); } );
 	add_filter( 'site_option_active_sitewide_plugins', static function () { return array(); } );
 	$_SERVER['SERVER_NAME'] = wp_parse_url( site_url(), PHP_URL_HOST );
-	$names = array( 'coach' => 'Northward Coaching', 'photographer' => 'Ellis Rowan', 'nonprofit' => 'Common Ground Collective', 'home-services' => 'Northline Property Care', 'cleaning' => 'Clear Day Cleaning', 'salon' => 'Juniper Hair Studio', 'saas' => 'Unapp', 'portfolio' => 'Mara Lindqvist', 'agency' => 'Northgate Studio', 'shop' => 'Sheaf Works', 'restaurant' => 'Wharf Street', 'fitness' => 'Arch Twelve', 'church' => 'Riverside Church', 'blog' => 'The Slow Build', 'realestate' => 'Lansdown & Co.', 'medical' => 'Fore Street Dental', 'education' => 'The Old School', 'events' => 'Longform', 'finance' => 'North & Vale' );
+	$names = array_column( require __DIR__ . '/demo-sites.php', 1, 0 );
 	add_filter( 'pre_option_blogname', static function () use ( $names, $slug ) { return $names[ $slug ] ?? 'Unapp'; } );
 	add_filter( 'pre_option_blogdescription', static function () { return ''; } );
 	register_theme_directory( dirname( $root ) );

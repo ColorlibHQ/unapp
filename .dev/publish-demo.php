@@ -1,7 +1,7 @@
 <?php
 /** Refresh an allowlisted Colorlib demo in place; requires a private backup directory. */
 if ( ! defined( 'WP_CLI' ) || ! WP_CLI ) { throw new RuntimeException( 'Use WP-CLI.' ); }
-$map = array( 'unapp' => array( 'saas', 'Unapp' ), 'unapp-portfolio' => array( 'portfolio', 'Mara Lindqvist' ), 'unapp-church' => array( 'church', 'Riverside Church' ), 'unapp-blog' => array( 'blog', 'The Slow Build' ), 'unapp-fitness' => array( 'fitness', 'Arch Twelve' ), 'unapp-restaurant' => array( 'restaurant', 'Wharf Street' ), 'unapp-agency' => array( 'agency', 'Northgate Studio' ), 'unapp-shop' => array( 'shop', 'Sheaf Works' ), 'unapp-property' => array( 'realestate', 'Lansdown & Co.' ), 'unapp-practice' => array( 'medical', 'Fore Street Dental' ), 'unapp-courses' => array( 'education', 'The Old School' ), 'unapp-events' => array( 'events', 'Longform' ), 'unapp-finance' => array( 'finance', 'North & Vale' ), 'unapp-home-services' => array( 'home-services', 'Northline Property Care' ), 'unapp-cleaning' => array( 'cleaning', 'Clear Day Cleaning' ), 'unapp-salon' => array( 'salon', 'Juniper Hair Studio' ), 'unapp-coach' => array( 'coach', 'Northward Coaching' ), 'unapp-photographer' => array( 'photographer', 'Ellis Rowan' ), 'unapp-nonprofit' => array( 'nonprofit', 'Common Ground Collective' ) );
+$map = require __DIR__ . '/demo-sites.php';
 $url = wp_parse_url( home_url() );
 $key = trim( $url['path'] ?? '', '/' );
 $backup = getenv( 'UNAPP_DEMO_BACKUP' );

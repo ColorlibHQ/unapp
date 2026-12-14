@@ -125,4 +125,4 @@ Useful checks with it: `wp eval 'echo do_blocks("<!-- wp:pattern {\"slug\":\"una
 4. Regenerate `languages/unapp.pot` and `screenshot.png` if strings or the hero changed.
 
 5. Publish the immutable ZIPs to GitHub and R2, then update both native feed entries with the existing update service. Verify a real upgrade from the previous release and preserve owners' auto-update preferences. Reuse the published ZIP bytes for every distribution channel; a fresh ZIP build can differ in directory timestamps even when all packaged files are identical.
-6. Refresh every demo, screenshot and public catalogue entry from `.dev/export-catalog.php`; verify supporting-page links and the update host's demo monitoring. See `docs/releases/2.6.2.md` for the latest rollout and `docs/releases/2.6.0.md` for the starter inventory.
+6. Refresh every demo, screenshot and public catalogue entry from `.dev/export-catalog.php`; verify supporting-page links and the update host's demo monitoring. See `docs/releases/2.6.3.md` for the latest rollout and `docs/releases/2.6.0.md` for the starter inventory.

@@ -13,11 +13,17 @@ try {
 	register_theme_directory( dirname( $root ) );
 	wp_clean_themes_cache( false );
 	require $root . '/functions.php';
-	$aliases = array( 'saas' => '', 'realestate' => 'property', 'medical' => 'practice', 'education' => 'courses' );
+	$demos = array();
+	foreach ( require __DIR__ . '/demo-sites.php' as $path => $entry ) {
+		$demos[ $entry[0] ] = array( $path, $entry[1] );
+	}
 	$data = array( 'version' => UNAPP_VERSION, 'starters' => array(), 'patterns' => array() );
 	foreach ( unapp_get_starter_sites() as $slug => $site ) {
-		$demo = 'unapp' . ( 'saas' === $slug ? '' : '-' . ( $aliases[ $slug ] ?? $slug ) );
-		$data['starters'][] = array( 'slug' => $slug, 'title' => $site['title'], 'summary' => $site['summary'], 'cta' => $site['cta'], 'style' => preg_replace( '/^colors-\d+-/', '', $site['colors'] ?? ( $site['style'] ?? '' ) ), 'swatches' => $site['swatches'], 'pages' => count( $site['pages'] ) + 1, 'pagelist' => array_column( $site['pages'], 'title' ), 'demo' => 'https://colorlibhub.com/' . $demo . '/', 'shot' => $demo, 'categories' => $site['categories'], 'keywords' => $site['keywords'], 'requires' => empty( $site['requires'] ) ? '' : 'WooCommerce' );
+		if ( ! isset( $demos[ $slug ] ) ) {
+			throw new RuntimeException( 'No public demo for ' . $slug );
+		}
+		list( $demo, $name ) = $demos[ $slug ];
+		$data['starters'][] = array( 'slug' => $slug, 'demoName' => $name, 'title' => $site['title'], 'summary' => $site['summary'], 'cta' => $site['cta'], 'style' => preg_replace( '/^colors-\d+-/', '', $site['colors'] ?? ( $site['style'] ?? '' ) ), 'swatches' => $site['swatches'], 'pages' => count( $site['pages'] ) + 1, 'pagelist' => array_column( $site['pages'], 'title' ), 'demo' => 'https://colorlibhub.com/' . $demo . '/', 'shot' => $demo, 'categories' => $site['categories'], 'keywords' => $site['keywords'], 'requires' => empty( $site['requires'] ) ? '' : 'WooCommerce' );
 	}
 	foreach ( glob( $root . '/patterns/*.php' ) as $file ) {
 		$head = get_file_data( $file, array( 'title' => 'Title', 'slug' => 'Slug', 'categories' => 'Categories', 'inserter' => 'Inserter' ) );
