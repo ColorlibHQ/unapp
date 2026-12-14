@@ -3,11 +3,11 @@ Theme Name: Unapp
 Theme URI: https://colorlib.com/wp/themes/unapp/
 Author: Colorlib
 Author URI: https://colorlib.com
-Description: Unapp is a lightweight, block-based WordPress theme with thirteen one-click starter sites — SaaS, portfolio, church, blog, fitness, restaurant, agency, shop, property, practice, courses, events and finance. Built for the Site Editor with 140+ section patterns, twelve colour palettes and five typography presets you can mix, seven section styles and eleven block styles. WooCommerce templates included. Self-hosted variable fonts, no page-builder framework, no jQuery, no icon fonts.
-Version: 2.6.0
+Description: Unapp is a free WordPress block theme with 19 starter sites and 232 section patterns. Preview your logo, colors and content before applying a starter, then customize your site in the WordPress Site Editor. Includes WooCommerce templates, locally hosted fonts, 12 color palettes and five typography presets. No page builder required.
+Version: 2.6.1
 Update URI: https://updates.colorlib.com/theme/unapp.json
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -24,21 +24,6 @@ Unapp is distributed under the terms of the GNU GPL.
  * via wp_enqueue_block_style). This file intentionally holds only the theme
  * header plus the few rules that have no theme.json equivalent.
  */
-
-/* Post card thumbnails: clip and gently zoom on hover. */
-.wp-block-post-featured-image {
-	overflow: hidden;
-}
-
-.wp-block-post-featured-image img {
-	transition: transform 0.4s ease;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-	.wp-block-post:hover .wp-block-post-featured-image img {
-		transform: scale(1.03);
-	}
-}
 
 /* Keep phone/app screenshots from stretching in narrow flex columns. */
 .wp-block-image img {
@@ -76,12 +61,33 @@ Unapp is distributed under the terms of the GNU GPL.
 	flex-wrap: nowrap;
 }
 
-.unapp-header-row .wp-block-navigation:not(.is-vertical) .wp-block-navigation-item__content {
+.unapp-header-row .wp-block-navigation:not(.is-vertical) .wp-block-navigation-item__content:not(.is-menu-open *) {
 	white-space: nowrap;
 }
 
 .unapp-header-row .wp-block-site-title {
 	white-space: nowrap;
+}
+
+/* Keep the WordPress overlay and palette inside the browser's modal layer. */
+.wp-block-navigation dialog.unapp-menu-dialog {
+	position: fixed;
+	inset: 0;
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+	height: 100%;
+	max-height: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+}
+
+.wp-block-navigation dialog.unapp-menu-dialog::backdrop {
+	background: transparent;
 }
 
 /* The mobile overlay is the one place the menu should stack. */
@@ -107,6 +113,9 @@ Unapp is distributed under the terms of the GNU GPL.
 
 .wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay) .wp-block-navigation__responsive-container-content .wp-block-navigation-item__content {
 	display: flex;
+	white-space: normal;
+	overflow-wrap: anywhere;
+	max-width: 100%;
 	align-items: center;
 	box-sizing: border-box;
 	min-height: 44px;
@@ -221,25 +230,6 @@ Unapp is distributed under the terms of the GNU GPL.
 	outline-color: currentColor;
 }
 
-/* Search with the button inside: core strips the field's outline and draws the
-   box on the wrapper, so the ring goes on the wrapper. Inside that white box
-   the button's ring is back on a light ground, so it returns to primary. */
-.wp-block-search__button-inside .wp-block-search__inside-wrapper:has(> .wp-block-search__input:focus-visible) {
-	outline: 2px solid var(--wp--preset--color--primary);
-	outline-offset: 2px;
-}
-
-:where(.is-style-section-dark, .is-style-section-gradient, .wp-block-cover, [class*="-gradient-background"],
-	.has-primary-background-color, .has-secondary-background-color, .has-accent-background-color,
-	.has-contrast-background-color, .has-dark-background-color)
-	.wp-block-search__button-inside .wp-block-search__inside-wrapper:has(> .wp-block-search__input:focus-visible) {
-	outline-color: currentColor;
-}
-
-.wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__button:focus-visible {
-	outline-color: var(--wp--preset--color--primary);
-}
-
 /* ==========================================================================
    Sticky header
    Users can switch it on per header from the block's Position control. These
@@ -250,195 +240,6 @@ Unapp is distributed under the terms of the GNU GPL.
 	-webkit-backdrop-filter: saturate(140%) blur(12px);
 	background-color: color-mix(in srgb, var(--wp--preset--color--base) 88%, transparent);
 	z-index: 100;
-}
-
-/* ==========================================================================
-   Accordion (WordPress 7.0)
-   ========================================================================== */
-.wp-block-accordion .wp-block-accordion-item {
-	border: 1px solid var(--wp--preset--color--border);
-	border-radius: 14px;
-	background: var(--wp--preset--color--base);
-}
-
-.wp-block-accordion .wp-block-accordion-item + .wp-block-accordion-item {
-	margin-top: 0.75rem;
-}
-
-.wp-block-accordion-heading__toggle {
-	width: 100%;
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 1rem;
-	padding: 1.15rem 1.5rem;
-	background: none;
-	border: 0;
-	cursor: pointer;
-	color: inherit;
-	font: inherit;
-	font-family: var(--wp--preset--font-family--heading);
-	font-weight: 600;
-	text-align: start;
-}
-
-.wp-block-accordion-heading__toggle-icon {
-	flex: 0 0 auto;
-	color: var(--wp--preset--color--primary);
-	font-size: 1.35em;
-	line-height: 1;
-}
-
-.wp-block-accordion-panel > * {
-	margin-inline: 1.5rem;
-}
-
-.wp-block-accordion-panel > *:last-child {
-	margin-bottom: 1.35rem;
-}
-
-/* ==========================================================================
-   Pattern utilities
-   Small helpers used by patterns that theme.json cannot express. Each is a
-   plain class set on the block, so block markup stays valid.
-   ========================================================================== */
-
-/* Social links: core paints each service its brand colour in the logos-only
-   style at the same specificity as the block's own colour class, so the winner
-   depends on stylesheet order. Make the chosen palette colour win outright. */
-.wp-block-social-links.is-style-logos-only .wp-social-link.has-base-color.has-base-color {
-	color: var(--wp--preset--color--base);
-}
-
-.wp-block-social-links.is-style-logos-only .wp-social-link.has-muted-color.has-muted-color {
-	color: var(--wp--preset--color--muted);
-}
-
-.wp-block-social-links.is-style-logos-only .wp-social-link.has-contrast-color.has-contrast-color {
-	color: var(--wp--preset--color--contrast);
-}
-
-.wp-block-social-links.is-style-logos-only .wp-social-link.has-primary-color.has-primary-color {
-	color: var(--wp--preset--color--primary);
-}
-
-/* Galleries: core drops to two across on small screens, which leaves a third
-   image alone on the last row. Go to a single column instead. */
-@media (max-width: 600px) {
-	.wp-block-gallery.has-nested-images.columns-3 > figure.wp-block-image:not(#individual-image),
-	.wp-block-gallery.has-nested-images.columns-default > figure.wp-block-image:not(#individual-image) {
-		width: 100%;
-	}
-}
-
-/* Even grids. WP's grid layout keeps a fixed column count at every width, which
-   strands the last item on its own row on smaller screens. These classes step
-   the columns down through counts that always divide the item count evenly. */
-.wp-block-group.unapp-grid-4 {
-	grid-template-columns: repeat(4, minmax(0, 1fr));
-}
-
-.wp-block-group.unapp-grid-3 {
-	grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-@media (max-width: 1000px) {
-	.wp-block-group.unapp-grid-4,
-	.wp-block-group.unapp-grid-3 {
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-	}
-
-	/* An odd number of items cannot pair up without stranding the last one, so
-	   those grids stay three across until they can go straight to one. */
-	.wp-block-group.unapp-grid-3:has(> :last-child:nth-child(odd)) {
-		grid-template-columns: repeat(3, minmax(0, 1fr));
-	}
-}
-
-@media (max-width: 739px) {
-	.wp-block-group.unapp-grid-3:has(> :last-child:nth-child(odd)) {
-		grid-template-columns: minmax(0, 1fr);
-	}
-}
-
-@media (max-width: 560px) {
-	.wp-block-group.unapp-grid-4,
-	.wp-block-group.unapp-grid-3 {
-		grid-template-columns: minmax(0, 1fr);
-	}
-}
-
-/* Logo cloud: an even grid so no logo is left stranded on its own row —
-   six across, then three, then two. */
-.wp-block-group.unapp-logo-cloud {
-	display: grid;
-	grid-template-columns: repeat(6, minmax(0, 1fr));
-	align-items: center;
-	justify-items: center;
-}
-
-@media (max-width: 900px) {
-	.wp-block-group.unapp-logo-cloud {
-		grid-template-columns: repeat(3, minmax(0, 1fr));
-	}
-}
-
-@media (max-width: 480px) {
-	.wp-block-group.unapp-logo-cloud {
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-	}
-}
-
-.unapp-logo-cloud img {
-	max-width: 100%;
-}
-
-/* Logo cloud: quiet, monochrome marks that pick up the palette on hover. */
-.unapp-logo-cloud img {
-	opacity: 0.55;
-	filter: grayscale(1);
-	transition: opacity 0.2s ease, filter 0.2s ease;
-}
-
-.unapp-logo-cloud:hover img {
-	opacity: 0.75;
-}
-
-/* ==========================================================================
-   Post grids (Query Loop)
-   Cards in a row share one height, so meta, titles and "Read more" line up
-   whether or not a post has a featured image.
-   ========================================================================== */
-.wp-block-post-template.is-layout-grid > li {
-	display: flex;
-}
-
-.wp-block-post-template.is-layout-grid > li > .wp-block-group {
-	display: flex;
-	flex: 1 1 auto;
-	flex-direction: column;
-}
-
-.wp-block-post-template.is-layout-grid .wp-block-post-excerpt {
-	display: flex;
-	flex: 1 1 auto;
-	flex-direction: column;
-}
-
-.wp-block-post-template.is-layout-grid .wp-block-post-excerpt__more-text {
-	margin-top: auto;
-	padding-top: 0.75em;
-}
-
-/* Cards in a row share one height too. Core stretches each column to the row
-   (and grid items stretch on their own), but a card inside a column kept its
-   content height, so a row of testimonials measured 336/302/302px and a row of
-   pricing cards 389/424/389px. A card that is its column's only child now
-   fills the column. Columns aligned top, centre or bottom are not stretched by
-   core, and stay as they are. */
-.wp-block-columns:not([class*="are-vertically-aligned-"]) > .wp-block-column:not([class*="is-vertically-aligned-"]) > .wp-block-group:only-child:is(.is-style-card, .is-style-elevated, .is-style-frosted, .is-style-outline, .is-style-section-gradient, .is-style-section-dark) {
-	box-sizing: border-box;
-	height: 100%;
 }
 
 /* A card that ends in buttons — in Columns or a grid — pins them to its
@@ -458,47 +259,6 @@ Unapp is distributed under the terms of the GNU GPL.
 	.is-layout-grid > .wp-block-group
 ):is(.is-style-card, .is-style-elevated, .is-style-frosted, .is-style-outline, .is-style-section-gradient, .is-style-section-dark) > :nth-last-child(2):has(+ .wp-block-buttons:last-child) {
 	margin-bottom: auto;
-}
-
-/* Query pagination reads as one control group. */
-.wp-block-query-pagination {
-	gap: 0.4rem;
-}
-
-.wp-block-query-pagination-numbers {
-	display: inline-flex;
-	flex-wrap: wrap;
-	align-items: center;
-	gap: 0.4rem;
-}
-
-.wp-block-query-pagination :is(.page-numbers, .wp-block-query-pagination-previous, .wp-block-query-pagination-next) {
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	min-width: 2.5em;
-	padding: 0.45em 0.85em;
-	border: 1px solid var(--wp--preset--color--border);
-	border-radius: 999px;
-	text-decoration: none;
-	line-height: 1;
-}
-
-.wp-block-query-pagination .page-numbers.dots {
-	min-width: 0;
-	padding-inline: 0.35em;
-	border-color: transparent;
-}
-
-.wp-block-query-pagination .page-numbers.current {
-	background-color: var(--wp--preset--color--primary);
-	border-color: var(--wp--preset--color--primary);
-	color: var(--wp--preset--color--base);
-}
-
-.wp-block-query-pagination :is(a.page-numbers, a.wp-block-query-pagination-previous, a.wp-block-query-pagination-next):hover {
-	background-color: var(--wp--preset--color--surface);
-	border-color: var(--wp--preset--color--muted);
 }
 
 /* ==========================================================================
@@ -805,12 +565,6 @@ Unapp is distributed under the terms of the GNU GPL.
 	opacity: 1;
 }
 
-/* Search with the button inside draws the box on its wrapper, which core
-   paints white. */
-.wp-block-search__button-inside .wp-block-search__inside-wrapper {
-	background-color: var(--wp--preset--color--base);
-}
-
 /* Full-width sections sit flush
    ------------------------------------------------------------------------
    The root block gap (1.25rem) lands as a top margin on every block in a
@@ -910,87 +664,6 @@ Unapp is distributed under the terms of the GNU GPL.
 	}
 }
 
-/* Composition patterns
-   ------------------------------------------------------------------------
-   Behaviour the block editor cannot express: a sticky explanation column, a
-   logo marquee, and the monthly/yearly price switch. All three degrade to a
-   sensible static layout with no JavaScript and no motion. */
-
-.unapp-sticky {
-	position: sticky;
-	top: var(--wp--preset--spacing--50);
-}
-
-@media (max-width: 781px) {
-	.unapp-sticky {
-		position: static;
-	}
-}
-
-.unapp-marquee {
-	overflow: hidden;
-	mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-	-webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-}
-
-.unapp-marquee__track {
-	width: max-content;
-	animation: unapp-marquee 46s linear infinite;
-}
-
-.unapp-marquee__track figure {
-	margin: 0;
-	flex: 0 0 auto;
-	opacity: 0.55;
-	filter: grayscale(1);
-}
-
-/* Pause for a pointer and for the keyboard alike: a logo that is a link must
-   hold still while it has focus. */
-.unapp-marquee:hover .unapp-marquee__track,
-.unapp-marquee:focus-within .unapp-marquee__track {
-	animation-play-state: paused;
-}
-
-@keyframes unapp-marquee {
-	from { transform: translateX(0); }
-	to { transform: translateX(-50%); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-	.unapp-marquee__track {
-		animation: none;
-		flex-wrap: wrap;
-		justify-content: center;
-		width: auto;
-	}
-}
-
-/* Price switch: monthly is what renders without JavaScript. */
-.unapp-price__yearly {
-	display: none;
-}
-
-.unapp-period__to-monthly {
-	display: none;
-}
-
-[data-unapp-period="yearly"] .unapp-price__yearly {
-	display: inline;
-}
-
-[data-unapp-period="yearly"] .unapp-price__monthly {
-	display: none;
-}
-
-[data-unapp-period="yearly"] .unapp-period__to-yearly {
-	display: none;
-}
-
-[data-unapp-period="yearly"] .unapp-period__to-monthly {
-	display: inline;
-}
-
 /* --------------------------------------------------------------------------
    Site Tagline in a footer brand column
 
@@ -1005,133 +678,8 @@ Unapp is distributed under the terms of the GNU GPL.
 	color: rgba(255, 255, 255, 0.75);
 }
 
-/* --------------------------------------------------------------------------
-   Footer bottom row on phones
-
-   The niche footers end in an unstacked 60/40 row: copyright on the left,
-   credit right-aligned. On a phone that squeezed both into two-line wraps
-   (196px and 130px wide at 390, three lines at 360), so there the two stack
-   and share the start edge.
-   -------------------------------------------------------------------------- */
-
-@media (max-width: 599px) {
-	footer .wp-block-columns.is-not-stacked-on-mobile:has(> .wp-block-column > .has-text-align-right) {
-		flex-wrap: wrap !important;
-	}
-
-	footer .wp-block-columns.is-not-stacked-on-mobile:has(> .wp-block-column > .has-text-align-right) > .wp-block-column {
-		flex-basis: 100% !important;
-	}
-
-	footer .wp-block-columns.is-not-stacked-on-mobile > .wp-block-column > .has-text-align-right {
-		text-align: start;
-	}
-}
-
-/* Contact slot fallback: a long address such as reception@forestreetdental.example
-   is one unbreakable word, which pushed the button past a phone-width card. */
-.unapp-form-slot .wp-block-button__link {
-	overflow-wrap: anywhere;
-}
-
 /* Logo rows: a narrow column caps the width while the height is fixed, so the
    wider marks (Northwind, Meridian) were squeezed to 147px instead of scaling. */
 img[src*="/assets/images/logos/"] {
 	object-fit: contain;
-}
-
-.unapp-business-profile {
-	box-sizing: border-box;
-	max-width: var(--wp--style--global--content-size);
-	margin: var(--wp--preset--spacing--60) auto;
-	padding: var(--wp--preset--spacing--50);
-	border-radius: 20px;
-	background: var(--wp--preset--color--surface);
-	color: var(--wp--preset--color--contrast);
-}
-
-.unapp-business-profile p:empty {
-	display: none;
-}
-
-.unapp-business-profile p:first-child {
-	font-weight: 700;
-}
-
-.unapp-business-profile a {
-	color: var(--wp--preset--color--primary);
-	overflow-wrap: anywhere;
-}
-
-.unapp-business-profile--footer {
-	margin: var(--wp--preset--spacing--30) 0 0;
-	padding: 0;
-	background: transparent;
-}
-
-.unapp-business-profile--footer p:first-child {
-	font-weight: inherit;
-}
-
-/* Starter introductions keep copy readable beside the artwork, then give each
-   action its own touch target when columns stack. Applies in the editor too. */
-.unapp-starter-hero h1 {
-	text-wrap: balance;
-}
-
-.unapp-starter-actions > .wp-block-button {
-	min-width: 0;
-}
-
-.unapp-starter-actions .wp-block-button__link {
-	min-height: 48px;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	box-sizing: border-box;
-	text-wrap: balance;
-}
-
-@media (max-width: 781px) {
-	.unapp-starter-hero {
-		padding-block: var(--wp--preset--spacing--60) !important;
-	}
-
-	.unapp-starter-hero h1 {
-		font-size: clamp(2.25rem, 8vw, 3.5rem) !important;
-	}
-
-	.unapp-client-row .has-text-align-right,
-	.unapp-hours-row .has-text-align-right {
-		text-align: start;
-	}
-}
-
-@media (max-width: 599px) {
-	.unapp-starter-actions > .wp-block-button {
-		flex-basis: 100%;
-		width: 100%;
-	}
-
-	.unapp-starter-actions .wp-block-button__link {
-		width: 100%;
-	}
-}
-
-/* Section swaps remain ordinary Columns and Group blocks in the editor. */
-.wp-block-columns.is-style-unapp-section-stack {
-	flex-direction: column;
-	align-items: stretch;
-}
-
-.wp-block-columns.is-style-unapp-section-stack > .wp-block-column {
-	flex-basis: auto !important;
-	width: 100%;
-}
-
-/* Native Grid controls own the desktop count; the theme only stacks on phones. */
-@media (max-width: 739px) {
-	.wp-block-group.unapp-section-grid {
-		grid-template-columns: minmax(0, 1fr);
-	}
 }

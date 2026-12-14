@@ -5,3 +5,48 @@
 		padding-inline-start: var(--wp--preset--spacing--50, 2rem);
 	}
 }
+
+/* Cards in a row share one height too. Core stretches each column to the row
+   (and grid items stretch on their own), but a card inside a column kept its
+   content height, so a row of testimonials measured 336/302/302px and a row of
+   pricing cards 389/424/389px. A card that is its column's only child now
+   fills the column. Columns aligned top, centre or bottom are not stretched by
+   core, and stay as they are. */
+.wp-block-columns:not([class*="are-vertically-aligned-"]) > .wp-block-column:not([class*="is-vertically-aligned-"]) > .wp-block-group:only-child:is(.is-style-card, .is-style-elevated, .is-style-frosted, .is-style-outline, .is-style-section-gradient, .is-style-section-dark) {
+	box-sizing: border-box;
+	height: 100%;
+}
+
+/* --------------------------------------------------------------------------
+   Footer bottom row on phones
+
+   The niche footers end in an unstacked 60/40 row: copyright on the left,
+   credit right-aligned. On a phone that squeezed both into two-line wraps
+   (196px and 130px wide at 390, three lines at 360), so there the two stack
+   and share the start edge.
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 599px) {
+	footer .wp-block-columns.is-not-stacked-on-mobile:has(> .wp-block-column > .has-text-align-right) {
+		flex-wrap: wrap !important;
+	}
+
+	footer .wp-block-columns.is-not-stacked-on-mobile:has(> .wp-block-column > .has-text-align-right) > .wp-block-column {
+		flex-basis: 100% !important;
+	}
+
+	footer .wp-block-columns.is-not-stacked-on-mobile > .wp-block-column > .has-text-align-right {
+		text-align: start;
+	}
+}
+
+/* Section swaps remain ordinary Columns and Group blocks in the editor. */
+.wp-block-columns.is-style-unapp-section-stack {
+	flex-direction: column;
+	align-items: stretch;
+}
+
+.wp-block-columns.is-style-unapp-section-stack > .wp-block-column {
+	flex-basis: auto !important;
+	width: 100%;
+}

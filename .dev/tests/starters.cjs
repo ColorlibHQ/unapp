@@ -53,9 +53,33 @@ async function serve( route, fixture ) {
 			for ( const width of [ 1280, 768, 390, 360, 320 ] ) {
 				const height = ( { 390: 844, 360: 800, 320: 740 } )[ width ] || 900;
 				const page = await browser.newPage( { viewport: { width, height } } );
+				const downloads = [];
+				page.on( 'request', request => {
+					const url = request.url();
+					if ( /\/showcase\/.*\.webp$/.test( url ) ) downloads.push( url.replace( '/sizes/', '/' ).replace( /-(480|800)\.webp$/, '.webp' ) );
+				} );
 				await page.route( '**/*', route => serve( route, `${ starter }-home.html` ) );
 				await page.goto( 'http://unapp-preview.test/' );
 				await page.evaluate( () => document.fonts.ready );
+				const responsive = await page.evaluate( () => ( {
+					styles: !! document.querySelector( '[id^="unapp-starter-"]' ),
+					photos: [ ...document.querySelectorAll( 'img[src*="/showcase/"][src$=".webp"]' ) ].map( img => ( {
+						src: img.src, url: img.currentSrc, sizes: img.sizes, srcset: img.srcset, inGrid: !! img.closest( '.unapp-grid-3, .unapp-grid-4' ),
+					} ) ),
+				} ) );
+				assert.ok( responsive.styles, starter + ' loads its layout CSS' );
+				for ( const photo of responsive.photos ) {
+					assert.match( photo.srcset, /480w, .*800w, .*1200w/ );
+					if ( width <= 390 && photo.url ) assert.match( photo.url, /-480\.webp$/ );
+					if ( photo.inGrid && ! responsive.photos.some( p => ! p.inGrid && p.src === photo.src ) ) assert.match( photo.sizes, /50vw/ );
+				}
+				++checks;
+				const font = await page.evaluate( () => ( {
+					heading: getComputedStyle( document.querySelector( 'h1' ) ).fontFamily,
+					preload: !! document.querySelector( 'link[rel="preload"][href*="poppins-600-latin.woff2"]' ),
+				} ) );
+				assert.ok( ! font.preload || font.heading.includes( 'Poppins' ), `${ starter } preloaded an unused heading font` );
+				++checks;
 				if ( starter === 'shop' && process.env.UNAPP_EXPECT_SAMPLE_PRODUCTS ) {
 					assert.equal( await page.locator( '.wc-block-product-template > li' ).count(), 4, 'Native WooCommerce collection renders all four fixture products' );
 					++checks;
@@ -67,6 +91,8 @@ async function serve( route, fixture ) {
 						await img.decode().catch( () => {} );
 					}
 				} );
+				assert.equal( downloads.length, new Set( downloads ).size, `${ starter } at ${ width }px fetched a photo twice` );
+				++checks;
 				const result = await page.evaluate( () => {
 					const hero = document.querySelector( '.unapp-starter-hero' );
 					const buttons = [ ...hero.querySelectorAll( '.unapp-starter-actions a' ) ];

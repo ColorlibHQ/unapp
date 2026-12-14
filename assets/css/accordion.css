@@ -1,0 +1,44 @@
+/* ==========================================================================
+   Accordion (WordPress 7.0)
+   ========================================================================== */
+.wp-block-accordion .wp-block-accordion-item {
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: 14px;
+	background: var(--wp--preset--color--base);
+}
+
+.wp-block-accordion .wp-block-accordion-item + .wp-block-accordion-item {
+	margin-top: 0.75rem;
+}
+
+.wp-block-accordion-heading__toggle {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	padding: 1.15rem 1.5rem;
+	background: none;
+	border: 0;
+	cursor: pointer;
+	color: inherit;
+	font: inherit;
+	font-family: var(--wp--preset--font-family--heading);
+	font-weight: 600;
+	text-align: start;
+}
+
+.wp-block-accordion-heading__toggle-icon {
+	flex: 0 0 auto;
+	color: var(--wp--preset--color--primary);
+	font-size: 1.35em;
+	line-height: 1;
+}
+
+.wp-block-accordion-panel > * {
+	margin-inline: 1.5rem;
+}
+
+.wp-block-accordion-panel > *:last-child {
+	margin-bottom: 1.35rem;
+}

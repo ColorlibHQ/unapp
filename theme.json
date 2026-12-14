@@ -474,7 +474,7 @@
 			"text": "var:preset|color|contrast"
 		},
 		"typography": {
-			"fontFamily": "var:preset|font-family|body",
+			"fontFamily": "var:preset|font-family|system",
 			"fontSize": "var:preset|font-size|medium",
 			"fontWeight": "400",
 			"lineHeight": "1.7"
@@ -563,7 +563,7 @@
 				"typography": {
 					"fontFamily": "var:preset|font-family|heading",
 					"fontSize": "0.9375rem",
-					"fontWeight": "500",
+					"fontWeight": "600",
 					"lineHeight": "1.2"
 				},
 				"spacing": {
@@ -656,7 +656,7 @@
 				"typography": {
 					"fontFamily": "var:preset|font-family|heading",
 					"fontSize": "1.375rem",
-					"fontWeight": "700",
+					"fontWeight": "600",
 					"textTransform": "uppercase",
 					"letterSpacing": "0.05em",
 					"lineHeight": "1"

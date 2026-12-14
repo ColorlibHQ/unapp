@@ -1,9 +1,9 @@
 === Unapp ===
 Contributors: colorlib
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.6.0
+Stable tag: 2.6.1
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Tags: blog, one-column, rtl-language-support, wide-blocks, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-site-editing, style-variations, template-editing, threaded-comments, translation-ready
@@ -125,6 +125,12 @@ Yes. Every section is a pattern: open the block inserter, choose the Patterns ta
 They are simple SVGs drawn for this theme — invented brand names for the logo cloud and duotone silhouettes for the team and testimonials. Nothing is licensed from a third party, so replace them with your own at any time.
 
 == Changelog ==
+
+= 2.6.1 =
+* Offer 480px and 800px versions of the bundled starter photos. Load layout and block variation CSS on demand. Use a lightweight browser dialog for simple mobile menus and keep WordPress controls for complex navigation. Tested on WordPress 7.2.
+* Use a compact header and footer on sites using the default template parts. Saved parts and starter-specific designs remain available.
+* Use system body text and one local Poppins weight for default headings, buttons and branding. Keep all five typography presets.
+* Load six block styles on demand and compact the CSS in distributed ZIPs. Update the theme description to reflect 19 starters and 232 section patterns.
 
 = 2.6.0 =
 * Nineteen free native starters, including Home Services, Cleaning, Salon & Barber, Coach & Consultant, Photographer and Nonprofit.

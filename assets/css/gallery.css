@@ -1,0 +1,8 @@
+/* Galleries: core drops to two across on small screens, which leaves a third
+   image alone on the last row. Go to a single column instead. */
+@media (max-width: 600px) {
+	.wp-block-gallery.has-nested-images.columns-3 > figure.wp-block-image:not(#individual-image),
+	.wp-block-gallery.has-nested-images.columns-default > figure.wp-block-image:not(#individual-image) {
+		width: 100%;
+	}
+}

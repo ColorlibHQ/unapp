@@ -71,10 +71,58 @@ jobs:
           UNAPP_PERSONALIZED_PREVIEW_DIR="$RUNNER_TEMP/unapp-personalized" PLAYWRIGHT_MODULE="$RUNNER_TEMP/unapp-design-browser/node_modules/playwright" node .dev/tests/personalized-preview-ui.cjs
           UNAPP_FINDER_PREVIEW_DIR="$RUNNER_TEMP/unapp-finder" PLAYWRIGHT_MODULE="$RUNNER_TEMP/unapp-design-browser/node_modules/playwright" node .dev/tests/starter-finder-ui.cjs
           mkdir -p "$RUNNER_TEMP/unapp-niches"
-          for starter in home-services cleaning salon coach photographer nonprofit; do
-            UNAPP_PREVIEW_STARTER="$starter" UNAPP_PREVIEW_OUTPUT="$RUNNER_TEMP/unapp-niches" UNAPP_PREVIEW_EDITOR=1 wp --path="$RUNNER_TEMP/unapp-wp" --skip-themes --skip-plugins eval-file "$GITHUB_WORKSPACE/.dev/render-starter.php"
+          for starter in saas portfolio agency shop restaurant fitness church blog realestate medical education events finance home-services cleaning salon coach photographer nonprofit; do
+            woo=
+            if [ "$starter" = shop ]; then woo=1; fi
+            UNAPP_PREVIEW_WOO="$woo" UNAPP_PREVIEW_STARTER="$starter" UNAPP_PREVIEW_OUTPUT="$RUNNER_TEMP/unapp-niches" UNAPP_PREVIEW_EDITOR=1 wp --path="$RUNNER_TEMP/unapp-wp" --skip-themes --skip-plugins eval-file "$GITHUB_WORKSPACE/.dev/render-starter.php"
           done
-          UNAPP_STARTER_PREVIEW_DIR="$RUNNER_TEMP/unapp-niches" UNAPP_STARTERS=home-services,cleaning,salon,coach,photographer,nonprofit PLAYWRIGHT_MODULE="$RUNNER_TEMP/unapp-design-browser/node_modules/playwright" node .dev/tests/starters.cjs
+          UNAPP_STARTER_PREVIEW_DIR="$RUNNER_TEMP/unapp-niches" PLAYWRIGHT_MODULE="$RUNNER_TEMP/unapp-design-browser/node_modules/playwright" node .dev/tests/starters.cjs
+      - name: Test the packaged theme against mobile performance budgets
+        if: matrix.wordpress == 'latest'
+        run: |
+          fixture="$RUNNER_TEMP/unapp-performance"
+          mkdir "$fixture"
+          sh .dev/build-zip.sh "$RUNNER_TEMP/unapp-packages"
+          cp .dev/editorial/growth/bench/* "$fixture/"
+          cd "$fixture"
+          cp -R "$RUNNER_TEMP/unapp-wp" site
+          unzip -q "$RUNNER_TEMP"/unapp-packages/unapp-[0-9]*.zip -d site/wp-content/themes
+          MYSQL_PWD=root mysql --host=127.0.0.1 --user=root -e 'CREATE DATABASE bench'
+          cat > site/wp-config.php <<'PHP'
+          <?php
+          define('DB_NAME','bench');
+          define('DB_HOST','127.0.0.1:3306');
+          define('DB_USER','root');
+          define('DB_PASSWORD','root');
+          define('DB_CHARSET','utf8mb4');
+          define('WP_HTTP_BLOCK_EXTERNAL',true);
+          define('DISABLE_WP_CRON',true);
+          define('DISALLOW_FILE_MODS',true);
+          define('WP_ENVIRONMENT_TYPE','local');
+          $table_prefix='test_';
+          require_once __DIR__.'/wp-settings.php';
+          PHP
+          npm install --prefix "$fixture" --ignore-scripts --no-audit --no-fund lighthouse@13.4.1
+          export LIGHTHOUSE_ROOT="$fixture/node_modules/lighthouse/"
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/unapp-design-browser/node_modules/playwright"
+          export CHROME_PATH="$(node -p 'require(process.env.PLAYWRIGHT_MODULE).chromium.executablePath()')"
+          php setup.php
+          php switch.php unapp
+          php -d opcache.enable_cli=0 -S 127.0.0.1:18864 -t site > http.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          node check-candidate.cjs "$GITHUB_WORKSPACE"
+          node benchmark.mjs --unapp
+          node benchmark.mjs --unapp --gzip
+          node budget.cjs
+          node budget.cjs bench-gzip.json
+      - name: Save mobile benchmark runs
+        if: always() && matrix.wordpress == 'latest'
+        uses: actions/upload-artifact@v4
+        with:
+          name: mobile-benchmark
+          path: ${{ runner.temp }}/unapp-performance/bench*.json
+          retention-days: 14
       - name: Save editor fixture diagnostics
         if: failure() && matrix.wordpress == 'latest'
         uses: actions/upload-artifact@v4

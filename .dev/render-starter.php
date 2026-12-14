@@ -41,6 +41,8 @@ try {
 	}
 	wp_set_current_user( $admins[0]->ID );
 	require $root . '/functions.php';
+	// WP-CLI already ran init before loading the theme in this export.
+	unapp_block_styles();
 	foreach ( glob( $root . '/patterns/*.php' ) as $file ) {
 		$headers = get_file_data( $file, array( 'title' => 'Title', 'slug' => 'Slug' ) );
 		ob_start();

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.6.1 — 2026-12-14
+
+- Offer 480px and 800px versions of the bundled starter photos. Load layout and block variation CSS on demand. Use a lightweight browser dialog for simple mobile menus and keep WordPress controls for complex navigation. Tested on WordPress 7.2.
+- Use a compact header and footer on sites using the default template parts. Saved parts and starter-specific designs remain available.
+- Use system body text and one local Poppins weight for default headings, buttons and branding. Keep all five typography presets.
+- Load six block styles on demand and compact the CSS in distributed ZIPs. Update the theme description to reflect 19 starters and 232 section patterns.
+
 ## 2.6.0 — 2026-10-28
 
 - Added optional service-card names/descriptions to nine compatible starters, shared by personalized previews, homepage/supporting-page imports and later page expansion. Business profile updates preserve directly edited fields; blank rows retain content. Prices, images, icons and buttons stay native and unchanged. Service setup uses nonce-protected native POST Continue/Back forms for long or multilingual copy.

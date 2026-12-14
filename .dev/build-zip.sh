@@ -35,6 +35,8 @@ rsync -a --quiet \
 	--exclude 'node_modules' \
 	./ "$OUT/unapp/"
 
+python3 "$ROOT/.dev/package_css.py" "$OUT/unapp"
+
 cd "$OUT"
 zip -qr "unapp-$VERSION.zip" unapp
 rm -rf unapp
