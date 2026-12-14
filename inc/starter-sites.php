@@ -228,8 +228,9 @@ function unapp_get_starter_sites() {
 		'shop'      => array(
 			'title'    => __( 'Shop', 'unapp' ),
 			'summary'  => __( 'A storefront: hero, newest products, the promises that matter, how it is made and delivery answers. Needs WooCommerce.', 'unapp' ),
-			'cta'      => __( 'Shop everything', 'unapp' ),
-			'cta_page' => 'products',
+			'header'   => 'unapp/header-simple',
+			'cta'      => __( 'Shop the collection', 'unapp' ),
+			'cta_page' => 'shop',
 			'style'    => 'emerald',
 			'colors'   => 'colors-2-emerald',
 			'type'     => 'typography-5-geometric',
@@ -1317,12 +1318,29 @@ function unapp_apply_starter_header( $site, $created = array() ) {
  * personalized preview and import. Only the initial row arrangement varies.
  */
 function unapp_starter_header_pattern( $site ) {
+	if ( 'unapp/header-simple' === ( $site['header'] ?? '' ) ) {
+		$markup = unapp_get_pattern_markup( $site['header'] );
+		if ( 'shop' !== ( $site['thumb'] ?? '' ) ) {
+			return $markup;
+		}
+
+		// WooCommerce's automatic placement depends on when the store was
+		// installed. Fill any missing slots once, including in private previews.
+		$controls = '';
+		if ( ! has_block( 'woocommerce/customer-account', $markup ) ) {
+			$controls .= '<!-- wp:woocommerce/customer-account {"displayStyle":"icon_only","iconStyle":"line","iconClass":"wc-block-customer-account__account-icon","style":{"typography":{"fontSize":"0.8125rem"}}} /-->';
+		}
+		if ( ! has_block( 'woocommerce/mini-cart', $markup ) ) {
+			$controls .= '<!-- wp:woocommerce/mini-cart {"style":{"typography":{"fontSize":"0.8125rem"}}} /-->';
+		}
+		return preg_replace( '~<!-- wp:navigation(?: \{.*?\})? /-->~', '$0' . $controls, $markup, 1 );
+	}
 	$markup = unapp_get_pattern_markup( 'unapp/header' );
 	$slug   = $site['thumb'] ?? '';
 	$rows   = array(
 		'masthead' => array( 'blog', 'salon', 'restaurant', 'church' ),
 		'studio'   => array( 'portfolio', 'photographer', 'agency', 'events' ),
-		'store'    => array( 'shop', 'fitness', 'home-services' ),
+		'store'    => array( 'fitness', 'home-services' ),
 	);
 	foreach ( $rows as $layout => $starters ) {
 		if ( in_array( $slug, $starters, true ) ) {
@@ -1335,6 +1353,14 @@ function unapp_starter_header_pattern( $site ) {
 
 /** Pure header generation, retaining the original action for reset. */
 function unapp_starter_header_markup( $site, $created = array() ) {
+	// Simple navigation keeps the main actions in the page.
+	if ( 'unapp/header-simple' === ( $site['header'] ?? '' ) ) {
+		$markup = unapp_starter_header_pattern( $site );
+		if ( ! unapp_design_find_block( parse_blocks( $markup ), 'core/navigation' ) ) {
+			return new WP_Error( 'unapp_missing_pattern', __( 'The starter header could not be prepared.', 'unapp' ) );
+		}
+		return $markup;
+	}
 	$default = _x( 'Get Premium', 'Header call-to-action button', 'unapp' );
 	$label   = empty( $site['cta'] ) ? $default : $site['cta'];
 	$url     = unapp_starter_cta_url( $site, $created );

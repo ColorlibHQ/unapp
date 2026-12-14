@@ -355,9 +355,9 @@ function unapp_wizard_render_brand( $starter ) {
 		</h2>
 		<p class="unapp-wizard__lede"><?php esc_html_e( 'Everything here is optional and everything can be changed later. Leaving a field alone keeps what the site already has.', 'unapp' ); ?></p>
 		<fieldset class="unapp-wizard__panel"><legend><h3><?php esc_html_e( 'How much website do you need?', 'unapp' ); ?></h3></legend>
-			<p><label><input type="radio" name="layout" value="one-page" <?php checked( $carried ? $carried['layout'] : 'one-page', 'one-page' ); ?>> <strong><?php esc_html_e( 'One-page website (recommended)', 'unapp' ); ?></strong> — <?php esc_html_e( 'A complete homepage with section navigation. Add supporting pages later without rebuilding.', 'unapp' ); ?></label></p>
-			<p><label><input type="radio" name="layout" value="full" <?php checked( $carried ? $carried['layout'] : 'one-page', 'full' ); ?>> <strong><?php esc_html_e( 'Full website', 'unapp' ); ?></strong> — <?php esc_html_e( 'The homepage, all supporting pages and a blog page.', 'unapp' ); ?></label></p>
-			<?php if ( 'shop' === $starter ) : ?><p class="description"><?php esc_html_e( 'The Shop starter still needs WooCommerce and its store pages in either mode.', 'unapp' ); ?></p><?php endif; ?>
+			<p><label><input type="radio" name="layout" value="full" <?php checked( $carried ? $carried['layout'] : 'full', 'full' ); ?>> <strong><?php esc_html_e( 'Full website', 'unapp' ); ?></strong> — <?php esc_html_e( 'Match the live demo with its homepage, supporting pages, menu and blog. Posts and products come from your site.', 'unapp' ); ?></label></p>
+			<p><label><input type="radio" name="layout" value="one-page" <?php checked( $carried ? $carried['layout'] : 'full', 'one-page' ); ?>> <strong><?php esc_html_e( 'One-page website', 'unapp' ); ?></strong> — <?php esc_html_e( 'A complete homepage with section navigation. Add supporting pages later without rebuilding.', 'unapp' ); ?></label></p>
+			<?php if ( 'shop' === $starter ) : ?><p class="description"><?php esc_html_e( 'Shop needs WooCommerce and its store pages. The compact header leaves room for account and cart controls.', 'unapp' ); ?></p><?php endif; ?>
 		</fieldset>
 		<details class="unapp-wizard__panel"><summary><?php esc_html_e( 'Choose homepage sections (optional)', 'unapp' ); ?></summary>
 			<p><?php esc_html_e( 'Keep the complete starter, or uncheck sections you do not need. The introduction, closing action and final notice stay in place. This changes the homepage only; full-site supporting pages are still included.', 'unapp' ); ?></p>

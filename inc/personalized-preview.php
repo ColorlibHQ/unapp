@@ -33,9 +33,14 @@ function unapp_prepare_starter_choices( $site, $brand ) {
 	foreach ( $pages as $key => $markup ) {
 		$pages[ $key ] = unapp_service_cards_prepare( unapp_personalize_starter( $markup, $business ), $site, $business );
 		if ( ! empty( $brand['profile_enabled'] ) ) {
-			$pages[ $key ] = unapp_business_prepare_markup( $pages[ $key ], $business, 'home' === $key );
+			// A site title alone should not erase a niche-specific introduction.
+			$fields = $business;
+			if ( empty( $site['one_page'] ) && empty( $fields['location'] ) ) {
+				unset( $fields['name'] );
+			}
+			$pages[ $key ] = unapp_business_prepare_markup( $pages[ $key ], $fields, 'home' === $key );
 			if ( in_array( $key, array( 'home', 'contact' ), true ) ) {
-				$pages[ $key ] .= unapp_business_card( $business, 'home' === $key ? 'business-details' : '' );
+				$pages[ $key ] .= unapp_business_card( $business, 'home' === $key ? 'business-details' : '', false, empty( $site['one_page'] ) );
 			}
 		}
 		if ( 'home' === $key ) {
@@ -83,26 +88,12 @@ function unapp_personalized_preview_data( $slug, $brand ) {
 			$menu .= '<!-- wp:navigation-link ' . serialize_block_attributes( array( 'label' => $page['title'], 'url' => '#unapp-preview-notice' ) ) . ' /-->';
 		}
 	}
-	$inline_menu = static function ( $markup ) use ( $menu ) {
-		$walk = static function ( $blocks ) use ( &$walk, $menu ) {
-			foreach ( $blocks as &$block ) {
-				if ( 'core/navigation' === $block['blockName'] ) {
-					unset( $block['attrs']['ref'] );
-					$block['innerBlocks'] = parse_blocks( $menu );
-					$block['innerContent'] = array_fill( 0, count( $block['innerBlocks'] ), null );
-					$block['innerHTML'] = '';
-				} else { $block['innerBlocks'] = $walk( $block['innerBlocks'] ); }
-			}
-			return $blocks;
-		};
-		return serialize_blocks( $walk( parse_blocks( $markup ) ) );
-	};
 	$header = unapp_starter_header_markup( $site );
 	if ( is_wp_error( $header ) ) { return $header; }
 	$footer = unapp_starter_footer_markup( $site );
-	$markup = '<!-- wp:group {"tagName":"header","layout":{"type":"default"}} --><header class="wp-block-group">' . $inline_menu( $header ) . '</header><!-- /wp:group -->'
+	$markup = '<!-- wp:group {"tagName":"header","layout":{"type":"default"}} --><header class="wp-block-group">' . unapp_starter_preview_menu( $header, $menu ) . '</header><!-- /wp:group -->'
 		. '<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} --><main class="wp-block-group">' . $draft['pages']['home'] . '</main><!-- /wp:group -->'
-		. '<!-- wp:group {"tagName":"footer","layout":{"type":"default"}} --><footer class="wp-block-group">' . $inline_menu( $footer ) . '</footer><!-- /wp:group -->';
+		. '<!-- wp:group {"tagName":"footer","layout":{"type":"default"}} --><footer class="wp-block-group">' . unapp_starter_preview_menu( $footer, $menu ) . '</footer><!-- /wp:group -->';
 	$variation = unapp_compose_variation( $site['colors'] ?? '', $site['type'] ?? '' );
 	if ( ! $variation ) { $variation = wp_json_file_decode( get_theme_file_path( 'styles/' . $site['style'] . '.json' ), array( 'associative' => true ) ); }
 	unset( $variation['$schema'], $variation['title'], $variation['slug'] );

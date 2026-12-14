@@ -36,7 +36,7 @@ The **Launch checklist** flags unfinished starter content and links to the pages
 
 Preview a starter at desktop, tablet or mobile width before applying it. The wizard personalizes sample emails and phone numbers, and **Undo this setup** restores the prior site settings and design while protecting later edits.
 
-Start with the recommended **One-page website**, or choose a full site. Optional colors and typography keep their starter defaults. **Appearance → Business profile** updates shared public details while preserving fields edited directly in WordPress. Add supporting pages later without rebuilding the homepage or design; custom navigation stays intact.
+Keep **Full website** to match the demo layout, or select **One-page website** for section navigation. Shop uses Simple navigation and keeps its main action in the hero. [Optional demo content](https://docs.colorlib.com/unapp/starters/#sample-content) supplies sample posts and Shop products for a test site. Optional colors and typography keep their starter defaults. **Appearance → Business profile** updates shared public details while preserving fields edited directly in WordPress. Add supporting pages later without rebuilding the homepage or design; custom navigation stays intact.
 
 Compatible service-based starters offer **Personalize service cards (optional)** in setup and Business profile. Enter real names and descriptions once to fill native cards on the homepage and supporting pages, including pages added later. Blank rows retain existing copy; prices, images and actions are preserved. Direct edits in WordPress take priority over later shared updates.
 

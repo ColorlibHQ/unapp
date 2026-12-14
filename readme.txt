@@ -3,7 +3,7 @@ Contributors: colorlib
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.6.2
+Stable tag: 2.6.3
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Tags: blog, one-column, rtl-language-support, wide-blocks, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-site-editing, style-variations, template-editing, threaded-comments, translation-ready
@@ -90,7 +90,7 @@ The wizard's optional homepage section picker lets you omit unneeded sections wh
 
 Appearance → Finish your website is the return point after setup: business details, branding, homepage editing, contact forms and launch checks, with a suggested next step. Its main-action selector connects generated header, hero and closing buttons to calls, email, bookings, quotes or your WooCommerce Shop page. It preserves secondary links and directly edited buttons. Call/email actions follow Business profile updates; Keep starter buttons restores original actions. All editing remains native to WordPress.
 
-The starter wizard recommends a one-page website with a complete homepage and section navigation. Choose Full website for supporting pages and a Blog page. Colors, fonts, location, services and opening hours are optional; Shop still requires WooCommerce and its store pages.
+Full website matches the live demo layout, including supporting pages and a Blog page. Choose One-page website for section navigation. The theme uses your own posts and products. Optional sample imports are available at https://docs.colorlib.com/unapp/starters/#sample-content. Colors, fonts, location, services and opening hours are optional; Shop still requires WooCommerce and its store pages.
 
 Appearance → Business profile updates shared public details created by the wizard on the current starter's pages and footer. Directly edited fields, older pages and other demo copy are preserved. Review your content before launch. Add supporting pages later without rebuilding your homepage or design. An untouched starter menu expands automatically; custom menus stay intact. The latest page addition has a guarded Undo under Starter Sites.
 
@@ -125,6 +125,10 @@ Yes. Every section is a pattern: open the block inserter, choose the Patterns ta
 They are simple SVGs drawn for this theme — invented brand names for the logo cloud and duotone silhouettes for the team and testimonials. Nothing is licensed from a third party, so replace them with your own at any time.
 
 == Changelog ==
+
+= 2.6.3 =
+
+* Match the live demo layouts by default with Full website. Shop uses Simple navigation with the main action in the hero. Preserve the starter introduction and omit empty business cards when only a site name is supplied. Existing sites keep their saved layouts.
 
 = 2.6.2 =
 * Give all 19 starters distinct opening layouts and refresh the starter finder previews. Saved pages keep their existing designs.

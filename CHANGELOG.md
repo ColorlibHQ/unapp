@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.6.3 — 2026-12-14
+
+- Match the live demo layouts by default with Full website. Shop uses Simple navigation with the main action in the hero. Preserve the starter introduction and omit empty business cards when only a site name is supplied. Existing sites keep their saved layouts.
+- Show the same supporting links and Blog in the starter preview and the installed menu.
+
 ## 2.6.2 — 2026-12-14
 
 - Differentiate all 19 starter designs with native blocks, responsive imagery and niche-specific page layouts. Refresh the finder thumbnails.

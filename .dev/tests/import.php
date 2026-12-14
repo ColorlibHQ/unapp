@@ -71,6 +71,32 @@ try {
 		$result = unapp_prepare_starter( $site );
 		$expect( 'shop' === $slug ? is_wp_error( $result ) && 'unapp_missing_requirement' === $result->get_error_code() : is_array( $result ), "preflight: $slug " . ( is_wp_error( $result ) ? $result->get_error_message() : '' ) );
 	}
+	$shop = $sites['shop'];
+	$shop_header = unapp_starter_header_markup( $shop );
+	$expect( unapp_get_pattern_markup( 'unapp/header-simple' ) === preg_replace( '~<!-- wp:woocommerce/[^>]+-->~', '', $shop_header ) && false === strpos( $shop_header, 'wp:button' ), 'Shop uses the live Simple navigation pattern without a duplicate action' );
+	$expect( 1 === substr_count( $shop_header, 'wp:woocommerce/customer-account ' ) && 1 === substr_count( $shop_header, 'wp:woocommerce/mini-cart ' ), 'Shop has one native account and one cart even without automatic placement' );
+	$expect( $shop_header === unapp_starter_header_markup( unapp_one_page_site( $shop ) ), 'One-page Shop uses the compact header too' );
+	$expect( false !== strpos( unapp_starter_preview_menu( unapp_starter_footer_markup( $shop ), '' ), 'Everything in stock' ), 'Preview preserves the custom Shop footer menu' );
+	$demo_brand = unapp_wizard_brand_from( array( 'site_title' => 'My Studio', 'layout' => 'full' ) );
+	foreach ( $sites as $slug => $site ) {
+		if ( 'shop' === $slug ) { continue; }
+		$demo = unapp_prepare_starter_choices( $site, array() );
+		$wizard = unapp_prepare_starter_choices( $site, $demo_brand );
+		$expect( is_array( $wizard ) && is_array( $demo ), "parity: $slug wizard and demo prepare" );
+		$expected = unapp_design_find_block( parse_blocks( $demo['pages']['home'] ), 'core/paragraph' );
+		$actual = unapp_design_find_block( parse_blocks( $wizard['pages']['home'] ), 'core/paragraph' );
+		$expect( $expected['innerHTML'] === $actual['innerHTML'], "parity: $slug retains its introduction" );
+		$finder = unapp_starter_preview_data( $slug );
+		$menu = unapp_design_find_block( parse_blocks( $finder['markup'] ), 'core/navigation' );
+		$labels = array_column( array_column( $menu['innerBlocks'], 'attrs' ), 'label' );
+		$expect( array_merge( array_column( $site['pages'], 'title' ), array( 'Blog' ) ) === $labels, "parity: $slug preview matches full menu" );
+	}
+	$blog = unapp_starter_preview_data( 'saas', 'blog' );
+	$expect( is_array( $blog ) && false !== strpos( $blog['markup'], 'wp:post-template' ), 'Blog preview includes the native post grid' );
+	$empty_card = unapp_business_card( array( 'name' => 'My Studio' ), 'business-details', false, true );
+	$expect( false !== strpos( do_blocks( $empty_card ), 'unapp-business-profile--empty' ), 'Name alone keeps the editable profile out of the layout' );
+	$expect( false === strpos( do_blocks( str_replace( 'My Studio', 'Edited name', $empty_card ) ), 'unapp-business-profile--empty' ), 'Hand edits are never hidden' );
+	$expect( '' === do_blocks( unapp_business_card( array(), '', true, true ) ), 'No empty footer profile' );
 	parse_str( wp_parse_url( unapp_starter_preview_url( 'saas', 'features' ), PHP_URL_QUERY ), $preview_query );
 	$expect( 'saas' === $preview_query['starter'] && 'features' === $preview_query['preview_page'] && wp_verify_nonce( $preview_query['_wpnonce'], 'unapp_preview_saas' ), 'preview URLs carry valid, unescaped parameters' );
 	$preview_count = (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$wpdb->posts}" );
