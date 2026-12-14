@@ -1,0 +1,264 @@
+/* A product launch, a studio, a publication and a conference each give
+   different weight to the title, artwork and first action. */
+.unapp-hero-saas {
+	background: linear-gradient(175deg, var(--wp--preset--color--base) 30%, var(--wp--preset--color--surface));
+	padding-block: var(--wp--preset--spacing--60) 0 !important;
+}
+
+.unapp-hero-saas > .wp-block-columns {
+	flex-direction: column;
+	gap: var(--wp--preset--spacing--50);
+	text-align: center;
+}
+
+.unapp-hero-saas .wp-block-column {
+	width: min(100%, 840px);
+	flex-basis: auto !important;
+}
+
+.unapp-hero-saas .wp-block-column:last-child {
+	width: min(100%, 900px);
+}
+
+.unapp-hero-saas :is(h1, p) {
+	text-align: center;
+	margin-inline: auto;
+}
+
+.unapp-hero-saas .wp-block-buttons {
+	justify-content: center;
+}
+
+.unapp-hero-saas .wp-block-image {
+	overflow: hidden;
+	box-shadow: var(--wp--preset--shadow--card-strong);
+	border-radius: 20px;
+}
+
+/* A graphic designer's folio. The first work sits underneath the oversized
+   title, alongside the introduction and commission links. */
+.unapp-hero-portfolio {
+	padding-block: var(--wp--preset--spacing--50) !important;
+}
+
+.unapp-hero-portfolio h1 {
+	font-size: clamp(3rem, 7vw, 7rem) !important;
+	letter-spacing: -.055em;
+}
+
+@media (min-width: 900px) {
+	.unapp-hero-portfolio > .wp-block-columns {
+		display: grid !important;
+		grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+		gap: 1.25rem 3rem;
+	}
+
+	.unapp-hero-portfolio .wp-block-column:first-child {
+		display: contents;
+	}
+
+	.unapp-hero-portfolio .wp-block-column:first-child > * {
+		margin: 0;
+		grid-column: 2;
+	}
+
+	.unapp-hero-portfolio .wp-block-column:first-child > :is(:first-child, h1) {
+		grid-column: 1 / -1;
+	}
+
+	.unapp-hero-portfolio .wp-block-column:last-child {
+		grid-column: 1;
+		grid-row: 3 / span 3;
+	}
+
+	.unapp-hero-portfolio .wp-block-column:first-child > h1 + p {
+		align-self: end;
+	}
+}
+
+.unapp-hero-agency {
+	background: linear-gradient(110deg, var(--wp--preset--color--surface) 63%, var(--wp--preset--color--primary) 63%);
+}
+
+.unapp-hero-agency .wp-block-image {
+	transform: rotate(4deg);
+	box-shadow: var(--wp--preset--shadow--card-strong);
+	border-radius: 20px;
+	max-width: 93%;
+	margin-inline: auto;
+}
+
+.unapp-hero-agency h1 {
+	letter-spacing: -.04em;
+}
+
+.unapp-hero-blog {
+	padding-block: var(--wp--preset--spacing--50) !important;
+}
+
+.unapp-hero-blog > .wp-block-columns {
+	border-block: 3px double var(--wp--preset--color--contrast);
+	padding-block: var(--wp--preset--spacing--50);
+}
+
+.unapp-hero-blog h1 {
+	font-size: clamp(2.5rem, 4.7vw, 5rem) !important;
+	font-style: italic;
+}
+
+.unapp-hero-blog .wp-block-image img {
+	border-radius: 0 !important;
+}
+
+:is(.unapp-hero-blog, .unapp-hero-portfolio, .unapp-hero-finance) .is-style-outline .wp-block-button__link {
+	border-color: transparent;
+	color: var(--wp--preset--color--contrast);
+	text-decoration: underline;
+	text-underline-offset: .3em;
+	background: transparent;
+}
+
+.unapp-hero-events {
+	background: radial-gradient(circle at 15% 0%, var(--wp--preset--color--surface), transparent 58%);
+	padding-block: var(--wp--preset--spacing--60) !important;
+}
+
+.unapp-hero-events > .wp-block-columns {
+	flex-direction: row-reverse;
+}
+
+.unapp-hero-events .wp-block-column:first-child > p:first-child {
+	display: inline-block;
+	border-block: 2px solid currentColor;
+	padding-block: .6em;
+	font-size: 1.25rem !important;
+	font-weight: 700;
+}
+
+.unapp-hero-events h1 {
+	font-size: clamp(3rem, 5vw, 5.5rem) !important;
+	letter-spacing: -.05em;
+}
+
+.unapp-hero-events .wp-block-button__link {
+	border-radius: 0;
+}
+
+.unapp-hero-finance {
+	padding-block: var(--wp--preset--spacing--60) !important;
+}
+
+.unapp-hero-finance .wp-block-column:first-child {
+	border-inline-start: 4px solid var(--wp--preset--color--primary);
+	padding-inline-start: var(--wp--preset--spacing--50);
+}
+
+.unapp-hero-finance h1 {
+	max-width: 16ch;
+}
+
+@media (max-width: 899px) {
+	.unapp-hero-portfolio > .wp-block-columns {
+		flex-direction: column;
+	}
+
+	.unapp-hero-portfolio h1 {
+		font-size: clamp(2.5rem, 10.6vw, 4rem) !important;
+	}
+
+	.unapp-hero-agency {
+		background: linear-gradient(165deg, var(--wp--preset--color--surface) 64%, var(--wp--preset--color--primary) 64%);
+	}
+
+	.unapp-hero-finance .wp-block-column:first-child {
+		padding-inline-start: 0;
+		border: 0;
+		border-top: 4px solid var(--wp--preset--color--primary);
+		padding-top: 1rem;
+	}
+}
+
+@media (max-width: 781px) {
+	:is(.unapp-hero-events, .unapp-hero-blog) .wp-block-image {
+		max-width: 360px;
+		margin-inline: auto;
+	}
+
+
+	.unapp-hero-blog {
+		padding-block: 0 !important;
+	}
+
+	.unapp-hero-events .wp-block-column:first-child > p:first-child {
+		font-size: 1rem !important;
+	}
+}
+
+/* On phones place the first project immediately under the designer's name.
+   The action stays above the fold even on compact screens. */
+@media (max-width: 781px) {
+	:is(.unapp-hero-portfolio, .unapp-hero-blog, .unapp-hero-events) > .wp-block-columns {
+		display: grid !important;
+		grid-template-columns: minmax(0, 1fr);
+		gap: 1rem;
+	}
+
+	:is(.unapp-hero-portfolio, .unapp-hero-blog, .unapp-hero-events) .wp-block-column:first-child {
+		display: contents;
+	}
+
+	:is(.unapp-hero-portfolio, .unapp-hero-blog, .unapp-hero-events) .wp-block-column:first-child > * {
+		margin: 0;
+	}
+
+	.unapp-hero-portfolio .wp-block-column:last-child {
+		grid-row: 3;
+		max-width: min(100%, 300px);
+		justify-self: center;
+	}
+
+	.unapp-hero-portfolio p.has-large-font-size {
+		font-size: 1rem !important;
+	}
+
+	.unapp-hero-blog > .wp-block-columns {
+		grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+	}
+
+	.unapp-hero-blog .wp-block-column:first-child > * {
+		grid-column: 1 / -1;
+	}
+
+	.unapp-hero-blog .wp-block-column:first-child > h1 {
+		grid-column: 1;
+		font-size: clamp(1.7rem, 7vw, 2.8rem) !important;
+	}
+
+	.unapp-hero-blog .wp-block-column:last-child {
+		grid-area: 2 / 2;
+	}
+
+	.unapp-hero-events > .wp-block-columns {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	}
+
+	.unapp-hero-events .wp-block-column:first-child > :not(:first-child) {
+		grid-column: 1 / -1;
+	}
+
+	.unapp-hero-events .wp-block-column:last-child {
+		grid-area: 1 / 2;
+	}
+
+	.unapp-hero-events h1 {
+		font-size: clamp(2.2rem, 9.5vw, 4rem) !important;
+	}
+}
+
+@media (max-width: 359px) {
+	.unapp-hero-portfolio .wp-block-column:last-child {
+		grid-row: 4;
+		max-width: 65%;
+		justify-self: start;
+	}
+}

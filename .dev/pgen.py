@@ -902,17 +902,27 @@ def section_std(inner, *, variation=None, bg=None, gradient=None, text=None,
                    custom_text=custom_text, class_name=class_name)
 
 
-def starter_hero(eyebrow_text, title, lead, image_file, image_alt, actions, note=None):
-    """Readable introductory copy, two real actions and uncropped 4:3 artwork."""
+def starter_hero(starter, eyebrow_text, title, lead, image_file, image_alt, actions, note=None):
+    """Two editable columns remain available for the native section swaps."""
+    # The percentage also sets the front-end responsive image hint. Wide
+    # covers span the entire frame, even when the text floats above them.
+    media_width = {
+        "photographer": 100, "realestate": 100, "fitness": 100, "church": 100,
+        "shop": 60, "salon": 45, "education": 44, "restaurant": 46,
+        "blog": 30, "finance": 34, "events": 42, "medical": 40,
+        "coach": 40, "home-services": 42, "cleaning": 100, "nonprofit": 54,
+    }[starter]
     copy = (eyebrow(eyebrow_text, align="left") + "\n" +
             h1(title, size="xxx-large", line_height="1.05") + "\n" +
             para(lead, color="muted", size="large") + "\n" +
             buttons(actions, gap="20", class_name="unapp-starter-actions"))
     if note:
         copy += "\n" + para(note, color="muted", size="small")
+    art = image(uri(image_file), image_alt, radius=CARD_RADIUS, aspect="4/3", scale="cover")
     return section_std(
-        split(copy, image(uri(image_file), image_alt, radius=CARD_RADIUS, aspect="4/3", scale="cover")),
-        gap="0", class_name="unapp-starter-hero")
+        split(copy, art, left_width="100%" if media_width == 100 else f"{100-media_width}%",
+              right_width=f"{media_width}%"),
+        gap="0", class_name="unapp-starter-hero unapp-hero-" + starter)
 
 
 GRADIENT_ELEMENTS = {

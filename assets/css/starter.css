@@ -81,3 +81,34 @@
 		width: 100%;
 	}
 }
+
+/* Starter headers keep the native logo, menu and action in document order. */
+@media (min-width: 1000px) {
+	.unapp-header-masthead {
+		flex-direction: column;
+		gap: var(--wp--preset--spacing--30);
+	}
+
+	.unapp-header-masthead .wp-block-site-title {
+		font-size: clamp(1.5rem, 2.4vw, 2.25rem);
+		text-transform: none;
+		letter-spacing: -.025em;
+	}
+
+	.unapp-header-studio .wp-block-site-title {
+		font-size: 1.4rem;
+		text-transform: none;
+		letter-spacing: -.04em;
+	}
+
+	.unapp-header-studio .wp-block-button__link {
+		background: transparent;
+		color: var(--wp--preset--color--contrast);
+		text-decoration: underline;
+		text-underline-offset: .3em;
+	}
+
+	.unapp-header-store .wp-block-button__link {
+		border-radius: 3px;
+	}
+}

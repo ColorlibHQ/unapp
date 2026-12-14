@@ -17,7 +17,7 @@ body = section(
         column(image(uri("assets/images/showcase/portfolio-showcase.svg"), tattr("Nordwell Coffee identity: forest-green wordmark and apricot packaging"), radius="20px"),
                width="48%", vertical_align="center"),
     ], align="wide", gap="60", vertical_align="center"),
-    pad=("70", "70"), gap="0", class_name="unapp-starter-hero")
+    pad=("70", "70"), gap="0", class_name="unapp-starter-hero unapp-hero-portfolio")
 write_pattern("portfolio-hero", title="Portfolio: introduction", cats=P,
               keywords="portfolio, hero, designer, introduction, personal",
               desc="A work-led introduction with a brand study, project links and an indicative starting price.",
@@ -96,6 +96,7 @@ write_pattern("portfolio-services", title="Portfolio: services and rates", cats=
 # ============================================================ CHURCH
 C = "unapp, unapp_church, banner, featured"
 body = starter_hero(
+    "church",
     t('Riverside Church · Everyone welcome', "Starter hero eyebrow"),
     t('A place to belong. Room to be yourself.'),
     t('Join us on Sunday for community, conversation and worship. Come with questions, bring the family or simply come as you are.'),

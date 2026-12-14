@@ -5,6 +5,7 @@ B = "unapp, unapp_blog, unapp_content, posts, query"
 
 # ---------------------------------------------------------------- magazine masthead
 body = starter_hero(
+    "blog",
     t('The Slow Build · Independent essays', "Starter hero eyebrow"),
     t('Good software starts with care.'),
     t('Essays on the craft of building software, the people behind it and the decisions that last. A thoughtful read, most Fridays.'),

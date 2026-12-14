@@ -42,7 +42,7 @@ function unapp_starter_preview_data( $slug, $page = 'home' ) {
 	unset( $variation['$schema'], $variation['title'], $variation['slug'] );
 	$variation = unapp_key_presets_by_origin( $variation );
 	$variation['version'] = WP_Theme_JSON::LATEST_SCHEMA;
-	$header = unapp_get_pattern_markup( 'unapp/header' );
+	$header = unapp_starter_header_pattern( $site );
 	$menu = '';
 	foreach ( array( 'home' => array( 'title' => __( 'Home', 'unapp' ) ) ) + $site['pages'] as $key => $definition ) {
 		$menu .= '<!-- wp:navigation-link ' . serialize_block_attributes( array( 'label' => $definition['title'], 'url' => unapp_starter_preview_url( $slug, $key ) ) ) . ' /-->';

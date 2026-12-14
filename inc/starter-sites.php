@@ -173,7 +173,7 @@ function unapp_get_starter_sites() {
 		),
 		'restaurant' => array(
 			'title'    => __( 'Restaurant', 'unapp' ),
-			'summary'  => __( 'A cover hero, the week’s menu, the kitchen, reviews, opening hours and a booking band.', 'unapp' ),
+			'summary'  => __( 'A plated dish, the week’s menu, the kitchen, reviews, opening hours and a booking band.', 'unapp' ),
 			'cta'      => __( 'Request a table', 'unapp' ),
 			'cta_page' => 'contact',
 			'style'    => 'harvest',
@@ -1312,6 +1312,27 @@ function unapp_apply_starter_header( $site, $created = array() ) {
 	return '' === $markup ? unapp_set_part_to_pattern( 'header', __( 'Header', 'unapp' ), '' ) : unapp_save_part( 'header', __( 'Header', 'unapp' ), $markup );
 }
 
+/**
+ * Keep the same native logo, navigation and main action across the finder,
+ * personalized preview and import. Only the initial row arrangement varies.
+ */
+function unapp_starter_header_pattern( $site ) {
+	$markup = unapp_get_pattern_markup( 'unapp/header' );
+	$slug   = $site['thumb'] ?? '';
+	$rows   = array(
+		'masthead' => array( 'blog', 'salon', 'restaurant', 'church' ),
+		'studio'   => array( 'portfolio', 'photographer', 'agency', 'events' ),
+		'store'    => array( 'shop', 'fitness', 'home-services' ),
+	);
+	foreach ( $rows as $layout => $starters ) {
+		if ( in_array( $slug, $starters, true ) ) {
+			// Update both the block delimiter and the saved class attribute.
+			return str_replace( 'unapp-header-row"', 'unapp-header-row unapp-header-' . $layout . '"', $markup );
+		}
+	}
+	return $markup;
+}
+
 /** Pure header generation, retaining the original action for reset. */
 function unapp_starter_header_markup( $site, $created = array() ) {
 	$default = _x( 'Get Premium', 'Header call-to-action button', 'unapp' );
@@ -1323,7 +1344,7 @@ function unapp_starter_header_markup( $site, $created = array() ) {
 		return '';
 	}
 
-	$markup = unapp_get_pattern_markup( 'unapp/header' );
+	$markup = unapp_starter_header_pattern( $site );
 
 	// The pattern prints the label through esc_html_x(), so compare against the
 	// escaped form: a translation containing an apostrophe or an ampersand never

@@ -95,8 +95,15 @@ async function serve( route, fixture ) {
 				++checks;
 				const result = await page.evaluate( () => {
 					const hero = document.querySelector( '.unapp-starter-hero' );
+					const photo = hero.querySelector( 'img' ).getBoundingClientRect();
+					const frame = hero.getBoundingClientRect();
+					const heading = hero.querySelector( 'h1' ).getBoundingClientRect();
 					const buttons = [ ...hero.querySelectorAll( '.unapp-starter-actions a' ) ];
 					return {
+						layout: [ ...hero.classList ].find( name => name.startsWith( 'unapp-hero-' ) ),
+						left: photo.left < heading.left, above: photo.bottom <= heading.top + 1,
+						contained: photo.width > 0 && photo.height > 0 && photo.bottom <= frame.bottom + 2 && photo.top >= frame.top - 2,
+						lanes: [ ...document.querySelectorAll( '.unapp-services-home-services .unapp-grid-3, .unapp-services-salon .unapp-grid-3, .unapp-process-cleaning .unapp-grid-3' ) ].map( list => getComputedStyle( list ).gridTemplateColumns.split( ' ' ).length ),
 						overflow: document.documentElement.scrollWidth - innerWidth,
 						headings: document.querySelectorAll( 'h1' ).length,
 						missing: [ ...document.querySelectorAll( 'img[src]:not([src=""]):not([data-wp-bind--src])' ) ].filter( img => ! img.complete || ! img.naturalWidth ).map( img => img.src ),
@@ -106,6 +113,12 @@ async function serve( route, fixture ) {
 					};
 				} );
 				const label = `${ starter } at ${ width }px`;
+				assert.equal( result.layout, 'unapp-hero-' + starter, label );
+				assert.ok( result.contained, label + ': artwork stays inside its section' );
+				assert.ok( result.lanes.every( count => count === 1 ), label + ': service menu stays in rows' );
+				if ( width === 1280 && [ 'restaurant', 'salon', 'education', 'events', 'nonprofit' ].includes( starter ) ) assert.ok( result.left, label + ': artwork leads on desktop' );
+				if ( width <= 599 && [ 'shop', 'medical', 'home-services', 'nonprofit' ].includes( starter ) ) assert.ok( result.above, label + ': image above title' );
+				checks += 3;
 				assert.ok( result.overflow <= 1, `${ label }: horizontal overflow ${ result.overflow }px` );
 				assert.equal( result.headings, 1, `${ label }: one page heading` );
 				assert.deepEqual( result.missing, [], `${ label }: every image loads` );

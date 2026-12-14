@@ -1,0 +1,307 @@
+/* A photograph can fill the page while remaining a selectable Image block.
+   The grid grows with translated copy. The dark scrim is independent of the
+   chosen palette, so replacing the photograph cannot obscure white text. */
+:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church, .unapp-hero-realestate) {
+	padding: 0 !important;
+}
+
+:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church, .unapp-hero-realestate) > .wp-block-columns {
+	display: grid !important;
+	grid-template-columns: minmax(0, 1fr);
+	max-width: none !important;
+	gap: 0;
+	isolation: isolate;
+	background: #12171b;
+}
+
+:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church, .unapp-hero-realestate) > .wp-block-columns > .wp-block-column {
+	grid-area: 1 / 1;
+}
+
+:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church, .unapp-hero-realestate) > .wp-block-columns > .wp-block-column:last-child {
+	position: relative;
+	align-self: stretch;
+	min-height: 100%;
+}
+
+:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church, .unapp-hero-realestate) .wp-block-image {
+	position: absolute;
+	inset: 0;
+	margin: 0;
+}
+
+:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church, .unapp-hero-realestate) .wp-block-image img {
+	width: 100%;
+	height: 100% !important;
+	object-fit: cover;
+	border-radius: 0 !important;
+}
+
+:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church, .unapp-hero-realestate) > .wp-block-columns > .wp-block-column:first-child {
+	position: relative;
+	z-index: 1;
+	box-sizing: border-box;
+	padding: var(--wp--preset--spacing--60) max(24px, (100% - 1200px) / 2);
+}
+
+:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church) > .wp-block-columns > .wp-block-column:first-child {
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	background: linear-gradient(90deg, #10141aed, #10141ab8 52%, transparent 88%);
+	min-height: clamp(540px, 46vw, 760px);
+}
+
+:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church) :is(h1, p) {
+	color: white !important;
+	max-width: min(620px, 51%);
+	margin-inline: 0 !important;
+}
+
+:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church) .wp-block-button__link {
+	background: white;
+	color: #15191b;
+	border: 2px solid white;
+}
+
+:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church) .is-style-outline .wp-block-button__link {
+	background: #10141a96;
+	color: white;
+	border-color: white;
+}
+
+:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church) .wp-block-button__link:hover {
+	text-decoration: underline;
+	text-underline-offset: .2em;
+}
+
+/* Gallery opening, with the caption and actions at the foot of the image. */
+.unapp-hero-photographer > .wp-block-columns > .wp-block-column:first-child {
+	min-height: clamp(620px, 53vw, 860px);
+	justify-content: end;
+	background: linear-gradient(0deg, #0b1014f5 2%, #0b1014b8 45%, transparent 94%);
+}
+
+.unapp-hero-photographer h1 {
+	max-width: 100%;
+	font-weight: 400;
+	font-size: clamp(3rem, 5.2vw, 5.5rem) !important;
+}
+
+.unapp-hero-photographer p {
+	max-width: 700px;
+}
+
+.unapp-contact-sheet > .wp-block-group:first-child,
+.unapp-shop-window > .wp-block-group:first-child {
+	max-width: var(--wp--style--global--wide-size);
+}
+
+:is(.unapp-contact-sheet, .unapp-shop-window) > .wp-block-group:first-child > * {
+	text-align: start;
+	margin-inline-start: 0 !important;
+}
+
+.unapp-contact-sheet .unapp-grid-3 img {
+	border-radius: 0 !important;
+}
+
+@media (min-width: 1001px) {
+	.unapp-contact-sheet .unapp-grid-3 {
+		grid-template-columns: 1.4fr 1fr 1fr !important;
+	}
+	.unapp-contact-sheet .unapp-grid-3 img {
+		height: clamp(240px, 25vw, 390px);
+	}
+}
+
+/* Athletic poster and an immediately visible weekly timetable. */
+.unapp-hero-fitness h1 {
+	text-transform: uppercase;
+	font-size: clamp(3rem, 5.3vw, 5.4rem) !important;
+	letter-spacing: -.045em;
+	font-style: italic;
+	line-height: .96 !important;
+}
+
+.unapp-hero-fitness .wp-block-button:not(.is-style-outline) .wp-block-button__link {
+	background: #deff56;
+	border-color: #deff56;
+	color: #10141a;
+}
+
+:is(.unapp-hero-fitness, .unapp-hero-shop, .unapp-hero-realestate) .wp-block-button__link {
+	border-radius: 3px;
+}
+
+.unapp-schedule .wp-block-table {
+	max-width: none !important;
+}
+
+.unapp-hero-church > .wp-block-columns > .wp-block-column:first-child {
+	align-items: center;
+	text-align: center;
+	min-height: 530px;
+	background: radial-gradient(ellipse at center, #121816e8 0%, #121816ad 60%, #12181647);
+}
+
+.unapp-hero-church :is(h1, p) {
+	max-width: 740px;
+}
+
+.unapp-hero-church .wp-block-buttons {
+	justify-content: center;
+}
+
+/* Property listings follow a solid information panel over the house photo. */
+.unapp-hero-realestate > .wp-block-columns {
+	padding-top: clamp(160px, 26vw, 420px);
+	position: relative;
+}
+
+.unapp-hero-realestate > .wp-block-columns > .wp-block-column:last-child {
+	position: absolute;
+	inset: 0;
+	grid-area: auto;
+}
+
+.unapp-hero-realestate > .wp-block-columns > .wp-block-column:first-child {
+	background: var(--wp--preset--color--base);
+	max-width: min(90%, 1100px);
+	justify-self: center;
+	padding: var(--wp--preset--spacing--50);
+	text-align: center;
+}
+
+.unapp-hero-realestate :is(p, h1) {
+	text-align: center;
+}
+
+.unapp-hero-realestate .wp-block-buttons {
+	justify-content: center;
+}
+
+/* Storefront with an edge-to-edge product image and an inset buying panel. */
+.unapp-hero-shop {
+	background: var(--wp--preset--color--surface);
+	padding: 0 !important;
+}
+
+.unapp-hero-shop > .wp-block-columns {
+	max-width: none !important;
+	gap: 0;
+}
+
+.unapp-hero-shop .wp-block-column:first-child {
+	padding: var(--wp--preset--spacing--50);
+	padding-inline-start: max(24px, (100% - 1200px) / 2);
+	box-sizing: border-box;
+}
+
+.unapp-hero-shop .wp-block-column:last-child {
+	align-self: stretch;
+	position: relative;
+	min-height: clamp(440px, 40vw, 720px);
+}
+
+.unapp-hero-shop .wp-block-image img {
+	border-radius: 0 !important;
+	position: absolute;
+	inset: 0;
+	height: 100% !important;
+}
+
+/* Plated dish beside a centered menu. */
+.unapp-hero-restaurant {
+	padding-block: var(--wp--preset--spacing--50) !important;
+	background: radial-gradient(ellipse at left, var(--wp--preset--color--surface), transparent 68%);
+}
+
+.unapp-hero-restaurant > .wp-block-columns {
+	flex-direction: row-reverse;
+}
+
+.unapp-hero-restaurant .wp-block-image img {
+	border-radius: 50% !important;
+	aspect-ratio: 1 !important;
+}
+
+.unapp-hero-restaurant .wp-block-column:first-child {
+	text-align: center;
+}
+
+.unapp-hero-restaurant p {
+	text-align: center;
+	max-width: 32em;
+	margin-inline: auto;
+}
+
+.unapp-hero-restaurant .wp-block-buttons {
+	justify-content: center;
+}
+
+.unapp-menu-card .unapp-grid-3 > .wp-block-group {
+	border-block: 1px solid var(--wp--preset--color--border);
+	padding-block: 1.5rem;
+}
+
+@media (max-width: 900px) {
+	:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church) > .wp-block-columns > .wp-block-column:first-child {
+		background: linear-gradient(0deg, #10141af5, #10141ab8 76%, #10141a26);
+		padding-top: 9rem;
+		justify-content: flex-end;
+	}
+
+	:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church) :is(h1, p) {
+		max-width: none !important;
+	}
+
+	.unapp-hero-realestate > .wp-block-columns {
+		padding-top: 8rem;
+	}
+
+	.unapp-hero-realestate > .wp-block-columns > .wp-block-column:first-child {
+		max-width: 100%;
+		padding: 1.5rem;
+	}
+}
+
+@media (max-width: 781px) {
+	.unapp-hero-shop .wp-block-column:last-child {
+		min-height: clamp(170px, 48vw, 320px);
+		order: -1;
+	}
+
+	.unapp-hero-shop .wp-block-column:first-child {
+		padding: 1.5rem;
+	}
+
+	.unapp-hero-restaurant .wp-block-image {
+		max-width: 320px;
+		margin-inline: auto;
+	}
+
+	:is(.unapp-hero-fitness, .unapp-hero-photographer) h1 {
+		font-size: clamp(2.1rem, 9.5vw, 3.75rem) !important;
+	}
+}
+
+@media (max-width: 599px) {
+	:is(.unapp-hero-photographer, .unapp-hero-fitness, .unapp-hero-church) .wp-block-buttons {
+		width: 100%;
+	}
+}
+
+.unapp-hero-realestate .wp-block-column:first-child p,
+.unapp-hero-restaurant .wp-block-column:first-child p {
+	text-align: center;
+}
+
+.unapp-hero-fitness .wp-block-image img {
+	object-position: 50% 24%;
+}
+
+.unapp-hero-realestate .wp-block-image img {
+	object-position: 50% 30%;
+}

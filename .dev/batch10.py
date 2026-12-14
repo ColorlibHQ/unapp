@@ -4,6 +4,7 @@ from pgen import *
 # ============================================================ FITNESS
 F = "unapp, unapp_fitness, banner, featured"
 body = starter_hero(
+    "fitness",
     t('Arch Twelve · First session free', "Starter hero eyebrow"),
     t('Find your strength. Feel at home.'),
     t('Small-group training with a coach who knows your name. Start where you are, build good habits and get a little stronger each week.'),
@@ -35,7 +36,7 @@ body = section(
           lead=t("Twelve people per class. Book through the app up to seven days ahead.")) + "\n" +
     group(table, align="wide", layout="constrained") + "\n" +
     buttons([{"text": t("Book a class"), "url": home_anchor("book")}], justify="center"),
-    pad=("70", "70"), gap="60")
+    pad=("50", "60"), gap="40", class_name="unapp-schedule")
 write_pattern("fitness-schedule", title="Fitness: class timetable", cats="unapp, unapp_fitness, text",
               keywords="fitness, timetable, schedule, classes, gym",
               desc="A weekly class timetable using the Comparison table style.",
@@ -69,6 +70,7 @@ write_pattern("fitness-coaches", title="Fitness: coaches", cats="unapp, unapp_fi
 # ============================================================ FINANCE
 FI = "unapp, unapp_finance, featured"
 body = starter_hero(
+    "finance",
     t('Independent advice · Since 1998', "Starter hero eyebrow"),
     t('A clearer plan for what comes next.'),
     t('Straightforward financial planning, explained in plain English. Start with a conversation about your goals, then understand your options and our fees.'),

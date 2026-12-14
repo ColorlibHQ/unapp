@@ -15,6 +15,6 @@
 ?>
 <!-- wp:pattern {"slug":"unapp/home-services-hero"} /-->
 <!-- wp:pattern {"slug":"unapp/home-services-services"} /-->
-<!-- wp:pattern {"slug":"unapp/home-services-process"} /-->
 <!-- wp:pattern {"slug":"unapp/home-services-location"} /-->
+<!-- wp:pattern {"slug":"unapp/home-services-process"} /-->
 <!-- wp:pattern {"slug":"unapp/home-services-cta"} /-->

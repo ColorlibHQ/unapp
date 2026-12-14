@@ -7,7 +7,7 @@
  * Block Types: core/post-content
  * Post Types: page, wp_template
  * Viewport Width: 1400
- * Description: The home page for the SaaS starter site: split hero, logo cloud, features, steps, proof, pricing and a closing call to action.
+ * Description: The home page for the SaaS starter site: product showcase, logo cloud, features, steps, proof, pricing and a closing call to action.
  *
  * @package Unapp
  */

@@ -106,6 +106,13 @@ function unapp_swap_prepare( $page_id, $section_id, $preset, $expected ) {
 		return new WP_Error( 'unapp_swap_unknown', __( 'Choose a compatible layout from this section’s preview options.', 'unapp' ) );
 	}
 	$block = $source['block'];
+	// A user-selected layout takes precedence over the initial niche composition.
+	if ( 'hero' === $role ) {
+		$classes = preg_split( '/\s+/', $block['attrs']['className'] ?? '' );
+		foreach ( array_intersect( $classes, array_keys( unapp_starter_hero_styles() ) ) as $class ) {
+			$block = unapp_swap_classes( $block, '/^' . preg_quote( $class, '/' ) . '$/' );
+		}
+	}
 	$path = unapp_swap_frame( $block, $role );
 	$frame =& $block;
 	foreach ( $path as $index ) {
