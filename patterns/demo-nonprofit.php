@@ -14,8 +14,8 @@
 
 ?>
 <!-- wp:pattern {"slug":"unapp/nonprofit-hero"} /-->
-<!-- wp:pattern {"slug":"unapp/nonprofit-programmes"} /-->
-<!-- wp:pattern {"slug":"unapp/nonprofit-values"} /-->
 <!-- wp:pattern {"slug":"unapp/nonprofit-support"} /-->
+<!-- wp:pattern {"slug":"unapp/nonprofit-values"} /-->
+<!-- wp:pattern {"slug":"unapp/nonprofit-programmes"} /-->
 <!-- wp:pattern {"slug":"unapp/nonprofit-accountability"} /-->
 <!-- wp:pattern {"slug":"unapp/nonprofit-cta"} /-->

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-**Unapp 2.6.1** is a Colorlib WordPress block theme with **nineteen free starter sites** and 310 pattern files (232 available in the inserter; 78 hidden, including 64 page openings). It uses native WordPress blocks, the Site Editor and theme.json, without a page-builder dependency. Requirements are WordPress 6.6+ and PHP 7.4+; repository: github.com/ColorlibHQ/unapp. The companion Starter Library is version 1.1.0 and remains optional.
+**Unapp 2.6.2** is a Colorlib WordPress block theme with **nineteen free starter sites** and 310 pattern files (232 available in the inserter; 78 hidden, including 64 page openings). It uses native WordPress blocks, the Site Editor and theme.json, without a page-builder dependency. Requirements are WordPress 6.6+ and PHP 7.4+; repository: github.com/ColorlibHQ/unapp. The companion Starter Library is version 1.1.0 and remains optional.
 
 Setup includes a niche finder, one-page/full-site choices, personalized preview, shared business details and service cards, main-action selection, guided page/image editing, section swaps with Undo, and optional launch recommendations. See README.md and docs/getting-started.md for current behavior. This is a WordPress theme; static HTML-template publishing instructions do not apply.
 

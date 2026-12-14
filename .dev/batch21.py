@@ -9,9 +9,10 @@ EV = "unapp, unapp_events"
 
 # ================================================================= REAL ESTATE
 body = starter_hero(
+    "realestate",
     t('Lansdown & Co. · Bath and nearby villages', "Starter hero eyebrow"),
     t('Find a place that feels like home.'),
-    t('A small local team, a carefully chosen collection of homes and time to show you around properly. Explore what is available or talk to us about your next move.'),
+    t('Browse homes in Bath and the surrounding villages, or talk to a local agent about selling yours.'),
     'assets/images/showcase/property-crescent.webp', tattr('Fictional Georgian limestone townhouse with a green front door'),
     [{"text": t('Explore the homes'), "url": home_anchor("listings")},
      {"text": t('Request a valuation'), "url": home_anchor("valuation"), "style": "outline"}],
@@ -113,6 +114,7 @@ write_pattern("realestate-faq", title="Property: fee questions", cats=RE + ", un
 
 # ================================================================= MEDICAL
 body = starter_hero(
+    "medical",
     t('Fore Street Dental · Exeter', "Starter hero eyebrow"),
     t('Good care starts with feeling at ease.'),
     t('A friendly local dental team, clear treatment choices and time for your questions. Call us to discuss an appointment or explore the care we offer.'),

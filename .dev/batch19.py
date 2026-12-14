@@ -68,13 +68,15 @@ body = section_std(
           title=t("Find your next everyday essential"),
           lead=t("Everything is made in small runs, so this changes more often than we plan for.")) + "\n" +
     featured + "\n" +
-    buttons([{"text": t("See everything in stock"), "url": SHOP_URL}], justify="center"))
+    buttons([{"text": t("See everything in stock"), "url": SHOP_URL}], justify="center"),
+    class_name="unapp-shop-window", pad=("50", "60"), gap="40")
 write_pattern("shop-featured", title="Shop: featured products", cats=S + ", unapp_content, products",
               keywords="shop, products, featured, new, grid, woocommerce",
               desc="Four newest products from the store, with a link to the full shop. Needs WooCommerce.",
               body=body)
 
 body = starter_hero(
+    "shop",
     t('Made in Leeds · Small runs', "Starter hero eyebrow"),
     t('Made for the everyday. Built to stay.'),
     t('Canvas bags, aprons and useful things, cut and stitched in our four-person workshop. Fewer pieces, thoughtfully made.'),

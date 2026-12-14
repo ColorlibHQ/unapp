@@ -132,6 +132,22 @@ function unapp_woocommerce_styles() {
 }
 add_action( 'wp_enqueue_scripts', 'unapp_woocommerce_styles', 20 );
 
+/** Map initial hero classes to their on-demand CSS and section-swap defaults. */
+function unapp_starter_hero_styles() {
+	$map = array();
+	$collections = array(
+		'starter-showcase' => 'saas portfolio agency blog events finance',
+		'starter-places'   => 'shop restaurant fitness photographer realestate church',
+		'starter-services' => 'medical education coach home-services cleaning salon nonprofit',
+	);
+	foreach ( $collections as $sheet => $slugs ) {
+		foreach ( explode( ' ', $slugs ) as $slug ) {
+			$map[ 'unapp-hero-' . $slug ] = $sheet;
+		}
+	}
+	return $map;
+}
+
 /**
  * Register block styles and their per-block stylesheets.
  *
@@ -213,6 +229,9 @@ function unapp_block_styles() {
 			'unapp-marquee__track'   => 'pattern-layouts',
 			'unapp-sticky'           => 'pattern-layouts',
 			'unapp-starter-hero'     => 'starter',
+			'unapp-header-masthead'  => 'starter',
+			'unapp-header-studio'    => 'starter',
+			'unapp-header-store'     => 'starter',
 			'unapp-business-profile' => 'starter',
 			'unapp-form-slot'        => 'starter',
 		),
@@ -221,6 +240,15 @@ function unapp_block_styles() {
 		'core/button'    => array( 'unapp-period' => 'pricing-toggle' ),
 		'core/paragraph' => array( 'unapp-price' => 'pricing-toggle' ),
 	);
+
+	// Load only the layout family used by these native starter groups.
+	$classes['core/group'] += unapp_starter_hero_styles();
+	foreach ( array( 'unapp-contact-sheet', 'unapp-menu-card', 'unapp-shop-window', 'unapp-schedule' ) as $class ) {
+		$classes['core/group'][ $class ] = 'starter-places';
+	}
+	foreach ( array( 'unapp-course-list', 'unapp-services-home-services', 'unapp-services-cleaning', 'unapp-services-salon', 'unapp-process-cleaning' ) as $class ) {
+		$classes['core/group'][ $class ] = 'starter-services';
+	}
 
 	foreach ( $styles as $block => $config ) {
 		foreach ( $config['variations'] as $name => $label ) {
@@ -529,7 +557,7 @@ function unapp_photo_layout( $block, $source, $parent ) {
 	} elseif ( 'core/image' === $type ) {
 		if ( 'core/column' === $parent->name ) {
 			$width = $parent->attributes['width'] ?? '';
-			if ( is_string( $width ) && preg_match( '/^\d{1,2}(?:\.\d+)?%$/', $width ) ) {
+			if ( is_string( $width ) && preg_match( '/^(?:100|\d{1,2}(?:\.\d+)?)%$/', $width ) ) {
 				$block['unapp_column'] = (int) ceil( (float) $width );
 			}
 		} elseif ( ! empty( $parent->parsed_block['unapp_grid'] ) ) {

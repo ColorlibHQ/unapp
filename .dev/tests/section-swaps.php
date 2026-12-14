@@ -20,6 +20,9 @@ foreach ( unapp_get_starter_sites() as $swap_slug => $swap_site ) {
 			foreach ( unapp_swap_choices( $swap_role ) as $swap_key => $swap_label ) {
 				$swap_prepared = unapp_swap_prepare( $swap_page_id, $swap_section['id'], $swap_key, $swap_section['hash'] );
 				$expect( is_array( $swap_prepared ) && $swap_leaves( $swap_source['block'] ) === $swap_leaves( $swap_prepared['replacement'] ) && unapp_section_anchors( array( $swap_source['block'] ) ) === unapp_section_anchors( array( $swap_prepared['replacement'] ) ), "swaps: $swap_slug/$swap_page_id/{$swap_section['id']}/$swap_key keeps every content block and anchor" );
+				if ( 'hero' === $swap_role ) {
+					$expect( false === strpos( $swap_prepared['replacement']['attrs']['className'] ?? '', 'unapp-hero-' ), "swaps: $swap_slug hero preset replaces the niche layout" );
+				}
 				$swap_blocks[ "$swap_slug-$swap_page_id-{$swap_section['id']}-$swap_key" ] = serialize_block( $swap_prepared['replacement'] );
 				$swap_role_counts[ $swap_role ] = ( $swap_role_counts[ $swap_role ] ?? 0 ) + 1;
 			}

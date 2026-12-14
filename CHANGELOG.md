@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.6.2 — 2026-12-14
+
+- Differentiate all 19 starter designs with native blocks, responsive imagery and niche-specific page layouts. Refresh the finder thumbnails.
+- Put the Fitness timetable, Cleaning process, Nonprofit support options and coaching approach immediately after their introductions. Present Salon services as a menu.
+- Scope the new layouts to newly inserted patterns. Explicit section swaps replace the initial arrangement and Undo restores it. Existing saved pages retain their design.
+
 ## 2.6.1 — 2026-12-14
 
 - Offer 480px and 800px versions of the bundled starter photos. Load layout and block variation CSS on demand. Use a lightweight browser dialog for simple mobile menus and keep WordPress controls for complex navigation. Tested on WordPress 7.2.

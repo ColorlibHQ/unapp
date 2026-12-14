@@ -7,6 +7,7 @@ EV = "unapp, unapp_events"
 
 # ================================================================= EDUCATION
 body = starter_hero(
+    "education",
     t('Evenings and weekends · Hands-on courses', "Starter hero eyebrow"),
     t('Make something you are proud of.'),
     t('Learn woodwork, letterpress, ceramics and bookbinding from people who practise their craft. Small classes, real tools and a project to take home.'),
@@ -47,7 +48,8 @@ body = section_std(
           title=t("Four courses, and a waiting list for two of them"),
           lead=t("Everything is capped at eight people, because that is how many benches there are.")) + "\n" +
     group(loop("unapp_courses", "unapp_course", row),
-          layout="constrained", content_size=READ_WIDTH, gap=CARD_GAP))
+          layout="constrained", content_size=READ_WIDTH, gap=CARD_GAP),
+    class_name="unapp-course-list")
 write_pattern("education-courses", title="Courses: the timetable", cats=ED + ", unapp_content",
               keywords="education, courses, classes, timetable, prices, list",
               desc="Four courses with length, price and what you leave with.",
@@ -132,6 +134,7 @@ write_pattern("education-contact", title="Courses: contact the school", cats=ED 
 
 # ================================================================= EVENTS
 body = starter_hero(
+    "events",
     t('Bristol · 14–15 May 2027', "Starter hero eyebrow"),
     t('Two days. Ideas that stay with you.'),
     t('Sixteen talks on building software that lasts. Meet the people doing the work, compare notes and leave with a new perspective.'),

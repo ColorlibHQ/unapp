@@ -7,7 +7,7 @@
  * Block Types: core/post-content
  * Post Types: page, wp_template
  * Viewport Width: 1400
- * Description: The home page for the Restaurant starter site: cover hero, the week's menu, the kitchen, reviews, hours and a booking band.
+ * Description: The home page for the Restaurant starter site: plated dish, the week's menu, the kitchen, reviews, hours and a booking band.
  *
  * @package Unapp
  */

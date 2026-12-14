@@ -14,7 +14,7 @@
 
 ?>
 <!-- wp:pattern {"slug":"unapp/cleaning-hero"} /-->
-<!-- wp:pattern {"slug":"unapp/cleaning-services"} /-->
 <!-- wp:pattern {"slug":"unapp/cleaning-process"} /-->
+<!-- wp:pattern {"slug":"unapp/cleaning-services"} /-->
 <!-- wp:pattern {"slug":"unapp/cleaning-location"} /-->
 <!-- wp:pattern {"slug":"unapp/cleaning-cta"} /-->

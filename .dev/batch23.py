@@ -68,7 +68,7 @@ for site in SITES:
                       keywords=slug.replace('-', ', ') + ', local, services',
                       desc=title + ' using editable native WordPress blocks.', body=body, anchor=anchor)
 
-    hero = starter_hero(t(site['brand'], 'Starter hero eyebrow'), t(site['headline']), t(site['lead']),
+    hero = starter_hero(slug, t(site['brand'], 'Starter hero eyebrow'), t(site['headline']), t(site['lead']),
                         'assets/images/showcase/niche-' + slug + '.webp', tattr(site['alt']),
                         [{'text': t(site['action']), 'url': home_anchor(site['anchor'])},
                          {'text': t(site['secondary']), 'url': home_anchor(site['services_anchor']), 'style': 'outline'}],
@@ -76,11 +76,12 @@ for site in SITES:
     emit('hero', site['name'] + ': introduction', hero)
     cards = '\n'.join(card(card_title(t(title)) + '\n' + para(t(text), color='muted')) for title, text in site['services'])
     emit('services', site['name'] + ': services', section_std(
-        intro(eyebrow_text=t('Our services', 'Section eyebrow label'), title=t(site['services_title']), lead=t(site['services_lead'])) + '\n' + grid(cards, cols=3)), site['services_anchor'])
+        intro(eyebrow_text=t('Our services', 'Section eyebrow label'), title=t(site['services_title']), lead=t(site['services_lead'])) + '\n' + grid(cards, cols=3),
+        class_name='unapp-services-' + slug), site['services_anchor'])
     steps = '\n'.join(card(label(t('Step ' + str(index + 1))) + '\n' + card_title(t(title)) + '\n' + para(t(text), color='muted')) for index, (title, text) in enumerate(site['process']))
     emit('process', site['name'] + ': how it works', section_std(
         intro(eyebrow_text=t('How it works', 'Section eyebrow label'), title=t(site['process_title'])) + '\n' + grid(steps, cols=3),
-        variation='is-style-section-soft'), slug + '-process')
+        variation='is-style-section-soft', class_name='unapp-process-' + slug), slug + '-process')
     emit('location', site['name'] + ': location and visits', section_std(
         intro(eyebrow_text=t('Plan your visit' if slug == 'salon' else 'Where we work', 'Section eyebrow label'), title=t(site['area_title']), lead=t(site['area'])) + '\n' +
         group(para(t(site['area_note']), color='muted'), layout='constrained', content_size=READ_WIDTH)), slug + '-location')
@@ -90,7 +91,12 @@ for site in SITES:
     emit('contact', site['name'] + ': enquiry details', section_std(
         intro(eyebrow_text=t('Get in touch', 'Section eyebrow label'), title=t(site['cta_title']), lead=t(site['cta_text'])) + '\n' +
         group(contact_form(site['action'], site['email']), layout='constrained', content_size=READ_WIDTH)))
-    body = '\n'.join('<!-- wp:pattern {"slug":"unapp/' + slug + '-' + part + '"} /-->' for part in ('hero', 'services', 'process', 'location', 'cta'))
+    parts = {
+        'home-services': ('hero', 'services', 'location', 'process', 'cta'),
+        'cleaning': ('hero', 'process', 'services', 'location', 'cta'),
+        'salon': ('hero', 'services', 'process', 'location', 'cta'),
+    }[slug]
+    body = '\n'.join('<!-- wp:pattern {"slug":"unapp/' + slug + '-' + part + '"} /-->' for part in parts)
     write_pattern('demo-' + slug, title='Starter site: ' + site['name'], cats='unapp_page',
                   keywords=slug.replace('-', ', ') + ', starter, local, business',
                   desc='A complete ' + site['name'].lower() + ' homepage.', body=body,

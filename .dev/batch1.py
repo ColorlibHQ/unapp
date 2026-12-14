@@ -20,10 +20,10 @@ body = section(
                   radius="20px", shadow="card-strong"),
             width="54%", vertical_align="center"),
     ], align="wide", gap="60", vertical_align="center"),
-    pad=("70", "70"), gap="60", class_name="unapp-starter-hero")
-write_pattern("hero-split", title="Hero: split with screenshot", cats=C,
+    pad=("70", "70"), gap="60", class_name="unapp-starter-hero unapp-hero-saas")
+write_pattern("hero-split", title="Hero: product showcase", cats=C,
               keywords="hero, banner, split, screenshot, landing",
-              desc="Two-column hero: copy and buttons on the left, a product screenshot on the right.",
+              desc="Centered introduction and actions above a product screenshot.",
               body=body)
 
 # ---------------------------------------------------------------- hero-email

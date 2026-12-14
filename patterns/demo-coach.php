@@ -14,7 +14,7 @@
 
 ?>
 <!-- wp:pattern {"slug":"unapp/coach-hero"} /-->
-<!-- wp:pattern {"slug":"unapp/coach-services"} /-->
-<!-- wp:pattern {"slug":"unapp/coach-process"} /-->
 <!-- wp:pattern {"slug":"unapp/coach-about"} /-->
+<!-- wp:pattern {"slug":"unapp/coach-process"} /-->
+<!-- wp:pattern {"slug":"unapp/coach-services"} /-->
 <!-- wp:pattern {"slug":"unapp/coach-cta"} /-->

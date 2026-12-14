@@ -37,6 +37,7 @@ def enquiry(slug, name, title, text, action, email, phone, subject, anchor):
 
 # COACH & CONSULTANT — agreed goals and practical next steps, no outcome guarantees.
 emit('coach', 'hero', 'Coach & Consultant: introduction', starter_hero(
+    "coach",
     t('Northward Coaching · Clearer next steps', 'Starter hero eyebrow'), t('Make room for your next move.'),
     t('Business coaching and practical consulting for people leading a team, building a business or working through a change. Start with a conversation about what matters next.'),
     'assets/images/showcase/niche-coach.webp', tattr('Two comfortable chairs around a small table with a notebook in a calm coaching workspace'),
@@ -64,10 +65,11 @@ emit('coach', 'about', 'Coach & Consultant: approach', section_std(
 enquiry('coach', 'Coach & Consultant', 'What would you like to work through?',
         'Tell me about your situation and a few suitable times to talk. I will reply with availability and next steps; sending an enquiry does not book a session.',
         'Request a discovery call', 'hello@northward.example', '+44 113 555 0177', 'Discovery call request', 'coach-enquiry')
-compose('coach', 'Coach & Consultant', ['hero', 'services', 'process', 'about', 'cta'])
+compose('coach', 'Coach & Consultant', ['hero', 'about', 'process', 'services', 'cta'])
 
 # PHOTOGRAPHER — original illustrative photographs, editable image-led work grid.
 emit('photographer', 'hero', 'Photographer: introduction', starter_hero(
+    "photographer",
     t('Ellis Rowan · Photography', 'Starter hero eyebrow'), t('Photographs with a sense of place.'),
     t('Landscapes, objects and spaces, approached with patience and an eye for the details. Explore selected work, then tell me what you have in mind.'),
     'assets/images/showcase/niche-photographer.webp', tattr('Sea cliffs and a small sandy bay in soft golden dawn light'),
@@ -83,7 +85,8 @@ for title, text, filename, alt in [
     work.append(group(image(uri('assets/images/showcase/' + filename), tattr(alt), radius=CARD_RADIUS, aspect='4/3', scale='cover') + '\n' +
                       card_title(t(title)) + '\n' + para(t(text), color='muted'), layout='constrained', gap=CARD_GAP))
 emit('photographer', 'work', 'Photographer: selected work', section_std(
-    intro(eyebrow_text=t('Selected work', 'Section eyebrow label'), title=t('A few ways of seeing'), lead=t('Landscape, still life and architecture. Ask about a commission in a similar direction.')) + '\n' + grid('\n'.join(work), cols=3)), 'selected-work')
+    intro(eyebrow_text=t('Selected work', 'Section eyebrow label'), title=t('A few ways of seeing'), lead=t('Landscape, still life and architecture. Ask about a commission in a similar direction.')) + '\n' + grid('\n'.join(work), cols=3),
+    class_name='unapp-contact-sheet', pad=('50','60'), gap='40'), 'selected-work')
 emit('photographer', 'services', 'Photographer: commissions', section_std(
     intro(eyebrow_text=t('Commissions', 'Section eyebrow label'), title=t('Images with a purpose beyond the frame')) + '\n' + cards([
         ('Editorial assignments', 'A considered set of photographs for a story, publication or place. Share your subject and intended use.'),
@@ -107,8 +110,9 @@ compose('photographer', 'Photographer', ['hero', 'work', 'services', 'process', 
 
 # NONPROFIT — involvement and transparent giving enquiries, no checkout dependency.
 emit('nonprofit', 'hero', 'Nonprofit: introduction', starter_hero(
+    "nonprofit",
     t('Common Ground Collective · Neighbours helping neighbours', 'Starter hero eyebrow'), t('A stronger community starts close to home.'),
-    t('Bringing neighbours together through shared meals, practical support and opportunities to learn from one another. Find out what is happening and how you can help.'),
+    t('Share a meal, lend a hand or teach a neighbour a skill. Find a local programme and see where you can help.'),
     'assets/images/showcase/niche-nonprofit.webp', tattr('Reusable bags of fresh vegetables and folded aprons on a community hall table'),
     [{'text': t('Ways to support'), 'url': home_anchor('support')},
      {'text': t('Explore our programmes'), 'url': home_anchor('programmes'), 'style': 'outline'}],
@@ -141,4 +145,4 @@ emit('nonprofit', 'accountability', 'Nonprofit: openness and questions', section
 enquiry('nonprofit', 'Nonprofit', 'Let us know how you would like to get involved',
         'Ask about taking part, volunteering or supporting a programme. We will reply with current information and the right person to speak to.',
         'Get involved', 'hello@commonground.example', '+44 117 555 0192', 'Getting involved', 'get-involved')
-compose('nonprofit', 'Nonprofit', ['hero', 'programmes', 'values', 'support', 'accountability', 'cta'])
+compose('nonprofit', 'Nonprofit', ['hero', 'support', 'values', 'programmes', 'accountability', 'cta'])

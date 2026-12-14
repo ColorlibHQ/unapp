@@ -195,7 +195,7 @@ function unapp_main_action_expected( $active, $profile ) {
 		$site = unapp_one_page_site( $site );
 		$site['section_links'] = unapp_one_page_links( $home . unapp_business_card( $profile, 'business-details' ) );
 	}
-	$header = unapp_get_pattern_markup( 'unapp/header' );
+	$header = unapp_starter_header_pattern( $site );
 	$blocks = parse_blocks( $header );
 	unapp_main_action_first( $blocks, static function ( $block ) use ( $site, $active ) {
 		$block['innerHTML'] = unapp_main_action_button( $block['innerHTML'], array( 'label' => $site['cta'], 'url' => unapp_starter_cta_url( $site, $active['pages'] ) ) );

@@ -7,7 +7,7 @@
  * Block Types: core/post-content
  * Post Types: page, wp_template
  * Viewport Width: 1400
- * Description: The home page for the Conference starter site: cover hero, programme, speakers, tickets and the venue.
+ * Description: The home page for the Conference starter site: event poster, programme, speakers, tickets and the venue.
  *
  * @package Unapp
  */

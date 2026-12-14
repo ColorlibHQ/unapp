@@ -7,6 +7,7 @@ A = "unapp, unapp_agency"
 
 # ================================================================= RESTAURANT
 body = starter_hero(
+    "restaurant",
     t('Wharf Street · Bristol', "Starter hero eyebrow"),
     t('Good food. A table worth sharing.'),
     t('Seasonal cooking, a short wine list and a warm welcome. Dinner Wednesday to Saturday, lunch at the weekend.'),
@@ -64,7 +65,7 @@ body = section_std(
     grid(loop("unapp_menu", "unapp_course", course_block), cols=3) + "\n" +
     para(t("Five courses at the chef's discretion, £48. The whole table, please."),
          align="center", color="muted", size="small"),
-    variation="is-style-section-soft")
+    variation="is-style-section-soft", class_name="unapp-menu-card", pad=("50", "60"), gap="50")
 write_pattern("restaurant-menu", title="Restaurant: menu", cats=R + ", unapp_features, text",
               keywords="restaurant, menu, food, dishes, prices, courses",
               desc="Three courses with dishes and prices, and a tasting-menu line underneath.",
@@ -182,7 +183,7 @@ body = section_std(
         para(t("A clear scope and price before we start."), color="muted", size="small"),
         image(uri("assets/images/showcase/agency-launch.svg"), tattr("Northbank interiors website with a green and cream brand identity"), radius=CARD_RADIUS),
         left_width="52%", right_width="48%"),
-    gap="0", class_name="unapp-starter-hero")
+    gap="0", class_name="unapp-starter-hero unapp-hero-agency")
 write_pattern("agency-hero", title="Agency: introduction", cats=A + ", banner, featured",
               keywords="agency, studio, hero, introduction, creative",
               desc="A studio introduction with two calls to action and an image.",

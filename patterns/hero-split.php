@@ -1,18 +1,18 @@
 <?php
 /**
- * Title: Hero: split with screenshot
+ * Title: Hero: product showcase
  * Slug: unapp/hero-split
  * Categories: unapp, unapp_hero, banner, featured
  * Keywords: hero, banner, split, screenshot, landing
  * Viewport Width: 1400
- * Description: Two-column hero: copy and buttons on the left, a product screenshot on the right.
+ * Description: Centered introduction and actions above a product screenshot.
  *
  * @package Unapp
  */
 
 ?>
-<!-- wp:group {"align":"full","className":"unapp-starter-hero","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"blockGap":"var:preset|spacing|60"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull unapp-starter-hero" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70);">
+<!-- wp:group {"align":"full","className":"unapp-starter-hero unapp-hero-saas","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"blockGap":"var:preset|spacing|60"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull unapp-starter-hero unapp-hero-saas" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70);">
 <!-- wp:columns {"verticalAlignment":"center","align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|60","left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns are-vertically-aligned-center alignwide">
 <!-- wp:column {"verticalAlignment":"center","width":"46%","style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
