@@ -15,8 +15,13 @@ for (const row of results) {
 	for (const key of ['requests', 'bytes', 'cls', 'score', 'lcp', 'fcp', 'tbt']) {
 		assert.ok(Number.isFinite(row[key]) && row[key] >= 0, 'Invalid metric ' + key);
 	}
-	assert.ok(row.requests > 0 && row.requests <= 7, row.requests + ' HTTP requests');
-	assert.ok(row.bytes > 0 && row.bytes <= (gzip ? 65000 : 165000), row.bytes + ' transferred bytes');
+	const emoji = row.emojiFallback || [];
+	assert.ok(Array.isArray(emoji) && emoji.length <= 1, 'Duplicate WordPress emoji fallback');
+	const fallbackBytes = emoji[0] ?? 0;
+	assert.ok(Number.isInteger(fallbackBytes) && fallbackBytes >= 0 && fallbackBytes <= (gzip ? 6500 : 24000));
+	if (emoji.length) console.log('WordPress emoji fallback included in totals', fallbackBytes, 'bytes');
+	assert.ok(row.requests > 0 && row.requests <= 7 + emoji.length, row.requests + ' HTTP requests');
+	assert.ok(row.bytes > 0 && row.bytes <= (gzip ? 65000 : 165000 + fallbackBytes), row.bytes + ' transferred bytes');
 	assert.ok(row.fcp > 0 && row.lcp >= row.fcp, 'Missing or inconsistent paint times');
 	assert.ok(row.cls <= 0.05, 'Layout shift ' + row.cls);
 }

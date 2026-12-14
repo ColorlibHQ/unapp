@@ -88,6 +88,11 @@ try {
 					tbt: value('total-blocking-time'),
 					bytes: value('total-byte-weight'),
 					requests: network.length,
+					// WordPress loads this polyfill only when the OS lacks emoji support.
+					// Keep it in both totals and identify it for the CI budget.
+					emojiFallback: network
+						.filter((r) => new URL(r.url).pathname === '/wp-includes/js/wp-emoji-release.min.js')
+						.map((r) => r.transferSize),
 					fonts: network.filter((r) => r.url.includes('.woff2')).map((r) => r.url.split('/').pop()),
 					stylesheets: network.filter((r) => r.resourceType === 'Stylesheet').length,
 					external: requests
