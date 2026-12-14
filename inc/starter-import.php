@@ -69,7 +69,7 @@ function unapp_prepare_starter( $site ) {
 			return new WP_Error( 'unapp_missing_pattern', __( 'A starter page could not be prepared.', 'unapp' ) );
 		}
 	}
-	foreach ( array_filter( array( 'unapp/header', $site['footer'] ?? 'unapp/footer' ) ) as $slug ) {
+	foreach ( array_filter( array( $site['header'] ?? 'unapp/header', $site['footer'] ?? 'unapp/footer' ) ) as $slug ) {
 		$result = unapp_validate_starter_pattern( $slug );
 		if ( is_wp_error( $result ) ) {
 			return $result;

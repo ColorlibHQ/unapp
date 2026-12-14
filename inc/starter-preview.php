@@ -15,6 +15,22 @@ function unapp_starter_preview_url( $slug, $page = 'home' ) {
 	return add_query_arg( array( 'action' => 'unapp_starter_preview', 'starter' => $slug, 'preview_page' => $page, '_wpnonce' => wp_create_nonce( 'unapp_preview_' . $slug ) ), admin_url( 'admin-post.php' ) );
 }
 
+/** Supply native menu items without leaking the current site menu into a preview. */
+function unapp_starter_preview_menu( $markup, $menu ) {
+	$walk = static function ( $blocks ) use ( &$walk, $menu ) {
+		foreach ( $blocks as &$block ) {
+			if ( 'core/navigation' === $block['blockName'] && ! $block['innerBlocks'] ) {
+				unset( $block['attrs']['ref'] );
+				$block['innerBlocks'] = parse_blocks( $menu );
+				$block['innerContent'] = array_fill( 0, count( $block['innerBlocks'] ), null );
+				$block['innerHTML'] = '';
+			} else { $block['innerBlocks'] = $walk( $block['innerBlocks'] ); }
+		}
+		return $blocks;
+	};
+	return serialize_blocks( $walk( parse_blocks( $markup ) ) );
+}
+
 /**
  * Prepare a complete preview without writing pages, menus or styles.
  *
@@ -32,6 +48,12 @@ function unapp_starter_preview_data( $slug, $page = 'home' ) {
 	if ( is_wp_error( $pages ) ) {
 		return $pages;
 	}
+	// The posts index is created separately from the starter's static pages.
+	if ( 'blog' === $page && ! isset( $pages['blog'] ) ) {
+		$grid = unapp_get_pattern_markup( 'unapp/hidden-posts-grid' );
+		// The admin request cannot inherit the public posts query.
+		$pages['blog'] = unapp_get_pattern_markup( 'unapp/hidden-blog-heading' ) . str_replace( '"inherit":true', '"inherit":false', $grid );
+	}
 	if ( ! isset( $pages[ $page ] ) ) {
 		return new WP_Error( 'unapp_unknown_page', __( 'That starter page does not exist.', 'unapp' ) );
 	}
@@ -42,21 +64,20 @@ function unapp_starter_preview_data( $slug, $page = 'home' ) {
 	unset( $variation['$schema'], $variation['title'], $variation['slug'] );
 	$variation = unapp_key_presets_by_origin( $variation );
 	$variation['version'] = WP_Theme_JSON::LATEST_SCHEMA;
-	$header = unapp_starter_header_pattern( $site );
+	$header = unapp_starter_header_markup( $site );
+	if ( is_wp_error( $header ) ) { return $header; }
 	$menu = '';
-	foreach ( array( 'home' => array( 'title' => __( 'Home', 'unapp' ) ) ) + $site['pages'] as $key => $definition ) {
+	foreach ( $site['pages'] + array( 'blog' => array( 'title' => __( 'Blog', 'unapp' ) ) ) as $key => $definition ) {
 		$menu .= '<!-- wp:navigation-link ' . serialize_block_attributes( array( 'label' => $definition['title'], 'url' => unapp_starter_preview_url( $slug, $key ) ) ) . ' /-->';
 	}
-	$header = preg_replace_callback( '/<!-- wp:navigation (\{.*?\})\s+\/-->/', static function ( $match ) use ( $menu ) { return '<!-- wp:navigation ' . $match[1] . ' -->' . $menu . '<!-- /wp:navigation -->'; }, $header );
-	$default = _x( 'Get Premium', 'Header call-to-action button', 'unapp' );
-	$header = unapp_map_html_text( $header, static function ( $text ) use ( $default, $site ) { return $text === $default ? ( $site['cta'] ?? $default ) : $text; } );
+	$header = unapp_starter_preview_menu( $header, $menu );
 	$tags = new WP_HTML_Tag_Processor( $header );
 	while ( $tags->next_tag( 'a' ) ) {
 		if ( '#' === $tags->get_attribute( 'href' ) ) {
 			$tags->set_attribute( 'href', unapp_starter_preview_url( $slug, $site['cta_page'] ?? 'home' ) );
 		}
 	}
-	$footer = unapp_get_pattern_markup( $site['footer'] ?? 'unapp/footer' );
+	$footer = unapp_starter_preview_menu( unapp_starter_footer_markup( $site ), $menu );
 	$markup = '<!-- wp:group {"tagName":"header","layout":{"type":"default"}} --><header class="wp-block-group">' . $tags->get_updated_html() . '</header><!-- /wp:group -->'
 		. '<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} --><main class="wp-block-group">' . $pages[ $page ] . '</main><!-- /wp:group -->'
 		. '<!-- wp:group {"tagName":"footer","layout":{"type":"default"}} --><footer class="wp-block-group">' . $footer . '</footer><!-- /wp:group -->';
@@ -154,6 +175,7 @@ function unapp_render_starter_preview( $slug ) {
 		<p><?php esc_html_e( 'Preview only — your pages, menu and design are unchanged. Use the menu inside the preview to explore supporting pages.', 'unapp' ); ?></p>
 		<p>
 			<a class="button" href="<?php echo esc_url( admin_url( 'themes.php?page=unapp-starter-sites' ) ); ?>"><?php esc_html_e( 'Back to starters', 'unapp' ); ?></a>
+			<a class="button" href="<?php echo esc_url( unapp_starter_preview_url( $slug ) ); ?>" target="unapp-starter-frame"><?php esc_html_e( 'Home', 'unapp' ); ?></a>
 			<a class="button button-primary" href="<?php echo esc_url( add_query_arg( array( 'page' => 'unapp-starter-sites', 'step' => 'brand', 'starter' => $slug ), admin_url( 'themes.php' ) ) ); ?>"><?php esc_html_e( 'Set up this starter', 'unapp' ); ?></a>
 		</p>
 		<fieldset class="unapp-preview__devices">
@@ -162,7 +184,7 @@ function unapp_render_starter_preview( $slug ) {
 			<label><input type="radio" name="preview_width" value="tablet"> <?php esc_html_e( 'Tablet', 'unapp' ); ?></label>
 			<label><input type="radio" name="preview_width" value="mobile"> <?php esc_html_e( 'Mobile', 'unapp' ); ?></label>
 		</fieldset>
-		<iframe class="unapp-preview__frame" src="<?php echo esc_url( unapp_starter_preview_url( $slug ) ); ?>" title="<?php echo esc_attr( $site['title'] ); ?>" sandbox="allow-scripts allow-same-origin"></iframe>
+		<iframe name="unapp-starter-frame" class="unapp-preview__frame" src="<?php echo esc_url( unapp_starter_preview_url( $slug ) ); ?>" title="<?php echo esc_attr( $site['title'] ); ?>" sandbox="allow-scripts allow-same-origin"></iframe>
 	</div>
 	<style>
 		.unapp-preview__devices { display: flex; flex-wrap: wrap; gap: 18px; margin: 18px 0; }

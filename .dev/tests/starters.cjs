@@ -80,7 +80,16 @@ async function serve( route, fixture ) {
 				} ) );
 				assert.ok( ! font.preload || font.heading.includes( 'Poppins' ), `${ starter } preloaded an unused heading font` );
 				++checks;
+				if ( starter === 'shop' ) {
+					assert.equal( await page.locator( 'header .wp-block-button' ).count(), 0, 'Shop has no extra header action' );
+					assert.equal( await page.locator( 'header nav' ).count(), 1 );
+					assert.equal( await page.locator( '.unapp-starter-hero .wp-block-button__link' ).first().innerText().then( text => text.toLowerCase() ), 'shop the collection' );
+					checks += 3;
+				}
 				if ( starter === 'shop' && process.env.UNAPP_EXPECT_SAMPLE_PRODUCTS ) {
+					assert.equal( await page.locator( 'header .wc-block-mini-cart' ).count(), 1 );
+					assert.equal( await page.locator( 'header .wp-block-woocommerce-customer-account' ).count(), 1 );
+					checks += 2;
 					assert.equal( await page.locator( '.wc-block-product-template > li' ).count(), 4, 'Native WooCommerce collection renders all four fixture products' );
 					++checks;
 				}

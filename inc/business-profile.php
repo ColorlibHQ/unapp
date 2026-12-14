@@ -72,10 +72,13 @@ function unapp_business_marker( $field, $html ) {
 }
 
 /** @return string Portable core blocks, with empty rows reserved for later details. */
-function unapp_business_card( $profile, $anchor = '', $compact = false ) {
+function unapp_business_card( $profile, $anchor = '', $compact = false, $optional = false ) {
 	$class = 'unapp-business-profile' . ( $compact ? ' unapp-business-profile--footer' : '' );
 	$attrs = array( 'className' => $class, 'layout' => array( 'type' => 'constrained' ) );
 	$attrs['metadata']['name'] = __( 'Business details', 'unapp' );
+	if ( $optional ) {
+		$attrs['metadata']['unappOptionalDetails'] = true;
+	}
 	if ( $anchor ) {
 		$attrs['anchor'] = $anchor;
 		$attrs['metadata']['unappSection'] = $anchor;
@@ -92,9 +95,37 @@ function unapp_business_card( $profile, $anchor = '', $compact = false ) {
 	return '<!-- wp:group ' . serialize_block_attributes( $attrs ) . ' --><div' . ( $anchor ? ' id="' . esc_attr( $anchor ) . '"' : '' ) . ' class="wp-block-group ' . $class . '">' . $inside . '</div><!-- /wp:group -->';
 }
 
+/**
+ * Keep the editable fields for later. Hide only untouched, empty cards on
+ * full sites where the header already shows the name. Retain the anchor for
+ * quote links, and never hide custom blocks or a manually edited paragraph.
+ */
+function unapp_render_optional_details( $html, $block ) {
+	if ( empty( $block['attrs']['metadata']['unappOptionalDetails'] ) ) {
+		return $html;
+	}
+	foreach ( $block['innerBlocks'] as $row ) {
+		$marker = $row['attrs']['metadata']['unappBusiness'] ?? array();
+		if ( 'core/paragraph' !== $row['blockName'] || ! isset( $marker['baseline'], $marker['field'] )
+			|| hash( 'sha256', $row['innerHTML'] ) !== $marker['baseline']
+			|| ( 'name' !== $marker['field'] && '<p></p>' !== $row['innerHTML'] ) ) {
+			return $html;
+		}
+	}
+	if ( 'business-details' !== ( $block['attrs']['anchor'] ?? '' ) ) {
+		return '';
+	}
+	$tags = new WP_HTML_Tag_Processor( $html );
+	if ( $tags->next_tag() ) {
+		$tags->add_class( 'unapp-business-profile--empty' );
+	}
+	return $tags->get_updated_html();
+}
+add_filter( 'render_block_core/group', 'unapp_render_optional_details', 10, 2 );
+
 /** Nest shared contact details into the native brand column when available. */
 function unapp_business_footer( $markup, $profile ) {
-	$card = unapp_business_card( $profile, '', true );
+	$card = unapp_business_card( $profile, '', true, true );
 	$inserted = false;
 	$walk = static function ( $blocks ) use ( &$walk, &$inserted, $card ) {
 		foreach ( $blocks as &$block ) {
