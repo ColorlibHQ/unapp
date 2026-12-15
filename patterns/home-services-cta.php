@@ -11,27 +11,35 @@
  */
 
 ?>
-<!-- wp:group {"align":"full","gradient":"primary-to-accent","textColor":"base","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"blockGap":"0"},"elements":{"link":{"color":{"text":"var:preset|color|base"}},"heading":{"color":{"text":"var:preset|color|base"}}}},"layout":{"type":"constrained"},"anchor":"quote-request"} -->
-<div class="wp-block-group alignfull has-primary-to-accent-gradient-background has-background has-base-color has-text-color has-link-color" id="quote-request" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70);">
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained","contentSize":"720px"}} -->
-<div class="wp-block-group">
-<!-- wp:heading {"textAlign":"center","textColor":"base","fontSize":"xx-large"} -->
-<h2 class="wp-block-heading has-text-align-center has-base-color has-text-color has-xx-large-font-size"><?php esc_html_e( 'What would you like taken off your list?', 'unapp' ); ?></h2>
+<!-- wp:group {"align":"full","backgroundColor":"surface","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"blockGap":"var:preset|spacing|60"}},"layout":{"type":"constrained"},"anchor":"quote-request"} -->
+<div class="wp-block-group alignfull has-surface-background-color has-background" id="quote-request" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70);">
+<!-- wp:columns {"verticalAlignment":"center","align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|60","left":"var:preset|spacing|60"}}}} -->
+<div class="wp-block-columns are-vertically-aligned-center alignwide">
+<!-- wp:column {"verticalAlignment":"center","width":"58%","style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:58%;">
+<!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size"><?php esc_html_e( 'What would you like taken off your list?', 'unapp' ); ?></h2>
 <!-- /wp:heading -->
-<!-- wp:paragraph {"align":"center","textColor":"base","fontSize":"large"} -->
-<p class="has-text-align-center has-base-color has-text-color has-large-font-size"><?php esc_html_e( 'Email a description, your area and a few photos. We will discuss the job and confirm the next step before arranging a visit.', 'unapp' ); ?></p>
+<!-- wp:paragraph {"textColor":"muted","fontSize":"large"} -->
+<p class="has-muted-color has-text-color has-large-font-size"><?php esc_html_e( 'Email a description, your area and a few photos. We will discuss the job and confirm the next step before arranging a visit.', 'unapp' ); ?></p>
 <!-- /wp:paragraph -->
-<!-- wp:buttons {"className":"unapp-starter-actions","style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}}},"layout":{"type":"flex","justifyContent":"center"}} -->
-<div class="wp-block-buttons unapp-starter-actions" style="margin-top:var(--wp--preset--spacing--20);">
-<!-- wp:button {"textColor":"contrast","backgroundColor":"base"} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-contrast-color has-text-color has-base-background-color has-background wp-element-button" href="<?php echo esc_url( 'mailto:hello@northline.example?subject=' . rawurlencode( _x( 'Home services quote', 'Email subject line', 'unapp' ) ) ); ?>"><?php esc_html_e( 'Request a quote', 'unapp' ); ?></a></div>
+</div>
+<!-- /wp:column -->
+<!-- wp:column {"verticalAlignment":"center","width":"42%","style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:42%;">
+<!-- wp:buttons {"className":"unapp-starter-actions","style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
+<div class="wp-block-buttons unapp-starter-actions">
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( 'mailto:hello@northline.example?subject=' . rawurlencode( _x( 'Home services quote', 'Email subject line', 'unapp' ) ) ); ?>"><?php esc_html_e( 'Request a quote', 'unapp' ); ?></a></div>
 <!-- /wp:button -->
-<!-- wp:button {"className":"is-style-outline","textColor":"base"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-base-color has-text-color wp-element-button" href="tel:+441135550177"><?php esc_html_e( 'Talk about a job', 'unapp' ); ?></a></div>
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="tel:+441135550177"><?php esc_html_e( 'Talk about a job', 'unapp' ); ?></a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->
 </div>
-<!-- /wp:group -->
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
 </div>
 <!-- /wp:group -->

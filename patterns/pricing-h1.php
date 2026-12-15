@@ -5,7 +5,7 @@
  * Inserter: no
  * Categories: unapp, featured, columns
  * Viewport Width: 1400
- * Description: The same section with its heading as the page's h1, for the first section of a page.
+ * Description: Page introduction with a single main heading and editable blocks.
  *
  * @package Unapp
  */
@@ -53,8 +53,8 @@ $unapp_plans = array(
 	),
 );
 ?>
-<!-- wp:group {"align":"full","className":"is-style-section-soft","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"blockGap":"var:preset|spacing|60"}},"layout":{"type":"constrained"},"anchor":"pricing"} -->
-<div class="wp-block-group alignfull is-style-section-soft" id="pricing" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)">
+<!-- wp:group {"align":"full","className":"is-style-section-soft unapp-opening unapp-page-saas","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"blockGap":"var:preset|spacing|60"}},"layout":{"type":"constrained"},"anchor":"pricing"} -->
+<div class="wp-block-group alignfull unapp-opening unapp-page-saas is-style-section-soft" id="pricing" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)">
 	<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained","contentSize":"680px"}} -->
 	<div class="wp-block-group">
 		<!-- wp:paragraph {"align":"center","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.12em","fontWeight":"600"}},"textColor":"primary","fontSize":"small","fontFamily":"heading"} -->

@@ -323,6 +323,7 @@ function unapp_render_launch_summary() {
 	?>
 	<div class="unapp-wizard__panel">
 		<h3><?php esc_html_e( 'Before you launch', 'unapp' ); ?></h3>
+		<?php unapp_sample_review(); ?>
 		<p><?php
 		/* translators: 1: completed checks, 2: total checks. */
 		printf( esc_html__( '%1$d of %2$d launch checks complete. Replace sample content, choose a contact form, and review the site before sharing it.', 'unapp' ), $data['complete'], $data['total'] );
@@ -344,6 +345,7 @@ function unapp_render_launch_screen() {
 	?>
 	<div class="wrap unapp-launch">
 		<h1><?php esc_html_e( 'Launch checklist', 'unapp' ); ?></h1>
+		<?php unapp_sample_review(); ?>
 		<p><a href="<?php echo esc_url( unapp_finish_url() ); ?>"><?php esc_html_e( 'Back to Finish your website', 'unapp' ); ?></a></p>
 		<p><?php esc_html_e( 'Automatic checks find common unfinished starter content. Owner reviews cover things the theme cannot verify. Reviews reset when the site content, design or contact choice changes. This checklist never publishes pages or sends messages.', 'unapp' ); ?></p>
 		<p class="description"><?php esc_html_e( 'Scans starter pages, the current static home page, header, footer and starter menu. Blog posts and unrelated pages need your own review.', 'unapp' ); ?></p>

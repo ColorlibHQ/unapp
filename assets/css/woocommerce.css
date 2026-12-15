@@ -298,3 +298,21 @@
 .woocommerce-Tabs-panel > h2:first-child {
 	font-size: var(--wp--preset--font-size--large);
 }
+
+/* When WooCommerce adds controls beside a starter action, give the action
+   a full row on small screens so even long translations remain readable. */
+@media (max-width: 520px) {
+	.unapp-header-row:has(.wc-block-mini-cart):has(.wp-block-buttons) {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) auto auto auto;
+	}
+
+	.unapp-header-row:has(.wc-block-mini-cart) > .wp-block-group:last-child:has(.wp-block-buttons) {
+		display: contents;
+	}
+
+	.unapp-header-row:has(.wc-block-mini-cart) .wp-block-buttons {
+		grid-column: 1 / -1;
+		justify-content: center;
+	}
+}

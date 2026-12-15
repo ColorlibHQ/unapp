@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.7.0 — 2026-12-15
+
+- Give all 19 starters distinct site styles, headers and footers. Add industry-specific introductions to 59 supporting pages and vary the blog, archive and article layouts. Refresh starter thumbnails.
+- Offer optional illustrated posts and out-of-stock WooCommerce products in Quick setup and the guided wizard. Link to the imported examples from Finish your website and the launch checklist.
+- Protect edits to example content during Undo. Keep downloaded images and categories available for reuse. Ignore WordPress’s empty Custom CSS cache entry when checking for edits.
+
 ## 2.6.3 — 2026-12-14
 
 - Match the live demo layouts by default with Full website. Shop uses Simple navigation with the main action in the hero. Preserve the starter introduction and omit empty business cards when only a site name is supplied. Existing sites keep their saved layouts.

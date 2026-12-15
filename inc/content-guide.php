@@ -39,7 +39,11 @@ function unapp_section_choices( $site ) {
 		} elseif ( 'screens' === $key ) {
 			$title = __( 'App screenshots', 'unapp' );
 		}
-		$choices[ $key ] = array( 'pattern' => $slug, 'title' => preg_replace( '/:.*$/u', '', $title ), 'required' => false );
+		// In niche patterns the prefix is the industry, not the section name.
+		$prefix = ( $site['thumb'] ?? '' ) . '-';
+		$parts  = explode( ': ', $title, 2 );
+		$label  = isset( $parts[1] ) && 0 === strpos( $key, $prefix ) ? ucfirst( $parts[1] ) : $parts[0];
+		$choices[ $key ] = array( 'pattern' => $slug, 'title' => $label, 'required' => false );
 		if ( unapp_design_find_block( parse_blocks( unapp_get_pattern_markup( $slug ) ), 'core/button' ) ) {
 			$last_action = $key;
 		}

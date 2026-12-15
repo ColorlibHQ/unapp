@@ -373,7 +373,7 @@ function unapp_get_starter_sites() {
 			'swatches' => array( '#1f4e56', '#57c2b4' ),
 			'home' => 'unapp/demo-coach',
 			'thumb' => 'coach',
-			'footer' => 'unapp/footer-columns',
+			'footer' => 'unapp/footer-coach',
 			'pages' => array(
 				'services' => array(
 					'title' => __( 'Work together', 'unapp' ),
@@ -400,7 +400,7 @@ function unapp_get_starter_sites() {
 			'swatches' => array( '#111111', '#e8e6e1' ),
 			'home' => 'unapp/demo-photographer',
 			'thumb' => 'photographer',
-			'footer' => 'unapp/footer-columns',
+			'footer' => 'unapp/footer-photographer',
 			'pages' => array(
 				'work' => array(
 					'title' => __( 'Selected work', 'unapp' ),
@@ -427,7 +427,7 @@ function unapp_get_starter_sites() {
 			'swatches' => array( '#7d5f38', '#5cb39a' ),
 			'home' => 'unapp/demo-nonprofit',
 			'thumb' => 'nonprofit',
-			'footer' => 'unapp/footer-columns',
+			'footer' => 'unapp/footer-nonprofit',
 			'pages' => array(
 				'programmes' => array(
 					'title' => __( 'Programmes', 'unapp' ),
@@ -458,7 +458,7 @@ function unapp_get_starter_sites() {
 			'swatches' => array( '#1e4272', '#d1a33f' ),
 			'home' => 'unapp/demo-home-services',
 			'thumb' => 'home-services',
-			'footer' => 'unapp/footer-columns',
+			'footer' => 'unapp/footer-home-services',
 			'pages' => array(
 				'services' => array(
 					'title' => __( 'Services', 'unapp' ),
@@ -485,7 +485,7 @@ function unapp_get_starter_sites() {
 			'swatches' => array( '#008565', '#fcb323' ),
 			'home' => 'unapp/demo-cleaning',
 			'thumb' => 'cleaning',
-			'footer' => 'unapp/footer-columns',
+			'footer' => 'unapp/footer-cleaning',
 			'pages' => array(
 				'services' => array(
 					'title' => __( 'Cleaning services', 'unapp' ),
@@ -512,7 +512,7 @@ function unapp_get_starter_sites() {
 			'swatches' => array( '#915b3c', '#c89f70' ),
 			'home' => 'unapp/demo-salon',
 			'thumb' => 'salon',
-			'footer' => 'unapp/footer-columns',
+			'footer' => 'unapp/footer-salon',
 			'pages' => array(
 				'services' => array(
 					'title' => __( 'Services', 'unapp' ),
@@ -606,6 +606,8 @@ function unapp_starter_error_message( $result ) {
 		'error:unapp_undo_changed' => __( 'The site changed after setup. Undo was stopped to protect your edits. Use page and style revisions for individual changes.', 'unapp' ),
 		'error:unapp_no_undo' => __( 'This setup is no longer available to undo. Refresh the starter screen.', 'unapp' ),
 		'error:unapp_import_undone' => __( 'This setup was undone. Choose a starter again to create a new site.', 'unapp' ),
+		'error:unapp_sample_unavailable' => __( 'Sample content is unavailable. Check your publishing and media permissions or build without examples.', 'unapp' ),
+		'error:unapp_sample_image' => __( 'A demo photo could not be imported. Your website layout is unchanged. Check access to colorlibhub.com or build without examples. Completed downloads remain in Media.', 'unapp' ),
 		'error:unapp_import_busy'     => __( 'Another starter is being built. Wait for it to finish before trying again.', 'unapp' ),
 		'error:unapp_import_restored' => __( 'Setup could not finish. Your previous site settings and design were restored. New starter pages are in the Trash. Please try again.', 'unapp' ),
 		'error:unapp_import_recovery' => __( 'Setup could not finish and some changes could not be restored. Check Pages, the Site Editor and Settings → Reading before trying again.', 'unapp' ),
@@ -683,7 +685,7 @@ function unapp_build_starter_site( $slug, $site, $prepared ) {
 	update_option( 'show_on_front', 'page' );
 	update_option( 'page_on_front', $created['home'] );
 	update_option( 'page_for_posts', $blog_id );
-	$active = array( 'slug' => $slug, 'pages' => $created, 'time' => time(), 'layout' => ! empty( $site['one_page'] ) ? 'one-page' : 'full', 'profile' => ! empty( $site['profile_enabled'] ) );
+	$active = array( 'slug' => $slug, 'journal' => true, 'pages' => $created, 'time' => time(), 'layout' => ! empty( $site['one_page'] ) ? 'one-page' : 'full', 'profile' => ! empty( $site['profile_enabled'] ) );
 	$active['menu_hash'] = unapp_starter_post_fingerprint( (int) get_option( UNAPP_STARTER_NAV_OPTION ) );
 	if ( isset( $site['main_action_choice'] ) ) { $active['main_action'] = $site['main_action_choice']; }
 	update_option( UNAPP_STARTER_OPTION, $active );
@@ -886,21 +888,7 @@ function unapp_apply_starter_styles( $site ) {
 	// from those two partials — rather than loading the curated look that pairs
 	// them — is what lets the setup wizard swap either one independently. The
 	// curated file remains the fallback for a starter that names only a look.
-	$variation = unapp_compose_variation(
-		isset( $site['colors'] ) ? $site['colors'] : '',
-		isset( $site['type'] ) ? $site['type'] : ''
-	);
-
-	if ( ! $variation ) {
-		$path = get_theme_file_path( 'styles/' . $site['style'] . '.json' );
-
-		if ( ! file_exists( $path ) ) {
-			return new WP_Error( 'unapp_missing_style', __( 'The starter style could not be loaded.', 'unapp' ) );
-		}
-
-		$variation = wp_json_file_decode( $path, array( 'associative' => true ) );
-	}
-
+	$variation = unapp_starter_variation( $site );
 	if ( ! is_array( $variation ) ) {
 		return new WP_Error( 'unapp_starter_save', __( 'The starter styles could not be saved.', 'unapp' ) );
 	}
@@ -1339,8 +1327,11 @@ function unapp_starter_header_pattern( $site ) {
 	$slug   = $site['thumb'] ?? '';
 	$rows   = array(
 		'masthead' => array( 'blog', 'salon', 'restaurant', 'church' ),
-		'studio'   => array( 'portfolio', 'photographer', 'agency', 'events' ),
+		'studio'   => array( 'portfolio', 'photographer', 'agency' ),
 		'store'    => array( 'fitness', 'home-services' ),
+		'panel'    => array( 'cleaning', 'medical', 'coach' ),
+		'rule'     => array( 'finance', 'realestate', 'nonprofit' ),
+		'ticket'   => array( 'events', 'education' ),
 	);
 	foreach ( $rows as $layout => $starters ) {
 		if ( in_array( $slug, $starters, true ) ) {
@@ -1424,7 +1415,8 @@ function unapp_handle_starter_request() {
 
 	$slug   = isset( $_POST['starter'] ) ? sanitize_key( wp_unslash( $_POST['starter'] ) ) : '';
 	$request_id = isset( $_POST['request_id'] ) ? sanitize_key( wp_unslash( $_POST['request_id'] ) ) : '';
-	$result = unapp_apply_starter_site( $slug, array(), $request_id );
+	$samples = '1' === unapp_design_field( $_POST, 'include_samples' );
+	$result  = unapp_apply_starter_site( $slug, $samples ? array( 'include_samples' => true ) : array(), $request_id );
 
 	set_transient( UNAPP_STARTER_RESULT, is_wp_error( $result ) ? 'error:' . $result->get_error_code() : 'done', HOUR_IN_SECONDS );
 	wp_safe_redirect( admin_url( 'themes.php?page=unapp-starter-sites' ) );
@@ -1577,9 +1569,12 @@ function unapp_render_starter_screen() {
 									<input type="hidden" name="action" value="unapp_apply_starter">
 									<input type="hidden" name="request_id" value="<?php echo esc_attr( wp_generate_uuid4() ); ?>">
 									<input type="hidden" name="starter" value="<?php echo esc_attr( $slug ); ?>">
-									<button type="submit" class="button-link unapp-starter__skip">
-										<?php esc_html_e( 'Apply without setup', 'unapp' ); ?>
-									</button>
+									<details>
+										<summary class="unapp-starter__skip"><?php esc_html_e( 'Quick setup', 'unapp' ); ?></summary>
+										<p><?php esc_html_e( 'Publish the full site using this design and your existing site name. This replaces your homepage, menu, styles, header and footer.', 'unapp' ); ?></p>
+										<?php unapp_sample_choice( $slug ); ?>
+										<button type="submit" class="button"><?php esc_html_e( 'Publish starter site', 'unapp' ); ?></button>
+									</details>
 								</form>
 							<?php endif; ?>
 						</div>
@@ -1652,7 +1647,9 @@ function unapp_starter_styles() {
 		.unapp-starter__meta { color: #787c82 !important; font-size: 12px !important; }
 		.unapp-starter form { margin-top: 0; padding-top: 0; }
 		.unapp-starter__buttons { margin-top: auto; padding-top: 10px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-		.unapp-starter__skip { color: #787c82 !important; font-size: 12px; text-decoration: underline; }
+		.unapp-starter summary.unapp-starter__skip { cursor: pointer; }
+		.unapp-starter details > p { margin-block: 10px; }
+		.unapp-starter__skip { color: #50575e !important; font-size: 12px; text-decoration: underline; }
 		.unapp-steps { display: flex; flex-wrap: wrap; gap: 8px 28px; list-style: none; margin: 20px 0 26px; padding: 0; }
 		.unapp-step { display: flex; align-items: center; gap: 8px; color: #787c82; font-size: 13px; }
 		.unapp-step__n { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #dcdcde; color: #50575e; font-size: 12px; font-weight: 600; }

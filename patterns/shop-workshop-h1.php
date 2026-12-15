@@ -5,14 +5,14 @@
  * Inserter: no
  * Categories: unapp, unapp_shop, unapp_company, about
  * Viewport Width: 1400
- * Description: The same section with its heading as the page's h1, for the first section of a page.
+ * Description: Page introduction with a single main heading and editable blocks.
  *
  * @package Unapp
  */
 
 ?>
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"blockGap":"0"}},"layout":{"type":"constrained"},"anchor":"making"} -->
-<div class="wp-block-group alignfull" id="making" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70);">
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"blockGap":"0"}},"layout":{"type":"constrained"},"anchor":"making","className":"unapp-opening unapp-page-shop"} -->
+<div class="wp-block-group alignfull unapp-opening unapp-page-shop" id="making" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70);">
 <!-- wp:columns {"verticalAlignment":"center","align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|60","left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns are-vertically-aligned-center alignwide">
 <!-- wp:column {"verticalAlignment":"center","width":"45%","style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->

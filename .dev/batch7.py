@@ -181,3 +181,37 @@ $unapp_legacy_footer = ! empty( $unapp_setup['home'] )
 	&& version_compare( $unapp_setup['version'] ?? '0', '2.6.1-rc.1', '<' );""",
               body="<?php if ( $unapp_legacy_footer ) : ?>\n" + pattern_ref("unapp/footer")
                    + "\n<?php else : ?>\n" + pattern_ref("unapp/footer-bar") + "\n<?php endif; ?>")
+
+# Six intentionally different endings. The marked brand group is where the
+# business profile inserts site-owned contact details, including after edits.
+def signature(text):
+    return group(footer_brand + "\n" + para(t(text), color="muted"),
+                 class_name="unapp-footer-brand", gap="20")
+
+
+def footer_row(inside):
+    return group(inside, align="wide", layout="flex", justify="space-between", wrap="wrap", gap="40")
+
+
+rule = separator(color="primary")
+for niche, title, bg, content in (
+    ("coach", "Coaching", "surface",
+     split(signature("Individual coaching and team workshops."), footer_menu, left_width="60%", right_width="40%")),
+    ("photographer", "Photography", "base",
+     rule + "\n" + footer_row(signature("Available for editorial and private commissions.") + "\n" + footer_menu)),
+    ("nonprofit", "Community", "surface",
+     group(signature("Volunteer, offer supplies or ask for support."), align="wide", bg="base",
+           pad={edge: "50" for edge in ("top", "bottom", "left", "right")}, radius="16px")
+     + "\n" + footer_menu),
+    ("home-services", "Property maintenance", "base",
+     rule + "\n" + split(footer_menu, signature("Include a postcode and a short job description with your enquiry."),
+                           left_width="55%", right_width="45%", align="top")),
+    ("cleaning", "Cleaning", "surface",
+     footer_row(signature("Home and workplace visits by arrangement.") + "\n" + footer_menu) + "\n" + separator()),
+    ("salon", "Hair studio", "base",
+     group(signature("Cuts, styling and colour by appointment.") + "\n" + footer_menu, align="wide", layout="flex",
+           orientation="vertical", justify="center", gap="30", class_name="unapp-salon-signature") + "\n" + rule),
+):
+    write_pattern("footer-" + niche, title="Footer: " + title, cats="unapp, footer", keywords="footer, " + niche,
+                  desc="Branding, navigation and site information.", block_types="core/template-part/footer",
+                  body=section_std(content + "\n" + legal, bg=bg, gap="40", pad=("60", "40")))

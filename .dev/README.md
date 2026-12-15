@@ -9,8 +9,9 @@ whole library with:
 `apply_grounds.py` runs last: it assigns each section its ground by role, which
 the batches deliberately do not do, and then writes the page-opening variants
 (`openings.py`): for every section that opens a starter page or a page starter,
-a hidden `unapp/<slug>-h1` copy whose first heading is the page's h1, styled
-exactly as the h2 it replaces. Starter pages hide their title, so that heading
+a hidden `unapp/<slug>-h1` copy whose first heading is the page's h1.
+`starter_pages.py` composes that opening with editable art, checklists and
+visitor instructions. Keep the service grid in the same root block slot. Starter pages hide their title, so that heading
 is the page title; the section itself stays an h2 because it also appears
 further down other pages.
 

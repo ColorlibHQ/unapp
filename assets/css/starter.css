@@ -113,3 +113,27 @@
 		border-radius: 3px;
 	}
 }
+
+.unapp-salon-signature {
+	text-align: center;
+	align-items: center;
+}
+
+@media (min-width: 1000px) {
+	.unapp-header-panel {
+		padding: .65rem 1rem;
+		background: var(--wp--preset--color--surface);
+		border-radius: 999px;
+		box-sizing: border-box;
+	}
+
+	.unapp-header-rule .wp-block-site-title {
+		border-inline-start: .28rem solid var(--wp--preset--color--primary);
+		padding-inline-start: .75rem;
+	}
+
+	.unapp-header-ticket .wp-block-buttons {
+		border-inline-start: 2px dashed var(--wp--preset--color--primary);
+		padding-inline-start: var(--wp--preset--spacing--30);
+	}
+}

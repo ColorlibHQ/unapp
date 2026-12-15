@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Unapp 2.6.3\n"
+"Project-Id-Version: Unapp 2.7.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/unapp\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-14T19:41:05+00:00\n"
+"POT-Creation-Date: 2026-12-15T08:34:38+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: unapp\n"
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the theme
 #: style.css
-msgid "Unapp is a free WordPress block theme with 19 starter sites and 232 section patterns. Preview your logo, colors and content before applying a starter, then customize your site in the WordPress Site Editor. Includes WooCommerce templates, locally hosted fonts, 12 color palettes and five typography presets. No page builder required."
+msgid "Unapp is a free WordPress block theme with 19 starter sites and 238 section patterns. Preview your logo, colors and content before applying a starter, then customize your site in the WordPress Site Editor. Includes WooCommerce templates, locally hosted fonts, 12 color palettes and five typography presets. No page builder required."
 msgstr ""
 
 #. Author of the theme
@@ -104,259 +104,259 @@ msgctxt "Block style label"
 msgid "Divided"
 msgstr ""
 
-#: functions.php:330
+#: functions.php:334
 msgctxt "Block pattern category"
 msgid "Unapp"
 msgstr ""
 
-#: functions.php:331
-msgid "Every Unapp section: heroes, features, pricing, social proof, company and calls to action."
-msgstr ""
-
-#: functions.php:334
-msgctxt "Block pattern category"
-msgid "Unapp: Heroes"
-msgstr ""
-
 #: functions.php:335
-msgid "Opening sections for a landing page."
+msgid "Every Unapp section: heroes, features, pricing, social proof, company and calls to action."
 msgstr ""
 
 #: functions.php:338
 msgctxt "Block pattern category"
-msgid "Unapp: Features"
+msgid "Unapp: Heroes"
 msgstr ""
 
 #: functions.php:339
-msgid "Ways to explain what the product does."
+msgid "Opening sections for a landing page."
 msgstr ""
 
 #: functions.php:342
 msgctxt "Block pattern category"
-msgid "Unapp: Social proof"
+msgid "Unapp: Features"
 msgstr ""
 
 #: functions.php:343
-msgid "Testimonials, logos, ratings and customer stories."
+msgid "Ways to explain what the product does."
 msgstr ""
 
 #: functions.php:346
 msgctxt "Block pattern category"
-msgid "Unapp: Pricing"
+msgid "Unapp: Social proof"
 msgstr ""
 
 #: functions.php:347
-msgid "Plan tables and comparisons."
+msgid "Testimonials, logos, ratings and customer stories."
 msgstr ""
 
 #: functions.php:350
 msgctxt "Block pattern category"
-msgid "Unapp: Calls to action"
+msgid "Unapp: Pricing"
 msgstr ""
 
 #: functions.php:351
-msgid "Conversion sections: sign-up bands, newsletters and app downloads."
+msgid "Plan tables and comparisons."
 msgstr ""
 
 #: functions.php:354
 msgctxt "Block pattern category"
-msgid "Unapp: Content & blog"
+msgid "Unapp: Calls to action"
 msgstr ""
 
 #: functions.php:355
-msgid "Post loops, author boxes, changelogs and documentation."
+msgid "Conversion sections: sign-up bands, newsletters and app downloads."
 msgstr ""
 
 #: functions.php:358
 msgctxt "Block pattern category"
-msgid "Unapp: Company"
+msgid "Unapp: Content & blog"
 msgstr ""
 
 #: functions.php:359
-msgid "About, team, values, careers, offices and press."
+msgid "Post loops, author boxes, changelogs and documentation."
 msgstr ""
 
 #: functions.php:362
 msgctxt "Block pattern category"
-msgid "Unapp: Utility"
+msgid "Unapp: Company"
 msgstr ""
 
 #: functions.php:363
-msgid "Contact, FAQ, legal and help-centre sections."
+msgid "About, team, values, careers, offices and press."
 msgstr ""
 
 #: functions.php:366
 msgctxt "Block pattern category"
-msgid "Unapp: Portfolio"
+msgid "Unapp: Utility"
 msgstr ""
 
 #: functions.php:367
-msgid "Sections for designers, studios and freelancers: work grids, rates and process."
+msgid "Contact, FAQ, legal and help-centre sections."
 msgstr ""
 
 #: functions.php:370
 msgctxt "Block pattern category"
-msgid "Unapp: Church"
+msgid "Unapp: Portfolio"
 msgstr ""
 
 #: functions.php:371
-msgid "Sections for a church site: service times, ministries, staff, giving and first-visit answers."
+msgid "Sections for designers, studios and freelancers: work grids, rates and process."
 msgstr ""
 
 #: functions.php:374
 msgctxt "Block pattern category"
-msgid "Unapp: Fitness"
+msgid "Unapp: Church"
 msgstr ""
 
 #: functions.php:375
-msgid "Sections for gyms and studios: timetables, coaches, memberships and member stories."
+msgid "Sections for a church site: service times, ministries, staff, giving and first-visit answers."
 msgstr ""
 
 #: functions.php:378
 msgctxt "Block pattern category"
-msgid "Unapp: Finance"
+msgid "Unapp: Fitness"
 msgstr ""
 
 #: functions.php:379
-msgid "Sections for advisers and accountants: services, process, fees, credentials and risk warnings."
+msgid "Sections for gyms and studios: timetables, coaches, memberships and member stories."
 msgstr ""
 
 #: functions.php:382
 msgctxt "Block pattern category"
-msgid "Unapp: Restaurant"
+msgid "Unapp: Finance"
 msgstr ""
 
 #: functions.php:383
-msgid "Sections for restaurants and cafés: menus, opening hours, the kitchen and reviews."
+msgid "Sections for advisers and accountants: services, process, fees, credentials and risk warnings."
 msgstr ""
 
 #: functions.php:386
 msgctxt "Block pattern category"
-msgid "Unapp: Agency"
+msgid "Unapp: Restaurant"
 msgstr ""
 
 #: functions.php:387
-msgid "Sections for studios and agencies: capabilities, clients, engagements and enquiries."
+msgid "Sections for restaurants and cafés: menus, opening hours, the kitchen and reviews."
 msgstr ""
 
 #: functions.php:390
 msgctxt "Block pattern category"
-msgid "Unapp: Shop"
+msgid "Unapp: Agency"
 msgstr ""
 
 #: functions.php:391
-msgid "Storefront sections for WooCommerce: featured products, promises, the workshop and delivery answers."
+msgid "Sections for studios and agencies: capabilities, clients, engagements and enquiries."
 msgstr ""
 
 #: functions.php:394
 msgctxt "Block pattern category"
-msgid "Unapp: Property"
+msgid "Unapp: Shop"
 msgstr ""
 
 #: functions.php:395
-msgid "Sections for estate agents: listings, published fees and valuation enquiries."
+msgid "Storefront sections for WooCommerce: featured products, promises, the workshop and delivery answers."
 msgstr ""
 
 #: functions.php:398
 msgctxt "Block pattern category"
-msgid "Unapp: Practice"
+msgid "Unapp: Property"
 msgstr ""
 
 #: functions.php:399
-msgid "Sections for clinics and practices: treatments, clinicians, patient questions and opening hours."
+msgid "Sections for estate agents: listings, published fees and valuation enquiries."
 msgstr ""
 
 #: functions.php:402
 msgctxt "Block pattern category"
-msgid "Unapp: Courses"
+msgid "Unapp: Practice"
 msgstr ""
 
 #: functions.php:403
-msgid "Sections for course providers: timetables, tutors and booking answers."
+msgid "Sections for clinics and practices: treatments, clinicians, patient questions and opening hours."
 msgstr ""
 
 #: functions.php:406
 msgctxt "Block pattern category"
-msgid "Unapp: Events"
+msgid "Unapp: Courses"
 msgstr ""
 
 #: functions.php:407
-msgid "Sections for conferences and events: programmes, speakers, tickets and venue details."
+msgid "Sections for course providers: timetables, tutors and booking answers."
 msgstr ""
 
 #: functions.php:410
 msgctxt "Block pattern category"
-msgid "Unapp: Home Services"
+msgid "Unapp: Events"
 msgstr ""
 
 #: functions.php:411
-msgid "Repairs, maintenance, service areas and quote enquiries."
+msgid "Sections for conferences and events: programmes, speakers, tickets and venue details."
 msgstr ""
 
 #: functions.php:414
 msgctxt "Block pattern category"
-msgid "Unapp: Coach & Consultant"
+msgid "Unapp: Home Services"
 msgstr ""
 
 #: functions.php:415
-msgid "Coaching services, practical consulting and discovery-call enquiries."
+msgid "Repairs, maintenance, service areas and quote enquiries."
 msgstr ""
 
 #: functions.php:418
 msgctxt "Block pattern category"
-msgid "Unapp: Photographer"
+msgid "Unapp: Coach & Consultant"
 msgstr ""
 
 #: functions.php:419
-msgid "Image-led work, commissions, the approach and photography enquiries."
+msgid "Coaching services, practical consulting and discovery-call enquiries."
 msgstr ""
 
 #: functions.php:422
 msgctxt "Block pattern category"
-msgid "Unapp: Nonprofit"
+msgid "Unapp: Photographer"
 msgstr ""
 
 #: functions.php:423
-msgid "Community programmes, volunteering, openness and ways to support."
+msgid "Image-led work, commissions, the approach and photography enquiries."
 msgstr ""
 
 #: functions.php:426
 msgctxt "Block pattern category"
-msgid "Unapp: Cleaning"
+msgid "Unapp: Nonprofit"
 msgstr ""
 
 #: functions.php:427
-msgid "Home and workplace cleaning, checklists and quote requests."
+msgid "Community programmes, volunteering, openness and ways to support."
 msgstr ""
 
 #: functions.php:430
 msgctxt "Block pattern category"
-msgid "Unapp: Salon & Barber"
+msgid "Unapp: Cleaning"
 msgstr ""
 
 #: functions.php:431
-msgid "Hair services, visit information and appointment requests."
+msgid "Home and workplace cleaning, checklists and quote requests."
 msgstr ""
 
 #: functions.php:434
 msgctxt "Block pattern category"
-msgid "Unapp: Blog & magazine"
+msgid "Unapp: Salon & Barber"
 msgstr ""
 
 #: functions.php:435
-msgid "Editorial furniture: mastheads, category tiles, author introductions and subscribe panels."
+msgid "Hair services, visit information and appointment requests."
 msgstr ""
 
 #: functions.php:438
 msgctxt "Block pattern category"
-msgid "Unapp: Full pages"
+msgid "Unapp: Blog & magazine"
 msgstr ""
 
 #: functions.php:439
+msgid "Editorial furniture: mastheads, category tiles, author introductions and subscribe panels."
+msgstr ""
+
+#: functions.php:442
+msgctxt "Block pattern category"
+msgid "Unapp: Full pages"
+msgstr ""
+
+#: functions.php:443
 msgid "Complete page layouts. Insert one into an empty page to start from a finished design."
 msgstr ""
 
-#: functions.php:781
+#: functions.php:787
 msgid "Yearly billing"
 msgstr ""
 
@@ -381,20 +381,20 @@ msgid "Services"
 msgstr ""
 
 #: inc/business-profile.php:8
-#: patterns/fitness-location-h1.php:49
+#: patterns/fitness-location-h1.php:59
 #: patterns/fitness-location.php:49
-#: patterns/medical-hours-h1.php:46
+#: patterns/medical-hours-h1.php:56
 #: patterns/medical-hours.php:46
 msgid "Opening hours"
 msgstr ""
 
 #: inc/business-profile.php:8
-#: inc/setup-wizard.php:400
+#: inc/setup-wizard.php:401
 msgid "Public email"
 msgstr ""
 
 #: inc/business-profile.php:8
-#: inc/setup-wizard.php:405
+#: inc/setup-wizard.php:406
 msgid "Public phone"
 msgstr ""
 
@@ -423,7 +423,7 @@ msgstr ""
 #: inc/starter-sites.php:169
 #: inc/starter-sites.php:333
 #: inc/starter-sites.php:553
-#: inc/starter-sites.php:1010
+#: inc/starter-sites.php:998
 #: patterns/footer.php:64
 msgid "Contact"
 msgstr ""
@@ -489,16 +489,16 @@ msgstr ""
 #. translators: %d: images in this section.
 #: inc/business-profile.php:496
 #: inc/business-profile.php:517
-#: inc/content-guide.php:357
+#: inc/content-guide.php:361
 #: inc/design.php:271
-#: inc/setup-wizard.php:633
+#: inc/setup-wizard.php:635
 msgid "Business profile"
 msgstr ""
 
 #: inc/business-profile.php:518
-#: inc/content-guide.php:344
+#: inc/content-guide.php:348
 #: inc/design.php:277
-#: inc/launch-checklist.php:347
+#: inc/launch-checklist.php:349
 msgid "Back to Finish your website"
 msgstr ""
 
@@ -509,15 +509,15 @@ msgstr ""
 #: inc/business-profile.php:520
 #: inc/design.php:241
 #: inc/design.php:276
-#: inc/finish.php:347
-#: inc/setup-wizard.php:632
+#: inc/finish.php:348
+#: inc/setup-wizard.php:634
 msgid "Make it yours"
 msgstr ""
 
 #: inc/business-profile.php:520
 #: inc/design.php:279
 #: inc/launch-checklist.php:313
-#: inc/launch-checklist.php:346
+#: inc/launch-checklist.php:347
 msgid "Launch checklist"
 msgstr ""
 
@@ -552,8 +552,8 @@ msgid "Introduction"
 msgstr ""
 
 #: inc/content-guide.php:32
-#: inc/finish.php:354
-#: inc/setup-wizard.php:454
+#: inc/finish.php:355
+#: inc/setup-wizard.php:455
 msgid "Main action"
 msgstr ""
 
@@ -573,249 +573,249 @@ msgstr ""
 msgid "App screenshots"
 msgstr ""
 
-#: inc/content-guide.php:57
+#: inc/content-guide.php:61
 msgid "Choose sections belonging to this starter, then try again."
 msgstr ""
 
-#: inc/content-guide.php:98
+#: inc/content-guide.php:102
 msgid "Contact us"
 msgstr ""
 
-#: inc/content-guide.php:139
+#: inc/content-guide.php:143
 msgid "Start with the headline: say what you offer and who it is for. Make the short description and main button match that promise."
 msgstr ""
 
-#: inc/content-guide.php:142
+#: inc/content-guide.php:146
 msgid "Check public email, phone, address and opening hours. Use Business profile for shared details, and follow every contact or booking link."
 msgstr ""
 
-#: inc/content-guide.php:145
+#: inc/content-guide.php:149
 msgid "Tell your real story: explain who you are, who you help and how you work. Replace sample people, photos and credentials with information you have permission to publish."
 msgstr ""
 
-#: inc/content-guide.php:148
+#: inc/content-guide.php:152
 msgid "Describe your actual coaching or consulting offer, relevant experience and how scope, format and fees are agreed. Check discovery-call links and avoid promising outcomes you cannot guarantee."
 msgstr ""
 
-#: inc/content-guide.php:151
+#: inc/content-guide.php:155
 msgid "Replace the illustrative portfolio with your own work, check captions and alternative text, and explain your commissions and image-use arrangements. Make project enquiry links work for your business."
 msgstr ""
 
-#: inc/content-guide.php:154
+#: inc/content-guide.php:158
 msgid "Describe your actual programmes, current needs and ways to take part. Check volunteering and giving details, and publish only verified information about your organisation and its work."
 msgstr ""
 
-#: inc/content-guide.php:157
+#: inc/content-guide.php:161
 msgid "Replace sample people, logos, quotations and results with accurate information you have permission to publish. Remove unsupported claims."
 msgstr ""
 
-#: inc/content-guide.php:160
+#: inc/content-guide.php:164
 msgid "Check every price, currency, offer and condition. Make it clear what visitors receive and how they can enquire or buy."
 msgstr ""
 
-#: inc/content-guide.php:162
+#: inc/content-guide.php:166
 msgid "Describe your actual services, products or work in clear language. Replace sample names and descriptions, and check each button destination."
 msgstr ""
 
-#: inc/content-guide.php:227
+#: inc/content-guide.php:231
 msgid "Page section"
 msgstr ""
 
-#: inc/content-guide.php:228
+#: inc/content-guide.php:232
 msgid "Your contact details"
 msgstr ""
 
-#: inc/content-guide.php:251
+#: inc/content-guide.php:255
 msgid "You are not allowed to review this starter page."
 msgstr ""
 
-#: inc/content-guide.php:260
+#: inc/content-guide.php:264
 msgid "This section changed. Refresh and review its current content."
 msgstr ""
 
-#: inc/content-guide.php:272
+#: inc/content-guide.php:276
 msgid "The review could not be saved. Please try again."
 msgstr ""
 
-#: inc/content-guide.php:288
-#: inc/content-guide.php:344
+#: inc/content-guide.php:292
+#: inc/content-guide.php:348
 msgid "Guided content pass"
 msgstr ""
 
-#: inc/content-guide.php:308
+#: inc/content-guide.php:312
 msgid "Replace images in this section"
 msgstr ""
 
-#: inc/content-guide.php:309
+#: inc/content-guide.php:313
 msgid "Choose an image below. In WordPress, use Replace → Media Library or Upload; for a background, select its Cover block and use Replace. Save the page, then refresh this guide."
 msgstr ""
 
-#: inc/content-guide.php:310
+#: inc/content-guide.php:314
 msgid "For large photos, aim for at least 1200 pixels wide; smaller cards usually need 600 pixels. Match the existing shape, adjust the crop or focal point, and check mobile preview. Describe meaningful images in alternative text; leave decorative images empty."
-msgstr ""
-
-#. translators: %d: image position within the section.
-#: inc/content-guide.php:316
-#, php-format
-msgid "Image %d"
-msgstr ""
-
-#. translators: %d: image position within the section.
-#: inc/content-guide.php:316
-msgid "Cover background"
-msgstr ""
-
-#. translators: %d: image position within the section.
-#: inc/content-guide.php:316
-msgid "Image block"
-msgstr ""
-
-#. translators: %d: image position within the section.
-#: inc/content-guide.php:317
-msgid "Bundled demo image. Replace it when it does not represent your business or work."
-msgstr ""
-
-#. translators: %s: saved image aspect ratio.
-#: inc/content-guide.php:318
-#, php-format
-msgid "Current shape: %s"
-msgstr ""
-
-#. translators: %s: current image alternative text or an empty-text label.
-#: inc/content-guide.php:319
-#, php-format
-msgid "Alternative text: %s"
-msgstr ""
-
-#. translators: %s: current image alternative text or an empty-text label.
-#: inc/content-guide.php:319
-msgid "Empty — check whether this image is decorative."
 msgstr ""
 
 #. translators: %d: image position within the section.
 #: inc/content-guide.php:320
 #, php-format
+msgid "Image %d"
+msgstr ""
+
+#. translators: %d: image position within the section.
+#: inc/content-guide.php:320
+msgid "Cover background"
+msgstr ""
+
+#. translators: %d: image position within the section.
+#: inc/content-guide.php:320
+msgid "Image block"
+msgstr ""
+
+#. translators: %d: image position within the section.
+#: inc/content-guide.php:321
+msgid "Bundled demo image. Replace it when it does not represent your business or work."
+msgstr ""
+
+#. translators: %s: saved image aspect ratio.
+#: inc/content-guide.php:322
+#, php-format
+msgid "Current shape: %s"
+msgstr ""
+
+#. translators: %s: current image alternative text or an empty-text label.
+#: inc/content-guide.php:323
+#, php-format
+msgid "Alternative text: %s"
+msgstr ""
+
+#. translators: %s: current image alternative text or an empty-text label.
+#: inc/content-guide.php:323
+msgid "Empty — check whether this image is decorative."
+msgstr ""
+
+#. translators: %d: image position within the section.
+#: inc/content-guide.php:324
+#, php-format
 msgid "Replace image %d in WordPress"
 msgstr ""
 
-#: inc/content-guide.php:327
+#: inc/content-guide.php:331
 msgid "You are not allowed to review this website."
 msgstr ""
 
-#: inc/content-guide.php:345
+#: inc/content-guide.php:349
 msgid "Review your homepage and supporting pages one section at a time. Open it in WordPress, save any changes, then return here and mark it reviewed. Reviews are yours to confirm; editing a section makes it need review again."
 msgstr ""
 
-#: inc/content-guide.php:348
+#: inc/content-guide.php:352
 msgid "Starter pages"
 msgstr ""
 
 #. translators: 1: reviewed sections, 2: total sections.
-#: inc/content-guide.php:348
+#: inc/content-guide.php:352
 #, php-format
 msgid "%1$d of %2$d reviewed"
 msgstr ""
 
-#: inc/content-guide.php:350
+#: inc/content-guide.php:354
 msgid "This page has no editable block sections. Open it in WordPress to add content, then refresh this guide."
 msgstr ""
 
-#: inc/content-guide.php:350
+#: inc/content-guide.php:354
 msgid "Edit page"
 msgstr ""
 
-#: inc/content-guide.php:350
+#: inc/content-guide.php:354
 msgid "Choose a starter first"
 msgstr ""
 
 #. translators: 1: reviewed sections, 2: total sections.
-#: inc/content-guide.php:351
+#: inc/content-guide.php:355
 #, php-format
 msgid "%1$d of %2$d sections on this page reviewed."
 msgstr ""
 
 #. translators: 1: reviewed sections, 2: total sections.
-#: inc/content-guide.php:352
+#: inc/content-guide.php:356
 msgid "Page pass complete. Continue with the next unfinished starter page."
 msgstr ""
 
 #. translators: 1: reviewed sections, 2: total sections.
-#: inc/content-guide.php:352
+#: inc/content-guide.php:356
 msgid "All starter page sections reviewed. Review your header and footer and test contact delivery and mobile behavior in the launch checklist."
 msgstr ""
 
 #. translators: 1: reviewed sections, 2: total sections.
-#: inc/content-guide.php:352
+#: inc/content-guide.php:356
 msgid "Continue to next page"
 msgstr ""
 
 #. translators: 1: reviewed sections, 2: total sections.
-#: inc/content-guide.php:352
+#: inc/content-guide.php:356
 msgid "Continue to launch checks"
 msgstr ""
 
-#: inc/content-guide.php:355
+#: inc/content-guide.php:359
 msgid "Replace sample images where needed. Check their crop and descriptive alternative text; decorative images can have empty alternative text."
 msgstr ""
 
 #. translators: %d: images in this section.
-#: inc/content-guide.php:356
+#: inc/content-guide.php:360
 #, php-format
 msgid "Images in this section: %d"
 msgstr ""
 
 #. translators: %d: images in this section.
-#: inc/content-guide.php:357
+#: inc/content-guide.php:361
 msgid "Edit this section in WordPress"
 msgstr ""
 
 #. translators: %d: images in this section.
-#: inc/content-guide.php:357
+#: inc/content-guide.php:361
 msgid "Edit section images"
 msgstr ""
 
-#: inc/content-guide.php:360
+#: inc/content-guide.php:364
 msgid "The editor opens in a new tab with the section selected. Save there, then use the editor shortcuts to return to the guide, or return to this tab and refresh before confirming your review. All content stays in native blocks."
 msgstr ""
 
-#: inc/content-guide.php:361
+#: inc/content-guide.php:365
 msgid "Reviewed, continue"
 msgstr ""
 
-#: inc/content-guide.php:361
+#: inc/content-guide.php:365
 msgid "Refresh after editing"
 msgstr ""
 
-#: inc/content-guide.php:362
+#: inc/content-guide.php:366
 msgid "Page sections"
 msgstr ""
 
-#: inc/content-guide.php:362
-#: inc/launch-checklist.php:370
+#: inc/content-guide.php:366
+#: inc/launch-checklist.php:372
 msgid "Reviewed"
 msgstr ""
 
-#: inc/content-guide.php:362
+#: inc/content-guide.php:366
 msgid "Needs review"
 msgstr ""
 
-#: inc/content-guide.php:384
+#: inc/content-guide.php:388
 msgid "Save your changes before leaving. Returning or moving on does not mark a section reviewed."
 msgstr ""
 
-#: inc/content-guide.php:384
+#: inc/content-guide.php:388
 msgid "Save your changes in WordPress and wait for saving to finish before using this shortcut."
 msgstr ""
 
-#: inc/content-guide.php:391
+#: inc/content-guide.php:395
 msgid "Review this section"
 msgstr ""
 
-#: inc/content-guide.php:392
+#: inc/content-guide.php:396
 msgid "Back to website setup"
 msgstr ""
 
-#: inc/content-guide.php:397
+#: inc/content-guide.php:401
 msgid "Next section"
 msgstr ""
 
@@ -878,9 +878,9 @@ msgstr ""
 #: inc/design.php:112
 #: inc/design.php:163
 #: inc/design.php:255
-#: inc/setup-wizard.php:229
-#: inc/starter-history.php:177
-#: inc/starter-sites.php:1422
+#: inc/setup-wizard.php:230
+#: inc/starter-history.php:190
+#: inc/starter-sites.php:1413
 msgid "You are not allowed to change the site design."
 msgstr ""
 
@@ -891,15 +891,15 @@ msgstr ""
 #: inc/design.php:139
 #: inc/launch-checklist.php:50
 #: inc/launch-recommendations.php:136
-#: inc/starter-sites.php:1313
+#: inc/starter-sites.php:1301
 msgid "Header"
 msgstr ""
 
 #: inc/design.php:139
 #: inc/launch-checklist.php:50
 #: inc/launch-recommendations.php:136
-#: inc/starter-sites.php:1244
-#: inc/starter-sites.php:1246
+#: inc/starter-sites.php:1232
+#: inc/starter-sites.php:1234
 msgid "Footer"
 msgstr ""
 
@@ -937,8 +937,8 @@ msgstr ""
 
 #: inc/design.php:225
 #: inc/personalized-preview.php:69
-#: inc/personalized-preview.php:137
-#: inc/starter-preview.php:91
+#: inc/personalized-preview.php:136
+#: inc/starter-preview.php:89
 msgid "You are not allowed to preview the site design."
 msgstr ""
 
@@ -983,13 +983,13 @@ msgid "Start with your branding, choose a header and footer, then refine the det
 msgstr ""
 
 #: inc/design.php:279
-#: inc/starter-sites.php:1406
-#: inc/starter-sites.php:1407
+#: inc/starter-sites.php:1397
+#: inc/starter-sites.php:1398
 msgid "Starter Sites"
 msgstr ""
 
 #: inc/design.php:279
-#: inc/setup-wizard.php:628
+#: inc/setup-wizard.php:630
 msgid "View your site"
 msgstr ""
 
@@ -1019,30 +1019,30 @@ msgid "Applying replaces this template part’s layout and content. Your logo an
 msgstr ""
 
 #: inc/design.php:291
-#: inc/personalized-preview.php:156
+#: inc/personalized-preview.php:155
 #: inc/section-swaps.php:271
-#: inc/starter-preview.php:182
+#: inc/starter-preview.php:185
 msgid "Preview width"
 msgstr ""
 
 #: inc/design.php:291
-#: inc/personalized-preview.php:156
+#: inc/personalized-preview.php:155
 #: inc/section-swaps.php:271
-#: inc/starter-preview.php:183
+#: inc/starter-preview.php:186
 msgid "Desktop"
 msgstr ""
 
 #: inc/design.php:291
-#: inc/personalized-preview.php:156
+#: inc/personalized-preview.php:155
 #: inc/section-swaps.php:271
-#: inc/starter-preview.php:184
+#: inc/starter-preview.php:187
 msgid "Tablet"
 msgstr ""
 
 #: inc/design.php:291
-#: inc/personalized-preview.php:156
+#: inc/personalized-preview.php:155
 #: inc/section-swaps.php:271
-#: inc/starter-preview.php:185
+#: inc/starter-preview.php:188
 msgid "Mobile"
 msgstr ""
 
@@ -1168,13 +1168,13 @@ msgstr ""
 
 #: inc/finish.php:283
 #: inc/finish.php:336
-#: inc/setup-wizard.php:627
+#: inc/setup-wizard.php:629
 msgid "Finish your website"
 msgstr ""
 
 #: inc/finish.php:304
-#: inc/launch-checklist.php:352
-#: inc/starter-sites.php:1610
+#: inc/launch-checklist.php:354
+#: inc/starter-sites.php:1605
 msgid "Choose a starter"
 msgstr ""
 
@@ -1206,141 +1206,141 @@ msgstr ""
 msgid "You are not allowed to finish this website."
 msgstr ""
 
-#: inc/finish.php:337
+#: inc/finish.php:338
 msgid "Your next steps, all in one place. Edit with WordPress, then return here whenever you are ready to continue."
 msgstr ""
 
 #. translators: 1: updated buttons, 2: customized buttons preserved.
-#: inc/finish.php:338
+#: inc/finish.php:339
 #, php-format
 msgid "Main action saved. %1$d buttons updated; %2$d customized buttons kept."
 msgstr ""
 
 #. translators: 1: updated buttons, 2: customized buttons preserved.
-#: inc/finish.php:339
+#: inc/finish.php:340
 msgid "Next step"
 msgstr ""
 
-#: inc/finish.php:340
+#: inc/finish.php:341
 msgid "Your starter homepage is published. Review its content before sharing your website."
 msgstr ""
 
-#: inc/finish.php:340
+#: inc/finish.php:341
 msgid "Your starter homepage is not published. Open it in WordPress to review and publish it."
 msgstr ""
 
-#: inc/finish.php:340
+#: inc/finish.php:341
 msgid "View homepage"
 msgstr ""
 
-#: inc/finish.php:341
+#: inc/finish.php:342
 msgid "Another page is currently selected as your front page."
 msgstr ""
 
-#: inc/finish.php:341
+#: inc/finish.php:342
 #: inc/launch-recommendations.php:150
 msgid "Review Reading settings"
 msgstr ""
 
-#: inc/finish.php:342
+#: inc/finish.php:343
 msgid "Search engine indexing is currently discouraged. This is fine while building or on a staging site; review it when your public site is ready."
 msgstr ""
 
-#: inc/finish.php:342
+#: inc/finish.php:343
 msgid "Review search visibility"
 msgstr ""
 
-#: inc/finish.php:346
+#: inc/finish.php:347
 msgid "Your business"
 msgstr ""
 
-#: inc/finish.php:346
+#: inc/finish.php:347
 msgid "Update shared public details, including your description, contact details and hours."
 msgstr ""
 
-#: inc/finish.php:346
+#: inc/finish.php:347
 msgid "Edit business profile"
 msgstr ""
 
-#: inc/finish.php:347
+#: inc/finish.php:348
 msgid "Your look"
 msgstr ""
 
-#: inc/finish.php:347
+#: inc/finish.php:348
 msgid "Choose your logo, colors, fonts, header and footer using native WordPress controls."
 msgstr ""
 
-#: inc/finish.php:348
+#: inc/finish.php:349
 msgid "Your content"
 msgstr ""
 
-#: inc/finish.php:348
+#: inc/finish.php:349
 msgid "Review your homepage and supporting pages one section at a time. Replace images and edit content using the native WordPress editor."
 msgstr ""
 
-#: inc/finish.php:348
+#: inc/finish.php:349
 msgid "Start guided content pass"
 msgstr ""
 
-#: inc/finish.php:348
+#: inc/finish.php:349
 msgid "Edit homepage in WordPress"
 msgstr ""
 
-#: inc/finish.php:349
+#: inc/finish.php:350
 msgid "Your launch checks"
 msgstr ""
 
 #. translators: 1: completed checks, 2: total checks.
-#: inc/finish.php:349
+#: inc/finish.php:350
 #, php-format
 msgid "%1$d of %2$d checks complete. Choose a contact method, test delivery and review your site on mobile."
 msgstr ""
 
 #. translators: 1: completed checks, 2: total checks.
-#: inc/finish.php:349
+#: inc/finish.php:350
 msgid "Review launch checklist"
 msgstr ""
 
 #. translators: 1: completed checks, 2: total checks.
-#: inc/finish.php:349
+#: inc/finish.php:350
 #: inc/forms.php:315
-#: inc/launch-checklist.php:373
+#: inc/launch-checklist.php:375
 msgid "Choose a contact form"
 msgstr ""
 
 #. translators: 1: completed checks, 2: total checks.
-#: inc/finish.php:349
+#: inc/finish.php:350
 #: inc/launch-recommendations.php:159
 msgid "Recommended checks (optional)"
 msgstr ""
 
-#: inc/finish.php:351
+#: inc/finish.php:352
 msgid "What should visitors do next?"
 msgstr ""
 
-#: inc/finish.php:351
+#: inc/finish.php:352
 msgid "Choose the main action for your generated header, homepage hero and closing button. Secondary links and directly edited buttons are kept. Layouts without a header button stay that way. Everything remains editable in WordPress."
-msgstr ""
-
-#: inc/finish.php:355
-#: inc/setup-wizard.php:455
-msgid "Button wording (optional)"
-msgstr ""
-
-#: inc/finish.php:355
-msgid "Leave blank to use the action name."
 msgstr ""
 
 #: inc/finish.php:356
 #: inc/setup-wizard.php:456
-msgid "Booking or quote URL"
+msgid "Button wording (optional)"
 msgstr ""
 
 #: inc/finish.php:356
-msgid "Required for bookings. Quotes use your Contact page or homepage contact details when left blank. Call and email use Business profile; Shop uses your published WooCommerce Shop page."
+msgid "Leave blank to use the action name."
 msgstr ""
 
 #: inc/finish.php:357
+#: inc/setup-wizard.php:457
+msgid "Booking or quote URL"
+msgstr ""
+
+#: inc/finish.php:357
+msgid "Required for bookings. Quotes use your Contact page or homepage contact details when left blank. Call and email use Business profile; Shop uses your published WooCommerce Shop page."
+msgstr ""
+
+#: inc/finish.php:358
 msgid "Save main action"
 msgstr ""
 
@@ -1440,9 +1440,9 @@ msgid "Only you can see this: install any form plugin — WPForms, Contact Form 
 msgstr ""
 
 #: inc/forms.php:258
-#: patterns/church-contact-h1.php:74
+#: patterns/church-contact-h1.php:84
 #: patterns/church-contact.php:74
-#: patterns/contact-split-h1.php:106
+#: patterns/contact-split-h1.php:116
 #: patterns/contact-split.php:106
 msgctxt "Contact form heading"
 msgid "Send a message"
@@ -1463,7 +1463,7 @@ msgid "Home"
 msgstr ""
 
 #: inc/front-page-setup.php:147
-#: inc/starter-sites.php:863
+#: inc/starter-sites.php:865
 msgctxt "Title of the posts page created on activation"
 msgid "Blog"
 msgstr ""
@@ -1600,7 +1600,7 @@ msgid "Visit the site on a narrow screen. Open and close the menu, follow the ma
 msgstr ""
 
 #: inc/launch-checklist.php:282
-#: inc/launch-checklist.php:338
+#: inc/launch-checklist.php:339
 msgid "You are not allowed to review the site design."
 msgstr ""
 
@@ -1617,58 +1617,58 @@ msgid "Before you launch"
 msgstr ""
 
 #. translators: 1: completed checks, 2: total checks.
-#: inc/launch-checklist.php:328
+#: inc/launch-checklist.php:329
 #, php-format
 msgid "%1$d of %2$d launch checks complete. Replace sample content, choose a contact form, and review the site before sharing it."
 msgstr ""
 
-#: inc/launch-checklist.php:330
+#: inc/launch-checklist.php:331
 msgid "Open launch checklist"
 msgstr ""
 
-#: inc/launch-checklist.php:348
+#: inc/launch-checklist.php:350
 msgid "Automatic checks find common unfinished starter content. Owner reviews cover things the theme cannot verify. Reviews reset when the site content, design or contact choice changes. This checklist never publishes pages or sends messages."
 msgstr ""
 
-#: inc/launch-checklist.php:349
+#: inc/launch-checklist.php:351
 msgid "Scans starter pages, the current static home page, header, footer and starter menu. Blog posts and unrelated pages need your own review."
 msgstr ""
 
-#: inc/launch-checklist.php:350
+#: inc/launch-checklist.php:352
 msgid "Saved. The checklist reflects the current site."
 msgstr ""
 
-#: inc/launch-checklist.php:352
+#: inc/launch-checklist.php:354
 msgid "Apply a starter to get checks for its pages and shared design. You can choose a contact form below even without a starter."
 msgstr ""
 
 #. translators: 1: completed checks, 2: total checks.
-#: inc/launch-checklist.php:357
+#: inc/launch-checklist.php:359
 #, php-format
 msgid "%1$d of %2$d checks complete"
 msgstr ""
 
-#: inc/launch-checklist.php:359
+#: inc/launch-checklist.php:361
 msgid "All checklist items are complete for this version of your site. Keep reviewing the site as you update it."
 msgstr ""
 
-#: inc/launch-checklist.php:370
+#: inc/launch-checklist.php:372
 msgid "Checked automatically"
 msgstr ""
 
-#: inc/launch-checklist.php:370
+#: inc/launch-checklist.php:372
 msgid "Owner review needed"
 msgstr ""
 
-#: inc/launch-checklist.php:370
+#: inc/launch-checklist.php:372
 msgid "Needs attention"
 msgstr ""
 
-#: inc/launch-checklist.php:374
+#: inc/launch-checklist.php:376
 msgid "View site in a new tab"
 msgstr ""
 
-#: inc/launch-checklist.php:378
+#: inc/launch-checklist.php:380
 msgid "Save reviewed items"
 msgstr ""
 
@@ -1816,7 +1816,7 @@ msgid "Review suggestions (%d)"
 msgstr ""
 
 #: inc/personalized-preview.php:10
-#: inc/starter-sites.php:619
+#: inc/starter-sites.php:621
 msgid "Choose an image from your Media Library for the logo."
 msgstr ""
 
@@ -1825,38 +1825,38 @@ msgid "Choose service cards offered by this starter, or leave them blank."
 msgstr ""
 
 #: inc/personalized-preview.php:73
-#: inc/starter-import.php:138
+#: inc/starter-import.php:135
 #: inc/starter-preview.php:44
 msgid "That starter site does not exist."
 msgstr ""
 
 #: inc/personalized-preview.php:87
-#: inc/starter-preview.php:70
-#: inc/starter-sites.php:1029
+#: inc/starter-preview.php:68
+#: inc/starter-sites.php:1017
 msgid "Blog"
 msgstr ""
 
-#: inc/personalized-preview.php:138
+#: inc/personalized-preview.php:137
 msgid "Submit your setup choices to preview them."
 msgstr ""
 
-#: inc/personalized-preview.php:154
+#: inc/personalized-preview.php:153
 msgid "Preview your website"
 msgstr ""
 
-#: inc/personalized-preview.php:154
+#: inc/personalized-preview.php:153
 msgid "Your selected sections, details, logo, colors and main action appear here before you build. This private homepage preview does not change the live site. Supporting-page links and contact actions are inactive."
 msgstr ""
 
-#: inc/personalized-preview.php:155
+#: inc/personalized-preview.php:154
 msgid "Reload personalized preview"
 msgstr ""
 
-#: inc/personalized-preview.php:157
+#: inc/personalized-preview.php:156
 msgid "Your personalized homepage preview"
 msgstr ""
 
-#: inc/personalized-preview.php:158
+#: inc/personalized-preview.php:157
 msgid "Choose Reload personalized preview to load your choices. Device-width scaling requires JavaScript."
 msgstr ""
 
@@ -2059,229 +2059,305 @@ msgstr ""
 msgid "The site logo could not be saved."
 msgstr ""
 
-#: inc/setup-wizard.php:273
-#: inc/setup-wizard.php:386
+#: inc/setup-wizard.php:274
+#: inc/setup-wizard.php:387
 msgid "Choose a logo"
 msgstr ""
 
-#: inc/setup-wizard.php:274
+#: inc/setup-wizard.php:275
 msgid "Use this logo"
 msgstr ""
 
 #. translators: %s: starter site name.
-#: inc/setup-wizard.php:353
+#: inc/setup-wizard.php:354
 #, php-format
 msgid "Make the %s starter yours"
 msgstr ""
 
-#: inc/setup-wizard.php:356
+#: inc/setup-wizard.php:357
 msgid "Everything here is optional and everything can be changed later. Leaving a field alone keeps what the site already has."
 msgstr ""
 
-#: inc/setup-wizard.php:357
+#: inc/setup-wizard.php:358
 msgid "How much website do you need?"
 msgstr ""
 
-#: inc/setup-wizard.php:358
+#: inc/setup-wizard.php:359
 msgid "Full website"
 msgstr ""
 
-#: inc/setup-wizard.php:358
-msgid "Match the live demo with its homepage, supporting pages, menu and blog. Posts and products come from your site."
-msgstr ""
-
 #: inc/setup-wizard.php:359
-msgid "One-page website"
-msgstr ""
-
-#: inc/setup-wizard.php:359
-msgid "A complete homepage with section navigation. Add supporting pages later without rebuilding."
+msgid "Match the live demo with its homepage, supporting pages, menu and blog. Use your own posts and products or add examples at the last step."
 msgstr ""
 
 #: inc/setup-wizard.php:360
+msgid "One-page website"
+msgstr ""
+
+#: inc/setup-wizard.php:360
+msgid "A complete homepage with section navigation. Add supporting pages later without rebuilding."
+msgstr ""
+
+#: inc/setup-wizard.php:361
 msgid "Shop needs WooCommerce and its store pages. The compact header leaves room for account and cart controls."
 msgstr ""
 
-#: inc/setup-wizard.php:362
+#: inc/setup-wizard.php:363
 msgid "Choose homepage sections (optional)"
 msgstr ""
 
-#: inc/setup-wizard.php:363
+#: inc/setup-wizard.php:364
 msgid "Keep the complete starter, or uncheck sections you do not need. The introduction, closing action and final notice stay in place. This changes the homepage only; full-site supporting pages are still included."
 msgstr ""
 
-#: inc/setup-wizard.php:366
+#: inc/setup-wizard.php:367
 msgid "Included"
 msgstr ""
 
-#: inc/setup-wizard.php:370
+#: inc/setup-wizard.php:371
 msgid "Name and logo"
 msgstr ""
 
-#: inc/setup-wizard.php:372
+#: inc/setup-wizard.php:373
 msgid "Site title"
 msgstr ""
 
-#: inc/setup-wizard.php:377
+#: inc/setup-wizard.php:378
 msgid "Tagline"
 msgstr ""
 
-#: inc/setup-wizard.php:382
+#: inc/setup-wizard.php:383
 msgid "Logo"
 msgstr ""
 
-#: inc/setup-wizard.php:388
+#: inc/setup-wizard.php:389
 msgid "Remove"
 msgstr ""
 
-#: inc/setup-wizard.php:396
+#: inc/setup-wizard.php:397
 msgid "Shared business profile"
 msgstr ""
 
-#: inc/setup-wizard.php:397
+#: inc/setup-wizard.php:398
 msgid "What do you do?"
 msgstr ""
 
-#: inc/setup-wizard.php:398
+#: inc/setup-wizard.php:399
 msgid "Use the email and phone visitors should see. These replace sample contact details on the new pages and footer. Leave them blank to keep the examples for now."
 msgstr ""
 
-#: inc/setup-wizard.php:409
+#: inc/setup-wizard.php:410
 msgid "More business details (optional)"
 msgstr ""
 
-#: inc/setup-wizard.php:414
+#: inc/setup-wizard.php:415
 msgid "Customize colors and fonts (optional)"
 msgstr ""
 
-#: inc/setup-wizard.php:416
+#: inc/setup-wizard.php:417
 msgid "Colours"
 msgstr ""
 
 #. translators: %s: the palette the starter uses by default.
-#: inc/setup-wizard.php:420
+#: inc/setup-wizard.php:421
 #, php-format
 msgid "The %s starter uses its own palette. Pick another if it suits your brand better."
 msgstr ""
 
-#: inc/setup-wizard.php:439
+#: inc/setup-wizard.php:440
 msgid "Typeface"
 msgstr ""
 
-#: inc/setup-wizard.php:452
+#: inc/setup-wizard.php:453
 msgid "Main action (optional)"
 msgstr ""
 
-#: inc/setup-wizard.php:453
+#: inc/setup-wizard.php:454
 msgid "Keep the starter buttons, or choose what visitors should do next. Call and email use your public details. Quotes use the included homepage contact details; bookings need a URL. Shop requires a published WooCommerce Shop page."
 msgstr ""
 
-#: inc/setup-wizard.php:460
-#: inc/setup-wizard.php:583
-#: inc/setup-wizard.php:584
+#: inc/setup-wizard.php:461
+#: inc/setup-wizard.php:585
+#: inc/setup-wizard.php:586
 msgid "Back"
 msgstr ""
 
-#: inc/setup-wizard.php:462
+#: inc/setup-wizard.php:463
 msgid "Continue"
 msgstr ""
 
-#: inc/setup-wizard.php:519
+#: inc/setup-wizard.php:520
 msgid "Review and build your website"
 msgstr ""
 
-#: inc/setup-wizard.php:525
+#: inc/setup-wizard.php:526
 msgid "WordPress installs these, not the theme. This starter cannot be built until its required plugin is active; the others can be skipped and added later."
 msgstr ""
 
-#: inc/setup-wizard.php:526
+#: inc/setup-wizard.php:527
 msgid "WordPress installs these, not the theme, and you can skip them and come back later. Nothing here is required to build the site."
 msgstr ""
 
-#: inc/setup-wizard.php:542
+#: inc/setup-wizard.php:543
 msgid "Ask an administrator to install it."
 msgstr ""
 
-#: inc/setup-wizard.php:548
+#: inc/setup-wizard.php:549
 msgid "Nothing to install — everything this starter needs is already active."
 msgstr ""
 
-#: inc/setup-wizard.php:551
+#: inc/setup-wizard.php:552
 msgid "Use Back to finish the card or clear both fields. Your entered choices are kept."
 msgstr ""
 
-#: inc/setup-wizard.php:559
+#: inc/setup-wizard.php:561
 msgid "What happens when you press the button"
 msgstr ""
 
 #. translators: %s: selected homepage section names.
-#: inc/setup-wizard.php:565
+#: inc/setup-wizard.php:567
 #, php-format
 msgid "Homepage sections: %s. Shared business details are also included."
 msgstr ""
 
 #. translators: %d: number of pages.
-#: inc/setup-wizard.php:570
+#: inc/setup-wizard.php:572
 #, php-format
 msgid "%d page is created and filled in"
 msgid_plural "%d pages are created and filled in"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/setup-wizard.php:573
+#: inc/setup-wizard.php:575
 msgid "A section menu is built for the homepage; supporting pages can be added later"
 msgstr ""
 
-#: inc/setup-wizard.php:573
+#: inc/setup-wizard.php:575
 msgid "A navigation menu is built from those pages"
 msgstr ""
 
-#: inc/setup-wizard.php:574
-msgid "The palette and typeface replace the current Global Styles"
-msgstr ""
-
-#: inc/setup-wizard.php:575
-msgid "The header and footer take the starter's wording"
-msgstr ""
-
 #: inc/setup-wizard.php:576
-msgid "Public contact details replace sample emails and phone numbers where supplied"
+msgid "The starter replaces Global Styles, including typography, colors, button shapes and spacing"
 msgstr ""
 
 #: inc/setup-wizard.php:577
-msgid "The front page is pointed at the new home page"
+msgid "The header and footer take the starter's wording"
 msgstr ""
 
 #: inc/setup-wizard.php:578
+msgid "Public contact details replace sample emails and phone numbers where supplied"
+msgstr ""
+
+#: inc/setup-wizard.php:579
+msgid "The front page is pointed at the new home page"
+msgstr ""
+
+#: inc/setup-wizard.php:580
 msgid "No page, post or image is deleted, and the previous styles, header and footer stay in their revision history"
 msgstr ""
 
-#: inc/setup-wizard.php:585
+#: inc/setup-wizard.php:587
 msgid "Build my site"
 msgstr ""
 
-#: inc/setup-wizard.php:615
+#: inc/setup-wizard.php:617
 msgid "The site could not be built"
 msgstr ""
 
-#: inc/setup-wizard.php:617
+#: inc/setup-wizard.php:619
 msgid "Back to the starter sites"
 msgstr ""
 
-#: inc/setup-wizard.php:624
+#: inc/setup-wizard.php:626
 msgid "Your site is built"
 msgstr ""
 
-#: inc/setup-wizard.php:625
+#: inc/setup-wizard.php:627
 msgid "The pages are written, the menu is made and the front page points at the new home page. Every section is locked to its content, so you can rewrite the words without pulling the layout apart."
 msgstr ""
 
-#: inc/setup-wizard.php:630
+#: inc/setup-wizard.php:632
 msgid "Edit the home page"
 msgstr ""
 
-#: inc/setup-wizard.php:637
+#: inc/setup-wizard.php:639
 msgid "Choose a different starter"
+msgstr ""
+
+#: inc/starter-design.php:12
+msgid "Product notes"
+msgstr ""
+
+#: inc/starter-design.php:13
+msgid "Studio journal"
+msgstr ""
+
+#: inc/starter-design.php:14
+msgid "Parish news"
+msgstr ""
+
+#: inc/starter-design.php:15
+msgid "All essays"
+msgstr ""
+
+#: inc/starter-design.php:16
+msgid "Training log"
+msgstr ""
+
+#: inc/starter-design.php:17
+msgid "From the kitchen"
+msgstr ""
+
+#: inc/starter-design.php:18
+msgid "Studio dispatches"
+msgstr ""
+
+#: inc/starter-design.php:19
+msgid "Workshop stories"
+msgstr ""
+
+#: inc/starter-design.php:20
+msgid "Market notes"
+msgstr ""
+
+#: inc/starter-design.php:21
+msgid "Patient guides"
+msgstr ""
+
+#: inc/starter-design.php:22
+msgid "School notebook"
+msgstr ""
+
+#: inc/starter-design.php:23
+msgid "Conference updates"
+msgstr ""
+
+#: inc/starter-design.php:24
+msgid "Coaching reflections"
+msgstr ""
+
+#: inc/starter-design.php:25
+msgid "Field notes"
+msgstr ""
+
+#: inc/starter-design.php:26
+msgid "Community stories"
+msgstr ""
+
+#: inc/starter-design.php:27
+msgid "Home maintenance tips"
+msgstr ""
+
+#: inc/starter-design.php:28
+msgid "Cleaning guides"
+msgstr ""
+
+#: inc/starter-design.php:29
+msgid "Studio notes"
+msgstr ""
+
+#: inc/starter-design.php:30
+msgid "Planning insights"
 msgstr ""
 
 #: inc/starter-finder.php:6
@@ -2366,54 +2442,54 @@ msgid "No starters match. Try a broader search or clear the category."
 msgstr ""
 
 #: inc/starter-history.php:19
-#: inc/starter-sites.php:609
+#: inc/starter-sites.php:611
 msgid "Another starter is being built. Wait for it to finish before trying again."
 msgstr ""
 
-#: inc/starter-history.php:62
+#: inc/starter-history.php:65
 msgid "The setup recovery copy could not be saved."
 msgstr ""
 
-#: inc/starter-history.php:114
+#: inc/starter-history.php:117
 msgid "There is no starter setup to undo."
 msgstr ""
 
-#: inc/starter-history.php:118
-#: inc/starter-history.php:123
+#: inc/starter-history.php:121
+#: inc/starter-history.php:136
 msgid "Pages or design settings have changed since setup. Undo is unavailable to protect your edits. Use page and style revisions to restore individual changes."
 msgstr ""
 
-#: inc/starter-history.php:144
+#: inc/starter-history.php:157
 msgid "This setup is no longer the latest one. Refresh the starter screen."
 msgstr ""
 
-#: inc/starter-history.php:154
-#: inc/starter-history.php:162
-#: inc/starter-import.php:192
+#: inc/starter-history.php:167
+#: inc/starter-history.php:175
+#: inc/starter-import.php:203
 msgid "Some setup changes could not be restored."
 msgstr ""
 
-#: inc/starter-history.php:196
+#: inc/starter-history.php:209
 msgid "Undo the last page addition"
 msgstr ""
 
-#: inc/starter-history.php:196
+#: inc/starter-history.php:209
 msgid "Undo the last setup"
 msgstr ""
 
-#: inc/starter-history.php:200
+#: inc/starter-history.php:213
 msgid "Restore the one-page page list and previous menu. Newly added pages move to the Trash or become drafts. Later page or menu edits prevent Undo."
 msgstr ""
 
-#: inc/starter-history.php:200
-msgid "Restore the previous design, menu, branding and front-page settings. New starter pages move to the Trash; older pages stay in place. If Trash is disabled, new pages become drafts. Undo becomes unavailable after you edit the new pages or design."
+#: inc/starter-history.php:213
+msgid "Restore the previous design, menu, branding and front-page settings. New pages, example posts and products move to the Trash or become drafts if Trash is disabled. Media and categories stay available. Editing imported content or the design disables Undo."
 msgstr ""
 
-#: inc/starter-history.php:205
+#: inc/starter-history.php:218
 msgid "Undo page addition"
 msgstr ""
 
-#: inc/starter-history.php:205
+#: inc/starter-history.php:218
 msgid "Undo this setup"
 msgstr ""
 
@@ -2441,48 +2517,77 @@ msgstr ""
 msgid "A starter page could not be prepared."
 msgstr ""
 
-#: inc/starter-import.php:82
-#: inc/starter-sites.php:898
+#: inc/starter-import.php:80
 msgid "The starter style could not be loaded."
 msgstr ""
 
-#: inc/starter-import.php:103
-#: inc/starter-import.php:134
+#: inc/starter-import.php:100
+#: inc/starter-import.php:131
 #: inc/starter-sites.php:608
 msgid "This setup was undone. Choose a starter again to create a new site."
 msgstr ""
 
-#: inc/starter-import.php:163
+#: inc/starter-import.php:165
 msgid "The public contact details could not be saved."
 msgstr ""
 
-#: inc/starter-import.php:177
+#: inc/starter-import.php:188
 msgid "Setup stopped before it finished. Please try again."
 msgstr ""
 
-#: inc/starter-preview.php:58
+#: inc/starter-preview.php:59
 msgid "That starter page does not exist."
 msgstr ""
 
-#: inc/starter-preview.php:155
+#: inc/starter-preview.php:158
 msgid "Private homepage preview. Supporting-page links and external actions are inactive; forms are not submitted. Your live site is unchanged."
 msgstr ""
 
-#: inc/starter-preview.php:175
+#: inc/starter-preview.php:178
 msgid "Preview only — your pages, menu and design are unchanged. Use the menu inside the preview to explore supporting pages."
 msgstr ""
 
-#: inc/starter-preview.php:177
+#: inc/starter-preview.php:180
 msgid "Back to starters"
 msgstr ""
 
-#: inc/starter-preview.php:178
+#: inc/starter-preview.php:181
 msgid "Home"
 msgstr ""
 
-#: inc/starter-preview.php:179
-#: inc/starter-sites.php:1565
+#: inc/starter-preview.php:182
+#: inc/starter-sites.php:1557
 msgid "Set up this starter"
+msgstr ""
+
+#: inc/starter-samples.php:40
+msgid "Include demo content"
+msgstr ""
+
+#. translators: %d: number of sample posts.
+#: inc/starter-samples.php:45
+#, php-format
+msgid "Publish up to %d example posts and download photos from colorlibhub.com."
+msgstr ""
+
+#: inc/starter-samples.php:48
+msgid "Also publish six out-of-stock example products. Prices use your store currency. Stores that hide out-of-stock items will hide these examples."
+msgstr ""
+
+#: inc/starter-samples.php:50
+msgid "For test sites. Existing items are skipped. Undo keeps the photos and categories."
+msgstr ""
+
+#: inc/starter-samples.php:188
+msgid "Review demo posts"
+msgstr ""
+
+#: inc/starter-samples.php:188
+msgid "Review demo products"
+msgstr ""
+
+#: inc/starter-samples.php:199
+msgid "Replace or trash the examples before launch."
 msgstr ""
 
 #: inc/starter-sites.php:36
@@ -2787,6 +2892,8 @@ msgid "The approach"
 msgstr ""
 
 #: inc/starter-sites.php:387
+#: patterns/coach-contact-h1.php:26
+#: patterns/coach-contact.php:22
 msgid "Start a conversation"
 msgstr ""
 
@@ -2799,7 +2906,7 @@ msgid "An image-led portfolio with landscape, still-life and architecture studie
 msgstr ""
 
 #: inc/starter-sites.php:395
-#: patterns/photographer-cta.php:27
+#: patterns/photographer-cta.php:36
 #: patterns/photographer-hero.php:32
 msgid "Discuss a project"
 msgstr ""
@@ -2837,7 +2944,7 @@ msgid "About our work"
 msgstr ""
 
 #: inc/starter-sites.php:445
-#: patterns/nonprofit-cta.php:27
+#: patterns/nonprofit-cta.php:33
 msgid "Get involved"
 msgstr ""
 
@@ -2851,7 +2958,7 @@ msgstr ""
 
 #: inc/starter-sites.php:453
 #: inc/starter-sites.php:472
-#: patterns/home-services-cta.php:27
+#: patterns/home-services-cta.php:33
 #: patterns/home-services-hero.php:32
 msgid "Request a quote"
 msgstr ""
@@ -2891,6 +2998,7 @@ msgid "An independent hair studio: cuts, styling, barbering and colour consultat
 msgstr ""
 
 #: inc/starter-sites.php:507
+#: patterns/salon-contact-h1.php:40
 #: patterns/salon-cta.php:27
 #: patterns/salon-hero.php:32
 msgid "Request an appointment"
@@ -2901,6 +3009,7 @@ msgid "Visit the studio"
 msgstr ""
 
 #: inc/starter-sites.php:526
+#: patterns/medical-hours-h1.php:42
 msgid "Appointments"
 msgstr ""
 
@@ -2927,184 +3036,200 @@ msgstr ""
 msgid "This setup is no longer available to undo. Refresh the starter screen."
 msgstr ""
 
-#: inc/starter-sites.php:610
-msgid "Setup could not finish. Your previous site settings and design were restored. New starter pages are in the Trash. Please try again."
+#: inc/starter-sites.php:609
+msgid "Sample content is unavailable. Check your publishing and media permissions or build without examples."
 msgstr ""
 
-#: inc/starter-sites.php:611
-msgid "Setup could not finish and some changes could not be restored. Check Pages, the Site Editor and Settings → Reading before trying again."
+#: inc/starter-sites.php:610
+msgid "A demo photo could not be imported. Your website layout is unchanged. Check access to colorlibhub.com or build without examples. Completed downloads remain in Media."
 msgstr ""
 
 #: inc/starter-sites.php:612
-msgid "A required starter section is missing. Reinstall the theme or starter pack, then try again."
+msgid "Setup could not finish. Your previous site settings and design were restored. New starter pages are in the Trash. Please try again."
 msgstr ""
 
 #: inc/starter-sites.php:613
-msgid "The starter page template is unavailable. Reinstall the theme, then try again."
+msgid "Setup could not finish and some changes could not be restored. Check Pages, the Site Editor and Settings → Reading before trying again."
 msgstr ""
 
 #: inc/starter-sites.php:614
-msgid "The starter style is missing or invalid. Reinstall the theme, then try again."
+msgid "A required starter section is missing. Reinstall the theme or starter pack, then try again."
 msgstr ""
 
 #: inc/starter-sites.php:615
-msgid "Check your public email address and phone number, then try setup again."
+msgid "The starter page template is unavailable. Reinstall the theme, then try again."
 msgstr ""
 
 #: inc/starter-sites.php:616
-msgid "Check the homepage section choices for this starter and try again."
+msgid "The starter style is missing or invalid. Reinstall the theme, then try again."
 msgstr ""
 
 #: inc/starter-sites.php:617
-msgid "Give each service card a name and description, or leave both fields blank, then try setup again."
+msgid "Check your public email address and phone number, then try setup again."
 msgstr ""
 
 #: inc/starter-sites.php:618
-msgid "Use service cards offered by the selected starter, then try setup again."
+msgid "Check the homepage section choices for this starter and try again."
+msgstr ""
+
+#: inc/starter-sites.php:619
+msgid "Give each service card a name and description, or leave both fields blank, then try setup again."
 msgstr ""
 
 #: inc/starter-sites.php:620
-msgid "Choose an available main action in setup."
-msgstr ""
-
-#: inc/starter-sites.php:621
-msgid "Check the public contact details, booking URL or published Shop page for your main action."
+msgid "Use service cards offered by the selected starter, then try setup again."
 msgstr ""
 
 #: inc/starter-sites.php:622
+msgid "Choose an available main action in setup."
+msgstr ""
+
+#: inc/starter-sites.php:623
+msgid "Check the public contact details, booking URL or published Shop page for your main action."
+msgstr ""
+
+#: inc/starter-sites.php:624
 msgid "Use a complete http or https URL for the main action."
 msgstr ""
 
-#: inc/starter-sites.php:628
+#: inc/starter-sites.php:630
 msgid "This starter needs a plugin that is not active yet. Install and activate it, then build the site again."
 msgstr ""
 
-#: inc/starter-sites.php:631
+#: inc/starter-sites.php:633
 msgid "That starter site could not be applied. Please try again."
 msgstr ""
 
-#: inc/starter-sites.php:662
+#: inc/starter-sites.php:664
 msgid "A starter page could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:669
+#: inc/starter-sites.php:671
 msgid "The blog page could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:694
+#: inc/starter-sites.php:696
 msgid "The starter settings could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:905
-#: inc/starter-sites.php:916
-#: inc/starter-sites.php:945
+#: inc/starter-sites.php:893
+#: inc/starter-sites.php:904
+#: inc/starter-sites.php:933
 msgid "The starter styles could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:1036
+#: inc/starter-sites.php:1024
 msgid "The starter menu is empty."
 msgstr ""
 
-#: inc/starter-sites.php:1055
+#: inc/starter-sites.php:1043
 msgid "Starter site menu"
 msgstr ""
 
-#: inc/starter-sites.php:1078
+#: inc/starter-sites.php:1066
 msgid "The starter menu could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:1172
+#: inc/starter-sites.php:1160
 msgid "A template part could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:1231
+#: inc/starter-sites.php:1219
 msgid "A template part pattern could not be loaded."
 msgstr ""
 
-#: inc/starter-sites.php:1360
-#: inc/starter-sites.php:1381
+#: inc/starter-sites.php:1351
+#: inc/starter-sites.php:1372
 msgid "The starter header could not be prepared."
 msgstr ""
 
-#: inc/starter-sites.php:1364
+#: inc/starter-sites.php:1355
 #: patterns/header.php:30
 msgctxt "Header call-to-action button"
 msgid "Get Premium"
 msgstr ""
 
-#: inc/starter-sites.php:1461
+#: inc/starter-sites.php:1453
 msgid "Set up your site"
 msgstr ""
 
-#: inc/starter-sites.php:1490
+#: inc/starter-sites.php:1482
 msgid "Unapp starter sites"
 msgstr ""
 
-#: inc/starter-sites.php:1492
+#: inc/starter-sites.php:1484
 msgid "Each starter builds a complete site for one kind of business: a colour palette, a typeface, a home page and its supporting pages, and a matching menu. Setting one up takes three short steps — the starter, your name and look, then anything it needs installing. No page, post or image is ever deleted. The starter replaces the site's styles, header and footer, and the previous versions stay in their revision history."
 msgstr ""
 
 #. translators: %s: link to the site front page.
-#: inc/starter-sites.php:1500
+#: inc/starter-sites.php:1492
 #, php-format
 msgid "Starter site applied. <a href=\"%s\">Finish your website</a>."
 msgstr ""
 
-#: inc/starter-sites.php:1506
+#: inc/starter-sites.php:1498
 msgid "Setup undone. Your previous design and front-page settings are restored."
 msgstr ""
 
 #. translators: %s: starter site name.
-#: inc/starter-sites.php:1537
+#: inc/starter-sites.php:1529
 #, php-format
 msgid "The home page the %s starter builds"
 msgstr ""
 
-#: inc/starter-sites.php:1544
+#: inc/starter-sites.php:1536
 msgid "Applied"
 msgstr ""
 
-#: inc/starter-sites.php:1551
+#: inc/starter-sites.php:1543
 msgid "Free · Native blocks · No required plugins"
 msgstr ""
 
 #. translators: %s: plugin name.
-#: inc/starter-sites.php:1551
+#: inc/starter-sites.php:1543
 #, php-format
 msgid "Free · Requires %s"
 msgstr ""
 
 #. translators: %d: supporting pages available with the full website option.
-#: inc/starter-sites.php:1557
+#: inc/starter-sites.php:1549
 #, php-format
 msgid "One-page or full site · %d supporting page"
 msgid_plural "One-page or full site · %d supporting pages"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/starter-sites.php:1563
+#: inc/starter-sites.php:1555
 msgid "Preview"
 msgstr ""
 
-#: inc/starter-sites.php:1565
+#: inc/starter-sites.php:1557
 msgid "Set up again"
 msgstr ""
 
 #. translators: %s: plugin name, e.g. WooCommerce.
-#: inc/starter-sites.php:1571
+#: inc/starter-sites.php:1563
 #, php-format
 msgid "Needs %s, which the setup offers to install"
 msgstr ""
 
-#: inc/starter-sites.php:1581
-msgid "Apply without setup"
+#: inc/starter-sites.php:1573
+msgid "Quick setup"
 msgstr ""
 
-#: inc/starter-sites.php:1611
+#: inc/starter-sites.php:1574
+msgid "Publish the full site using this design and your existing site name. This replaces your homepage, menu, styles, header and footer."
+msgstr ""
+
+#: inc/starter-sites.php:1576
+msgid "Publish starter site"
+msgstr ""
+
+#: inc/starter-sites.php:1606
 msgid "Name and look"
 msgstr ""
 
-#: inc/starter-sites.php:1612
+#: inc/starter-sites.php:1607
 msgid "Finish"
 msgstr ""
 
@@ -3190,7 +3315,7 @@ msgstr ""
 #: patterns/values-h1.php
 #: patterns/waitlist-h1.php
 msgctxt "Pattern description"
-msgid "The same section with its heading as the page's h1, for the first section of a page."
+msgid "Page introduction with a single main heading and editable blocks."
 msgstr ""
 
 #: patterns/agency-case-study-h1.php:19
@@ -3406,7 +3531,7 @@ msgstr ""
 
 #: patterns/agency-contact-h1.php:49
 #: patterns/agency-contact.php:49
-#: patterns/portfolio-contact-h1.php:67
+#: patterns/portfolio-contact-h1.php:77
 #: patterns/portfolio-contact.php:67
 msgid "A budget range, even a wide one"
 msgstr ""
@@ -3416,7 +3541,15 @@ msgstr ""
 msgid "We reply to everything within two working days, including the noes."
 msgstr ""
 
-#: patterns/agency-contact-h1.php:68
+#: patterns/agency-contact-h1.php:61
+msgid "A useful brief"
+msgstr ""
+
+#: patterns/agency-contact-h1.php:64
+msgid "Who do you need to reach? What should they do differently after the launch?"
+msgstr ""
+
+#: patterns/agency-contact-h1.php:78
 #: patterns/agency-contact.php:68
 msgctxt "Contact form heading"
 msgid "Start a project"
@@ -3586,7 +3719,7 @@ msgid "Landing pages, lifecycle email and the measurement to know which worked."
 msgstr ""
 
 #: patterns/agency-services.php:41
-#: patterns/finance-services-h1.php:27
+#: patterns/finance-services-h1.php:31
 #: patterns/finance-services.php:27
 msgctxt "Section eyebrow label"
 msgid "What we do"
@@ -3653,21 +3786,25 @@ msgctxt "Studio member"
 msgid "Engineering"
 msgstr ""
 
-#: patterns/agency-team-h1.php:41
+#: patterns/agency-team-h1.php:45
 #: patterns/agency-team.php:41
 #: patterns/fitness-intro.php:21
 msgctxt "Section eyebrow label"
 msgid "The studio"
 msgstr ""
 
-#: patterns/agency-team-h1.php:44
+#: patterns/agency-team-h1.php:48
 #: patterns/agency-team.php:44
 msgid "Nine people, four of whom you will meet"
 msgstr ""
 
-#: patterns/agency-team-h1.php:47
+#: patterns/agency-team-h1.php:51
 #: patterns/agency-team.php:47
 msgid "No account layer. The people who design the work are the people in the room."
+msgstr ""
+
+#: patterns/agency-team-h1.php:60
+msgid "The studio’s interiors identity and website project"
 msgstr ""
 
 #: patterns/agency-team.php
@@ -3791,19 +3928,19 @@ msgstr ""
 
 #: patterns/blog-contact-h1.php:21
 #: patterns/blog-contact.php:21
-#: patterns/cleaning-contact-h1.php:19
+#: patterns/cleaning-contact-h1.php:23
 #: patterns/cleaning-contact.php:19
-#: patterns/coach-contact-h1.php:19
+#: patterns/coach-contact-h1.php:23
 #: patterns/coach-contact.php:19
 #: patterns/education-contact-h1.php:21
 #: patterns/education-contact.php:21
-#: patterns/home-services-contact-h1.php:19
+#: patterns/home-services-contact-h1.php:23
 #: patterns/home-services-contact.php:19
-#: patterns/nonprofit-contact-h1.php:19
+#: patterns/nonprofit-contact-h1.php:23
 #: patterns/nonprofit-contact.php:19
-#: patterns/photographer-contact-h1.php:19
+#: patterns/photographer-contact-h1.php:23
 #: patterns/photographer-contact.php:19
-#: patterns/salon-contact-h1.php:19
+#: patterns/salon-contact-h1.php:23
 #: patterns/salon-contact.php:19
 msgctxt "Section eyebrow label"
 msgid "Get in touch"
@@ -3824,22 +3961,31 @@ msgstr ""
 msgid "editor@theslowbuild.example"
 msgstr ""
 
-#: patterns/blog-contact-h1.php:39
+#: patterns/blog-contact-h1.php:35
+#: patterns/footer-blog.php:47
+msgid "Pitch an essay"
+msgstr ""
+
+#: patterns/blog-contact-h1.php:38
+msgid "Send the idea in a sentence and a link to one piece you enjoyed writing."
+msgstr ""
+
+#: patterns/blog-contact-h1.php:49
 #: patterns/blog-contact.php:39
 msgid "Pitching an essay"
 msgstr ""
 
-#: patterns/blog-contact-h1.php:42
+#: patterns/blog-contact-h1.php:52
 #: patterns/blog-contact.php:42
 msgid "Two or three paragraphs on the argument you want to make, plus one thing you have written before. We pay £250 on publication and we do not commission on spec."
 msgstr ""
 
-#: patterns/blog-contact-h1.php:48
+#: patterns/blog-contact-h1.php:58
 #: patterns/blog-contact.php:48
 msgid "Response time"
 msgstr ""
 
-#: patterns/blog-contact-h1.php:51
+#: patterns/blog-contact-h1.php:61
 #: patterns/blog-contact.php:51
 msgid "Ten working days. If you have not heard by then, chase — it means the email got lost, not that the answer is no."
 msgstr ""
@@ -4344,6 +4490,14 @@ msgstr ""
 msgid "hello@riverside.example"
 msgstr ""
 
+#: patterns/church-contact-h1.php:67
+msgid "First visit"
+msgstr ""
+
+#: patterns/church-contact-h1.php:70
+msgid "Ask about step-free access, children’s groups or meeting someone at the door."
+msgstr ""
+
 #: patterns/church-contact.php
 msgctxt "Pattern title"
 msgid "Church: contact and directions"
@@ -4550,7 +4704,7 @@ msgstr ""
 
 #: patterns/church-giving-h1.php:36
 #: patterns/church-giving.php:36
-#: patterns/nonprofit-support-h1.php:68
+#: patterns/nonprofit-support-h1.php:100
 #: patterns/nonprofit-support.php:68
 msgid "Ask about giving"
 msgstr ""
@@ -4929,20 +5083,24 @@ msgctxt "Church first-visit card"
 msgid "You will see suits and you will see trainers. Both are entirely normal."
 msgstr ""
 
-#: patterns/church-visit-h1.php:41
+#: patterns/church-visit-h1.php:45
 #: patterns/church-visit.php:41
 msgctxt "Section eyebrow label"
 msgid "Your first Sunday"
 msgstr ""
 
-#: patterns/church-visit-h1.php:44
+#: patterns/church-visit-h1.php:48
 #: patterns/church-visit.php:44
 msgid "What actually happens"
 msgstr ""
 
-#: patterns/church-visit-h1.php:47
+#: patterns/church-visit-h1.php:51
 #: patterns/church-visit.php:47
 msgid "Nobody will ask you to stand up, introduce yourself or give anything."
+msgstr ""
+
+#: patterns/church-visit-h1.php:60
+msgid "The church ready for a Sunday gathering"
 msgstr ""
 
 #: patterns/church-visit.php
@@ -4960,19 +5118,33 @@ msgctxt "Pattern title"
 msgid "Cleaning: enquiry details (opening a page)"
 msgstr ""
 
-#: patterns/cleaning-contact-h1.php:22
+#: patterns/cleaning-contact-h1.php:26
 #: patterns/cleaning-contact.php:22
-#: patterns/cleaning-cta.php:19
-msgid "Let us know what needs a fresh start"
+msgid "Tell us about your space"
 msgstr ""
 
-#: patterns/cleaning-contact-h1.php:25
+#: patterns/cleaning-contact-h1.php:29
 #: patterns/cleaning-contact.php:25
-#: patterns/cleaning-cta.php:22
-msgid "Send your postcode, property size and the kind of clean you need. We will confirm the checklist, price and a suitable time with you."
+msgid "A few details help us plan a realistic visit and quote."
 msgstr ""
 
-#: patterns/cleaning-contact-h1.php:35
+#: patterns/cleaning-contact-h1.php:40
+msgid "Your cleaning brief"
+msgstr ""
+
+#: patterns/cleaning-contact-h1.php:45
+msgid "Rooms and bathrooms"
+msgstr ""
+
+#: patterns/cleaning-contact-h1.php:48
+msgid "One visit or a regular slot"
+msgstr ""
+
+#: patterns/cleaning-contact-h1.php:51
+msgid "Pets and product preferences"
+msgstr ""
+
+#: patterns/cleaning-contact-h1.php:67
 #: patterns/cleaning-contact.php:35
 msgctxt "Contact form heading"
 msgid "Get a cleaning quote"
@@ -4996,6 +5168,14 @@ msgstr ""
 #: patterns/cleaning-cta.php
 msgctxt "Pattern description"
 msgid "Cleaning: contact request using editable native WordPress blocks."
+msgstr ""
+
+#: patterns/cleaning-cta.php:19
+msgid "Let us know what needs a fresh start"
+msgstr ""
+
+#: patterns/cleaning-cta.php:22
+msgid "Send your postcode, property size and the kind of clean you need. We will confirm the checklist, price and a suitable time with you."
 msgstr ""
 
 #: patterns/cleaning-cta.php:27
@@ -5047,25 +5227,41 @@ msgctxt "Pattern title"
 msgid "Cleaning: location and visits (opening a page)"
 msgstr ""
 
-#: patterns/cleaning-location-h1.php:19
+#: patterns/cleaning-location-h1.php:23
 #: patterns/cleaning-location.php:19
-#: patterns/home-services-location-h1.php:19
+#: patterns/home-services-location-h1.php:23
 #: patterns/home-services-location.php:19
 msgctxt "Section eyebrow label"
 msgid "Where we work"
 msgstr ""
 
-#: patterns/cleaning-location-h1.php:22
+#: patterns/cleaning-location-h1.php:26
 #: patterns/cleaning-location.php:22
 msgid "Cleaning that fits your routine"
 msgstr ""
 
-#: patterns/cleaning-location-h1.php:25
+#: patterns/cleaning-location-h1.php:29
 #: patterns/cleaning-location.php:25
 msgid "Home and small workplace visits across Bristol and surrounding neighbourhoods. Contact us to check availability for your postcode."
 msgstr ""
 
-#: patterns/cleaning-location-h1.php:32
+#: patterns/cleaning-location-h1.php:40
+msgid "Before a first visit"
+msgstr ""
+
+#: patterns/cleaning-location-h1.php:45
+msgid "Confirm the postcode and access"
+msgstr ""
+
+#: patterns/cleaning-location-h1.php:48
+msgid "Agree which rooms take priority"
+msgstr ""
+
+#: patterns/cleaning-location-h1.php:51
+msgid "Point out delicate surfaces"
+msgstr ""
+
+#: patterns/cleaning-location-h1.php:64
 #: patterns/cleaning-location.php:32
 msgid "Let us know about pets, parking and access arrangements. Oven, carpet and exterior-window cleaning are quoted separately when available."
 msgstr ""
@@ -5152,52 +5348,56 @@ msgctxt "Pattern title"
 msgid "Cleaning: services (opening a page)"
 msgstr ""
 
-#: patterns/cleaning-services-h1.php:19
+#: patterns/cleaning-services-h1.php:23
 #: patterns/cleaning-services.php:19
-#: patterns/home-services-services-h1.php:19
+#: patterns/home-services-services-h1.php:23
 #: patterns/home-services-services.php:19
-#: patterns/salon-services-h1.php:19
+#: patterns/salon-services-h1.php:23
 #: patterns/salon-services.php:19
 msgctxt "Section eyebrow label"
 msgid "Our services"
 msgstr ""
 
-#: patterns/cleaning-services-h1.php:22
+#: patterns/cleaning-services-h1.php:26
 #: patterns/cleaning-services.php:22
 msgid "The right clean for your space"
 msgstr ""
 
-#: patterns/cleaning-services-h1.php:25
+#: patterns/cleaning-services-h1.php:29
 #: patterns/cleaning-services.php:25
 msgid "Choose the starting point that fits your needs. We agree priorities and any extras before the first visit."
 msgstr ""
 
-#: patterns/cleaning-services-h1.php:34
+#: patterns/cleaning-services-h1.php:38
+msgid "Cleaning supplies and folded cloths"
+msgstr ""
+
+#: patterns/cleaning-services-h1.php:49
 #: patterns/cleaning-services.php:34
 msgid "Regular home cleaning"
 msgstr ""
 
-#: patterns/cleaning-services-h1.php:37
+#: patterns/cleaning-services-h1.php:52
 #: patterns/cleaning-services.php:37
 msgid "A weekly or fortnightly visit covering agreed rooms, surfaces, floors and bathroom cleaning."
 msgstr ""
 
-#: patterns/cleaning-services-h1.php:44
+#: patterns/cleaning-services-h1.php:59
 #: patterns/cleaning-services.php:44
 msgid "One-off deep cleaning"
 msgstr ""
 
-#: patterns/cleaning-services-h1.php:47
+#: patterns/cleaning-services-h1.php:62
 #: patterns/cleaning-services.php:47
 msgid "A more detailed clean for a fresh start. Tell us about the condition of the space and any areas that need extra attention."
 msgstr ""
 
-#: patterns/cleaning-services-h1.php:54
+#: patterns/cleaning-services-h1.php:69
 #: patterns/cleaning-services.php:54
 msgid "Small workplaces"
 msgstr ""
 
-#: patterns/cleaning-services-h1.php:57
+#: patterns/cleaning-services-h1.php:72
 #: patterns/cleaning-services.php:57
 msgid "Arrange cleaning around your opening hours, with a checklist for desks, shared spaces, kitchens and washrooms."
 msgstr ""
@@ -5217,28 +5417,32 @@ msgctxt "Pattern title"
 msgid "The coaching approach (opening a page)"
 msgstr ""
 
-#: patterns/coach-about-h1.php:19
+#: patterns/coach-about-h1.php:21
+msgid "Two chairs and a notebook in the coaching room"
+msgstr ""
+
+#: patterns/coach-about-h1.php:30
 #: patterns/coach-about.php:19
 msgctxt "Section eyebrow label"
 msgid "The approach"
 msgstr ""
 
-#: patterns/coach-about-h1.php:22
+#: patterns/coach-about-h1.php:33
 #: patterns/coach-about.php:22
 msgid "Space to think. A practical way forward."
 msgstr ""
 
-#: patterns/coach-about-h1.php:25
+#: patterns/coach-about-h1.php:36
 #: patterns/coach-about.php:25
 msgid "Good work starts by understanding the situation, not arriving with a ready-made answer."
 msgstr ""
 
-#: patterns/coach-about-h1.php:32
+#: patterns/coach-about-h1.php:47
 #: patterns/coach-about.php:32
 msgid "My role is to listen carefully, ask useful questions and help make the work ahead more manageable. You bring the knowledge of your business and the decisions that are yours to make."
 msgstr ""
 
-#: patterns/coach-about-h1.php:35
+#: patterns/coach-about-h1.php:50
 #: patterns/coach-about.php:35
 msgid "Sessions can be arranged online or in person where practical. Ask about experience relevant to your brief, availability and how we would work together."
 msgstr ""
@@ -5258,19 +5462,28 @@ msgctxt "Pattern title"
 msgid "Coaching enquiry (opening a page)"
 msgstr ""
 
-#: patterns/coach-contact-h1.php:22
-#: patterns/coach-contact.php:22
-#: patterns/coach-cta.php:19
-msgid "What would you like to work through?"
-msgstr ""
-
-#: patterns/coach-contact-h1.php:25
+#: patterns/coach-contact-h1.php:29
 #: patterns/coach-contact.php:25
-#: patterns/coach-cta.php:22
-msgid "Tell me about your situation and a few suitable times to talk. I will reply with availability and next steps; sending an enquiry does not book a session."
+msgid "Tell me where you feel stuck. We can work out whether a session would help."
 msgstr ""
 
-#: patterns/coach-contact-h1.php:35
+#: patterns/coach-contact-h1.php:40
+msgid "A short introduction is enough"
+msgstr ""
+
+#: patterns/coach-contact-h1.php:45
+msgid "Your role and team"
+msgstr ""
+
+#: patterns/coach-contact-h1.php:48
+msgid "One challenge you want to explore"
+msgstr ""
+
+#: patterns/coach-contact-h1.php:51
+msgid "A good time to talk"
+msgstr ""
+
+#: patterns/coach-contact-h1.php:67
 #: patterns/coach-contact.php:35
 msgctxt "Contact form heading"
 msgid "Request a discovery call"
@@ -5296,14 +5509,22 @@ msgctxt "Pattern description"
 msgid "Coach & Consultant: get in touch in editable WordPress blocks."
 msgstr ""
 
+#: patterns/coach-cta.php:19
+msgid "What would you like to work through?"
+msgstr ""
+
+#: patterns/coach-cta.php:22
+msgid "Tell me about your situation and a few suitable times to talk. I will reply with availability and next steps; sending an enquiry does not book a session."
+msgstr ""
+
 #: patterns/coach-cta.php:27
 msgctxt "Email subject line"
 msgid "Discovery call request"
 msgstr ""
 
 #: patterns/coach-cta.php:30
-#: patterns/nonprofit-cta.php:30
-#: patterns/photographer-cta.php:30
+#: patterns/nonprofit-cta.php:36
+#: patterns/photographer-cta.php:39
 msgid "Talk it through"
 msgstr ""
 
@@ -5385,48 +5606,64 @@ msgctxt "Pattern title"
 msgid "Ways to work together (opening a page)"
 msgstr ""
 
-#: patterns/coach-services-h1.php:19
+#: patterns/coach-services-h1.php:23
 #: patterns/coach-services.php:19
 msgctxt "Section eyebrow label"
 msgid "Ways to work together"
 msgstr ""
 
-#: patterns/coach-services-h1.php:22
+#: patterns/coach-services-h1.php:26
 #: patterns/coach-services.php:22
 msgid "Support shaped around the work in front of you"
 msgstr ""
 
-#: patterns/coach-services-h1.php:25
+#: patterns/coach-services-h1.php:29
 #: patterns/coach-services.php:25
 msgid "Choose a starting point. We agree the focus, format and fees before work begins."
 msgstr ""
 
-#: patterns/coach-services-h1.php:34
+#: patterns/coach-services-h1.php:40
+msgid "Bring a decision to your first call"
+msgstr ""
+
+#: patterns/coach-services-h1.php:45
+msgid "What needs to change?"
+msgstr ""
+
+#: patterns/coach-services-h1.php:48
+msgid "Who will be affected?"
+msgstr ""
+
+#: patterns/coach-services-h1.php:51
+msgid "When do you need to decide?"
+msgstr ""
+
+#: patterns/coach-services-h1.php:66
 #: patterns/coach-services.php:34
 msgid "One-to-one coaching"
 msgstr ""
 
-#: patterns/coach-services-h1.php:37
+#: patterns/coach-services-h1.php:69
 #: patterns/coach-services.php:37
 msgid "A focused space to explore decisions, leadership habits and the next steps you want to take."
 msgstr ""
 
-#: patterns/coach-services-h1.php:44
+#: patterns/coach-services-h1.php:76
 #: patterns/coach-services.php:44
 msgid "Team workshops"
 msgstr ""
 
-#: patterns/coach-services-h1.php:47
+#: patterns/coach-services-h1.php:79
 #: patterns/coach-services.php:47
 msgid "Practical sessions around shared priorities, communication and working together through change."
 msgstr ""
 
-#: patterns/coach-services-h1.php:54
+#: patterns/coach-services-h1.php:86
 #: patterns/coach-services.php:54
 msgid "Business consulting"
 msgstr ""
 
-#: patterns/coach-services-h1.php:57
+#: patterns/coach-services-h1.php:89
 #: patterns/coach-services.php:57
 msgid "Work through a specific business challenge with an agreed scope, useful outputs and a clear review point."
 msgstr ""
@@ -5533,6 +5770,14 @@ msgstr ""
 #: patterns/contact-split-h1.php:88
 #: patterns/contact-split.php:88
 msgid "Mon–Fri, 9:00–18:00 CET"
+msgstr ""
+
+#: patterns/contact-split-h1.php:99
+msgid "Product support"
+msgstr ""
+
+#: patterns/contact-split-h1.php:102
+msgid "Include your browser and the step where you got stuck. Keep passwords out of your message."
 msgstr ""
 
 #: patterns/contact-split.php
@@ -5997,7 +6242,15 @@ msgstr ""
 msgid "0114 555 0128 · hello@oldschoolhall.example"
 msgstr ""
 
-#: patterns/education-contact-h1.php:67
+#: patterns/education-contact-h1.php:60
+msgid "Finding your course"
+msgstr ""
+
+#: patterns/education-contact-h1.php:63
+msgid "Mention your experience, what you would like to make and which days suit you."
+msgstr ""
+
+#: patterns/education-contact-h1.php:77
 #: patterns/education-contact.php:67
 msgctxt "Contact form heading"
 msgid "Ask about a course"
@@ -6114,18 +6367,22 @@ msgctxt "Course description"
 msgid "Two sewn bindings in a day, in the good cloth rather than the practice stuff."
 msgstr ""
 
-#: patterns/education-courses-h1.php:45
+#: patterns/education-courses-h1.php:47
+msgid "A hand plane and stool on a workshop bench"
+msgstr ""
+
+#: patterns/education-courses-h1.php:56
 #: patterns/education-courses.php:45
 msgctxt "Section eyebrow label"
 msgid "This term"
 msgstr ""
 
-#: patterns/education-courses-h1.php:48
+#: patterns/education-courses-h1.php:59
 #: patterns/education-courses.php:48
 msgid "Four courses, and a waiting list for two of them"
 msgstr ""
 
-#: patterns/education-courses-h1.php:51
+#: patterns/education-courses-h1.php:62
 #: patterns/education-courses.php:51
 msgid "Everything is capped at eight people, because that is how many benches there are."
 msgstr ""
@@ -6480,18 +6737,22 @@ msgctxt "Programme item"
 msgid "Which is, historically, where the useful conversations happen."
 msgstr ""
 
-#: patterns/events-programme-h1.php:46
+#: patterns/events-programme-h1.php:48
+msgid "Longform conference poster"
+msgstr ""
+
+#: patterns/events-programme-h1.php:57
 #: patterns/events-programme.php:46
 msgctxt "Section eyebrow label"
 msgid "Day one"
 msgstr ""
 
-#: patterns/events-programme-h1.php:49
+#: patterns/events-programme-h1.php:60
 #: patterns/events-programme.php:49
 msgid "The programme"
 msgstr ""
 
-#: patterns/events-programme-h1.php:52
+#: patterns/events-programme-h1.php:63
 #: patterns/events-programme.php:52
 msgid "Day two is the same shape with different people. The full grid goes out a month before."
 msgstr ""
@@ -6668,25 +6929,41 @@ msgctxt "Ticket feature"
 msgid "Travel help if needed"
 msgstr ""
 
-#: patterns/events-tickets-h1.php:42
+#: patterns/events-tickets-h1.php:46
 #: patterns/events-tickets.php:42
 msgctxt "Section eyebrow label"
 msgid "Tickets"
 msgstr ""
 
-#: patterns/events-tickets-h1.php:45
+#: patterns/events-tickets-h1.php:49
 #: patterns/events-tickets.php:45
 msgid "Three prices, one of them nothing"
 msgstr ""
 
-#: patterns/events-tickets-h1.php:48
+#: patterns/events-tickets-h1.php:52
 #: patterns/events-tickets.php:48
 msgid "Supported tickets come out of the standard ones. That is the whole funding model."
 msgstr ""
 
+#: patterns/events-tickets-h1.php:63
+msgid "Before you book"
+msgstr ""
+
+#: patterns/events-tickets-h1.php:68
+msgid "Choose a ticket tier"
+msgstr ""
+
+#: patterns/events-tickets-h1.php:71
+msgid "Check the venue and travel details"
+msgstr ""
+
+#: patterns/events-tickets-h1.php:74
+msgid "Tell us about any access needs"
+msgstr ""
+
 #. translators: %s: ticket name.
-#: patterns/events-tickets-h1.php:85
-#: patterns/events-tickets-h1.php:123
+#: patterns/events-tickets-h1.php:117
+#: patterns/events-tickets-h1.php:155
 #: patterns/events-tickets.php:85
 #: patterns/events-tickets.php:123
 #, php-format
@@ -6695,8 +6972,8 @@ msgid "Tickets: %s"
 msgstr ""
 
 #. translators: %s: ticket name.
-#: patterns/events-tickets-h1.php:85
-#: patterns/events-tickets-h1.php:123
+#: patterns/events-tickets-h1.php:117
+#: patterns/events-tickets-h1.php:155
 #: patterns/events-tickets.php:85
 #: patterns/events-tickets.php:123
 msgid "Buy"
@@ -6749,32 +7026,40 @@ msgstr ""
 msgid "Ask about access and travel"
 msgstr ""
 
-#: patterns/events-venue-h1.php:46
+#: patterns/events-venue-h1.php:42
+msgid "On arrival"
+msgstr ""
+
+#: patterns/events-venue-h1.php:45
+msgid "Have your booking confirmation ready and collect your badge before the opening session."
+msgstr ""
+
+#: patterns/events-venue-h1.php:56
 #: patterns/events-venue.php:46
 msgid "Dates"
 msgstr ""
 
-#: patterns/events-venue-h1.php:49
+#: patterns/events-venue-h1.php:59
 #: patterns/events-venue.php:49
 msgid "14–15 May 2027, 09:30 to 18:00 both days"
 msgstr ""
 
-#: patterns/events-venue-h1.php:55
+#: patterns/events-venue-h1.php:65
 #: patterns/events-venue.php:55
 msgid "Venue"
 msgstr ""
 
-#: patterns/events-venue-h1.php:58
+#: patterns/events-venue-h1.php:68
 #: patterns/events-venue.php:58
 msgid "The Assembly Rooms, Prince Street, Bristol BS1 4QD"
 msgstr ""
 
-#: patterns/events-venue-h1.php:64
+#: patterns/events-venue-h1.php:74
 #: patterns/events-venue.php:64
 msgid "Access"
 msgstr ""
 
-#: patterns/events-venue-h1.php:67
+#: patterns/events-venue-h1.php:77
 #: patterns/events-venue.php:67
 msgid "Step-free, hearing loop, live captions, quiet room"
 msgstr ""
@@ -7316,7 +7601,15 @@ msgstr ""
 msgid "Authorised and regulated by the Financial Conduct Authority, firm reference 000000."
 msgstr ""
 
-#: patterns/finance-contact-h1.php:86
+#: patterns/finance-contact-h1.php:79
+msgid "Before we speak"
+msgstr ""
+
+#: patterns/finance-contact-h1.php:82
+msgid "A short outline of your goals is enough. Leave account numbers and documents out of email."
+msgstr ""
+
+#: patterns/finance-contact-h1.php:96
 #: patterns/finance-contact.php:86
 msgctxt "Contact form heading"
 msgid "Request a callback"
@@ -7692,14 +7985,18 @@ msgctxt "Finance service description"
 msgid "One picture of your money for the next thirty years, updated every year."
 msgstr ""
 
-#: patterns/finance-services-h1.php:30
+#: patterns/finance-services-h1.php:34
 #: patterns/finance-services.php:30
 msgid "Six ways we help"
 msgstr ""
 
-#: patterns/finance-services-h1.php:33
+#: patterns/finance-services-h1.php:37
 #: patterns/finance-services.php:33
 msgid "Most clients start with one and end up with a plan that covers all six."
+msgstr ""
+
+#: patterns/finance-services-h1.php:46
+msgid "An illustrated financial plan"
 msgstr ""
 
 #: patterns/finance-services.php
@@ -7771,7 +8068,7 @@ msgctxt "Adviser"
 msgid "Writes the plans, models the scenarios and finds the pension nobody remembered they had."
 msgstr ""
 
-#: patterns/finance-team-h1.php:39
+#: patterns/finance-team-h1.php:43
 #: patterns/finance-team.php:39
 #: patterns/medical-team-h1.php:39
 #: patterns/medical-team.php:39
@@ -7779,14 +8076,30 @@ msgctxt "Section eyebrow label"
 msgid "The team"
 msgstr ""
 
-#: patterns/finance-team-h1.php:42
+#: patterns/finance-team-h1.php:46
 #: patterns/finance-team.php:42
 msgid "Three people, and you will deal with all of them"
 msgstr ""
 
-#: patterns/finance-team-h1.php:45
+#: patterns/finance-team-h1.php:49
 #: patterns/finance-team.php:45
 msgid "No call centre, and no account manager who leaves every eighteen months."
+msgstr ""
+
+#: patterns/finance-team-h1.php:60
+msgid "Getting to know your adviser"
+msgstr ""
+
+#: patterns/finance-team-h1.php:65
+msgid "Who will I meet?"
+msgstr ""
+
+#: patterns/finance-team-h1.php:68
+msgid "What will advice cost?"
+msgstr ""
+
+#: patterns/finance-team-h1.php:71
+msgid "How often will we review my plan?"
 msgstr ""
 
 #: patterns/finance-team.php
@@ -8067,59 +8380,67 @@ msgstr ""
 msgid "hello@archtwelve.example · 0131 555 0142"
 msgstr ""
 
-#: patterns/fitness-location-h1.php:56
+#: patterns/fitness-location-h1.php:45
+msgid "First session"
+msgstr ""
+
+#: patterns/fitness-location-h1.php:48
+msgid "Bring a water bottle and indoor trainers. Allow time to meet your coach before the warm-up."
+msgstr ""
+
+#: patterns/fitness-location-h1.php:66
 #: patterns/fitness-location.php:56
 msgctxt "Opening day"
 msgid "Monday to Thursday"
 msgstr ""
 
-#: patterns/fitness-location-h1.php:63
+#: patterns/fitness-location-h1.php:73
 #: patterns/fitness-location.php:63
 msgctxt "Opening hours"
 msgid "06:00 – 21:00"
 msgstr ""
 
-#: patterns/fitness-location-h1.php:77
+#: patterns/fitness-location-h1.php:87
 #: patterns/fitness-location.php:77
-#: patterns/medical-hours-h1.php:74
+#: patterns/medical-hours-h1.php:84
 #: patterns/medical-hours.php:74
 msgctxt "Opening day"
 msgid "Friday"
 msgstr ""
 
-#: patterns/fitness-location-h1.php:84
+#: patterns/fitness-location-h1.php:94
 #: patterns/fitness-location.php:84
 msgctxt "Opening hours"
 msgid "06:00 – 20:00"
 msgstr ""
 
-#: patterns/fitness-location-h1.php:98
+#: patterns/fitness-location-h1.php:108
 #: patterns/fitness-location.php:98
-#: patterns/medical-hours-h1.php:95
+#: patterns/medical-hours-h1.php:105
 #: patterns/medical-hours.php:95
-#: patterns/restaurant-hours-h1.php:77
+#: patterns/restaurant-hours-h1.php:87
 #: patterns/restaurant-hours.php:77
 msgctxt "Opening day"
 msgid "Saturday"
 msgstr ""
 
-#: patterns/fitness-location-h1.php:105
+#: patterns/fitness-location-h1.php:115
 #: patterns/fitness-location.php:105
 msgctxt "Opening hours"
 msgid "08:00 – 14:00"
 msgstr ""
 
-#: patterns/fitness-location-h1.php:119
+#: patterns/fitness-location-h1.php:129
 #: patterns/fitness-location.php:119
-#: patterns/restaurant-hours-h1.php:98
+#: patterns/restaurant-hours-h1.php:108
 #: patterns/restaurant-hours.php:98
 msgctxt "Opening day"
 msgid "Sunday"
 msgstr ""
 
-#: patterns/fitness-location-h1.php:126
+#: patterns/fitness-location-h1.php:136
 #: patterns/fitness-location.php:126
-#: patterns/medical-hours-h1.php:102
+#: patterns/medical-hours-h1.php:112
 #: patterns/medical-hours.php:102
 msgctxt "Opening hours"
 msgid "09:00 – 13:00"
@@ -8270,25 +8591,29 @@ msgctxt "Membership feature"
 msgid "Video review of your lifts"
 msgstr ""
 
-#: patterns/fitness-memberships-h1.php:45
+#: patterns/fitness-memberships-h1.php:49
 #: patterns/fitness-memberships.php:45
 msgctxt "Section eyebrow label"
 msgid "Memberships"
 msgstr ""
 
-#: patterns/fitness-memberships-h1.php:48
+#: patterns/fitness-memberships-h1.php:52
 #: patterns/fitness-memberships.php:48
 msgid "Three ways to train here"
 msgstr ""
 
-#: patterns/fitness-memberships-h1.php:51
+#: patterns/fitness-memberships-h1.php:55
 #: patterns/fitness-memberships.php:51
 msgid "Monthly rolling, cancel with a month's notice, no joining fee and no twelve-month contract to sign."
 msgstr ""
 
+#: patterns/fitness-memberships-h1.php:64
+msgid "A group training together under the brick arches"
+msgstr ""
+
 #. translators: %s: monthly price, a number.
-#: patterns/fitness-memberships-h1.php:72
-#: patterns/fitness-memberships-h1.php:122
+#: patterns/fitness-memberships-h1.php:87
+#: patterns/fitness-memberships-h1.php:137
 #: patterns/fitness-memberships.php:72
 #: patterns/fitness-memberships.php:122
 #, php-format
@@ -8296,16 +8621,16 @@ msgctxt "Membership price with currency"
 msgid "£%s"
 msgstr ""
 
-#: patterns/fitness-memberships-h1.php:75
-#: patterns/fitness-memberships-h1.php:125
+#: patterns/fitness-memberships-h1.php:90
+#: patterns/fitness-memberships-h1.php:140
 #: patterns/fitness-memberships.php:75
 #: patterns/fitness-memberships.php:125
 msgctxt "Membership period"
 msgid "a month"
 msgstr ""
 
-#: patterns/fitness-memberships-h1.php:94
-#: patterns/fitness-memberships-h1.php:144
+#: patterns/fitness-memberships-h1.php:109
+#: patterns/fitness-memberships-h1.php:159
 #: patterns/fitness-memberships.php:94
 #: patterns/fitness-memberships.php:144
 msgctxt "Highlighted membership badge"
@@ -8313,8 +8638,8 @@ msgid "Most members choose this"
 msgstr ""
 
 #. translators: %s: membership name.
-#: patterns/fitness-memberships-h1.php:100
-#: patterns/fitness-memberships-h1.php:150
+#: patterns/fitness-memberships-h1.php:115
+#: patterns/fitness-memberships-h1.php:165
 #: patterns/fitness-memberships.php:100
 #: patterns/fitness-memberships.php:150
 #, php-format
@@ -8322,7 +8647,7 @@ msgctxt "Email subject line"
 msgid "Membership: %s"
 msgstr ""
 
-#: patterns/fitness-memberships-h1.php:163
+#: patterns/fitness-memberships-h1.php:178
 #: patterns/fitness-memberships.php:163
 msgid "Students, NHS staff and over-65s take 20% off any membership — just ask at the desk."
 msgstr ""
@@ -8635,15 +8960,21 @@ msgstr ""
 #: patterns/footer-bar.php:21
 #: patterns/footer-blog.php:43
 #: patterns/footer-church.php:43
+#: patterns/footer-cleaning.php:28
+#: patterns/footer-coach.php:34
 #: patterns/footer-columns.php:31
 #: patterns/footer-education.php:42
 #: patterns/footer-events.php:42
 #: patterns/footer-finance.php:42
 #: patterns/footer-fitness.php:43
+#: patterns/footer-home-services.php:24
 #: patterns/footer-medical.php:41
+#: patterns/footer-nonprofit.php:30
+#: patterns/footer-photographer.php:31
 #: patterns/footer-portfolio.php:43
 #: patterns/footer-realestate.php:42
 #: patterns/footer-restaurant.php:43
+#: patterns/footer-salon.php:28
 #: patterns/footer-shop.php:43
 #: patterns/footer-slim.php:20
 #: patterns/footer.php:43
@@ -8734,16 +9065,28 @@ msgstr ""
 
 #. translators: %s: site name.
 #: patterns/footer-bar.php:27
+#: patterns/footer-cleaning.php:37
+#: patterns/footer-coach.php:42
 #: patterns/footer-columns.php:39
+#: patterns/footer-home-services.php:45
 #: patterns/footer-minimal.php:26
+#: patterns/footer-nonprofit.php:34
+#: patterns/footer-photographer.php:37
+#: patterns/footer-salon.php:37
 #, php-format
 msgctxt "Copyright with site name"
 msgid "© %s"
 msgstr ""
 
 #: patterns/footer-bar.php:31
+#: patterns/footer-cleaning.php:41
+#: patterns/footer-coach.php:46
 #: patterns/footer-columns.php:43
+#: patterns/footer-home-services.php:49
 #: patterns/footer-minimal.php:30
+#: patterns/footer-nonprofit.php:38
+#: patterns/footer-photographer.php:41
+#: patterns/footer-salon.php:41
 #: patterns/legal.php:40
 msgid "Privacy policy"
 msgstr ""
@@ -8775,10 +9118,6 @@ msgstr ""
 #: patterns/footer-blog.php:45
 #: patterns/sidebar.php:38
 msgid "Topics"
-msgstr ""
-
-#: patterns/footer-blog.php:47
-msgid "Pitch an essay"
 msgstr ""
 
 #: patterns/footer-blog.php:47
@@ -8867,6 +9206,34 @@ msgstr ""
 #: patterns/footer-church.php:74
 msgctxt "Footer contact line"
 msgid "hello@riverside.example"
+msgstr ""
+
+#: patterns/footer-cleaning.php
+msgctxt "Pattern title"
+msgid "Footer: Cleaning"
+msgstr ""
+
+#: patterns/footer-cleaning.php
+#: patterns/footer-coach.php
+#: patterns/footer-home-services.php
+#: patterns/footer-nonprofit.php
+#: patterns/footer-photographer.php
+#: patterns/footer-salon.php
+msgctxt "Pattern description"
+msgid "Branding, navigation and site information."
+msgstr ""
+
+#: patterns/footer-cleaning.php:24
+msgid "Home and workplace visits by arrangement."
+msgstr ""
+
+#: patterns/footer-coach.php
+msgctxt "Pattern title"
+msgid "Footer: Coaching"
+msgstr ""
+
+#: patterns/footer-coach.php:26
+msgid "Individual coaching and team workshops."
 msgstr ""
 
 #: patterns/footer-columns.php
@@ -9112,6 +9479,15 @@ msgctxt "Footer contact line"
 msgid "hello@archtwelve.example"
 msgstr ""
 
+#: patterns/footer-home-services.php
+msgctxt "Pattern title"
+msgid "Footer: Property maintenance"
+msgstr ""
+
+#: patterns/footer-home-services.php:34
+msgid "Include a postcode and a short job description with your enquiry."
+msgstr ""
+
 #: patterns/footer-medical.php
 msgctxt "Pattern title"
 msgid "Footer: practice"
@@ -9178,6 +9554,24 @@ msgstr ""
 #: patterns/footer-minimal.php
 msgctxt "Pattern description"
 msgid "Site branding, copyright and the site's privacy-policy link, without a menu."
+msgstr ""
+
+#: patterns/footer-nonprofit.php
+msgctxt "Pattern title"
+msgid "Footer: Community"
+msgstr ""
+
+#: patterns/footer-nonprofit.php:24
+msgid "Volunteer, offer supplies or ask for support."
+msgstr ""
+
+#: patterns/footer-photographer.php
+msgctxt "Pattern title"
+msgid "Footer: Photography"
+msgstr ""
+
+#: patterns/footer-photographer.php:27
+msgid "Available for editorial and private commissions."
 msgstr ""
 
 #: patterns/footer-portfolio.php
@@ -9344,6 +9738,15 @@ msgstr ""
 #: patterns/footer-restaurant.php:74
 msgctxt "Footer contact line"
 msgid "eat@wharfstreet.example"
+msgstr ""
+
+#: patterns/footer-salon.php
+msgctxt "Pattern title"
+msgid "Footer: Hair studio"
+msgstr ""
+
+#: patterns/footer-salon.php:24
+msgid "Cuts, styling and colour by appointment."
 msgstr ""
 
 #: patterns/footer-shop.php
@@ -9774,6 +10177,26 @@ msgctxt "Pattern description"
 msgid "Site footer."
 msgstr ""
 
+#: patterns/hidden-journal-heading.php
+msgctxt "Pattern title"
+msgid "Starter journal title"
+msgstr ""
+
+#: patterns/hidden-journal-heading.php
+msgctxt "Pattern description"
+msgid "The blog title for the selected starter."
+msgstr ""
+
+#: patterns/hidden-journal.php
+msgctxt "Pattern title"
+msgid "Starter archive"
+msgstr ""
+
+#: patterns/hidden-journal.php
+msgctxt "Pattern description"
+msgid "Inherit the current archive query and starter layout."
+msgstr ""
+
 #: patterns/hidden-post-meta.php
 msgctxt "Pattern title"
 msgid "Post meta"
@@ -9799,6 +10222,22 @@ msgctxt "Prefix before the list of tags on a single post"
 msgid "Tagged: "
 msgstr ""
 
+#: patterns/hidden-posts-gallery.php
+msgctxt "Pattern title"
+msgid "Two-column photo journal"
+msgstr ""
+
+#: patterns/hidden-posts-gallery.php
+msgctxt "Pattern description"
+msgid "Two-column photo journal with pagination."
+msgstr ""
+
+#: patterns/hidden-posts-gallery.php:39
+#: patterns/hidden-posts-grid.php:41
+#: patterns/hidden-posts-rows.php:52
+msgid "Nothing found. Try a different search term or browse the latest posts from the menu."
+msgstr ""
+
 #: patterns/hidden-posts-grid.php
 msgctxt "Pattern title"
 msgid "Posts grid (inherits query)"
@@ -9809,8 +10248,14 @@ msgctxt "Pattern description"
 msgid "Three-column post grid with pagination used by the blog, archive and search templates."
 msgstr ""
 
-#: patterns/hidden-posts-grid.php:41
-msgid "Nothing found. Try a different search term or browse the latest posts from the menu."
+#: patterns/hidden-posts-rows.php
+msgctxt "Pattern title"
+msgid "Journal with illustrated rows"
+msgstr ""
+
+#: patterns/hidden-posts-rows.php
+msgctxt "Pattern description"
+msgid "Journal with illustrated rows with pagination."
 msgstr ""
 
 #: patterns/hidden-search.php
@@ -9897,24 +10342,48 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
+#: patterns/hidden-story.php
+msgctxt "Pattern title"
+msgid "Article opening"
+msgstr ""
+
+#: patterns/hidden-story.php
+msgctxt "Pattern description"
+msgid "A title, byline and featured image in the starter’s journal layout."
+msgstr ""
+
 #: patterns/home-services-contact-h1.php
 msgctxt "Pattern title"
 msgid "Home Services: enquiry details (opening a page)"
 msgstr ""
 
-#: patterns/home-services-contact-h1.php:22
+#: patterns/home-services-contact-h1.php:26
 #: patterns/home-services-contact.php:22
-#: patterns/home-services-cta.php:19
-msgid "What would you like taken off your list?"
+msgid "Show us the job"
 msgstr ""
 
-#: patterns/home-services-contact-h1.php:25
+#: patterns/home-services-contact-h1.php:29
 #: patterns/home-services-contact.php:25
-#: patterns/home-services-cta.php:22
-msgid "Email a description, your area and a few photos. We will discuss the job and confirm the next step before arranging a visit."
+msgid "A short description helps us plan the right tools and time for your visit."
 msgstr ""
 
-#: patterns/home-services-contact-h1.php:35
+#: patterns/home-services-contact-h1.php:40
+msgid "For a more accurate quote"
+msgstr ""
+
+#: patterns/home-services-contact-h1.php:45
+msgid "A photo of the whole area"
+msgstr ""
+
+#: patterns/home-services-contact-h1.php:48
+msgid "A close-up of the repair"
+msgstr ""
+
+#: patterns/home-services-contact-h1.php:51
+msgid "Approximate measurements"
+msgstr ""
+
+#: patterns/home-services-contact-h1.php:67
 #: patterns/home-services-contact.php:35
 msgctxt "Contact form heading"
 msgid "Request a quote"
@@ -9940,12 +10409,20 @@ msgctxt "Pattern description"
 msgid "Home Services: contact request using editable native WordPress blocks."
 msgstr ""
 
-#: patterns/home-services-cta.php:27
+#: patterns/home-services-cta.php:21
+msgid "What would you like taken off your list?"
+msgstr ""
+
+#: patterns/home-services-cta.php:24
+msgid "Email a description, your area and a few photos. We will discuss the job and confirm the next step before arranging a visit."
+msgstr ""
+
+#: patterns/home-services-cta.php:33
 msgctxt "Email subject line"
 msgid "Home services quote"
 msgstr ""
 
-#: patterns/home-services-cta.php:30
+#: patterns/home-services-cta.php:36
 msgid "Talk about a job"
 msgstr ""
 
@@ -9989,17 +10466,33 @@ msgctxt "Pattern title"
 msgid "Home Services: location and visits (opening a page)"
 msgstr ""
 
-#: patterns/home-services-location-h1.php:22
+#: patterns/home-services-location-h1.php:26
 #: patterns/home-services-location.php:22
 msgid "Local jobs, planned around your day"
 msgstr ""
 
-#: patterns/home-services-location-h1.php:25
+#: patterns/home-services-location-h1.php:29
 #: patterns/home-services-location.php:25
 msgid "Based in Bristol, with visits arranged across the city and nearby neighbourhoods. Ask about your address when you enquire."
 msgstr ""
 
-#: patterns/home-services-location-h1.php:32
+#: patterns/home-services-location-h1.php:40
+msgid "Planning the visit"
+msgstr ""
+
+#: patterns/home-services-location-h1.php:45
+msgid "Send your postcode"
+msgstr ""
+
+#: patterns/home-services-location-h1.php:48
+msgid "Mention parking or access limits"
+msgstr ""
+
+#: patterns/home-services-location-h1.php:51
+msgid "Include any building rules"
+msgstr ""
+
+#: patterns/home-services-location-h1.php:64
 #: patterns/home-services-location.php:32
 msgid "Appointments by arrangement. Tell us about parking, stairs or access before the visit."
 msgstr ""
@@ -10057,42 +10550,46 @@ msgctxt "Pattern title"
 msgid "Home Services: services (opening a page)"
 msgstr ""
 
-#: patterns/home-services-services-h1.php:22
+#: patterns/home-services-services-h1.php:26
 #: patterns/home-services-services.php:22
 msgid "Practical help for a home that works"
 msgstr ""
 
-#: patterns/home-services-services-h1.php:25
+#: patterns/home-services-services-h1.php:29
 #: patterns/home-services-services.php:25
 msgid "A single repair or a planned list of improvements. Share a few photos so we can understand the job."
 msgstr ""
 
-#: patterns/home-services-services-h1.php:34
+#: patterns/home-services-services-h1.php:38
+msgid "Hand tools and a drill on an oak workbench"
+msgstr ""
+
+#: patterns/home-services-services-h1.php:49
 #: patterns/home-services-services.php:34
 msgid "Repairs and assembly"
 msgstr ""
 
-#: patterns/home-services-services-h1.php:37
+#: patterns/home-services-services-h1.php:52
 #: patterns/home-services-services.php:37
 msgid "Shelves, flat-pack furniture, sticking doors and the little fixes that make a difference."
 msgstr ""
 
-#: patterns/home-services-services-h1.php:44
+#: patterns/home-services-services-h1.php:59
 #: patterns/home-services-services.php:44
 msgid "Decorating and finishing"
 msgstr ""
 
-#: patterns/home-services-services-h1.php:47
+#: patterns/home-services-services-h1.php:62
 #: patterns/home-services-services.php:47
 msgid "Refresh a room with careful preparation, painting and finishing touches, with the scope agreed in advance."
 msgstr ""
 
-#: patterns/home-services-services-h1.php:54
+#: patterns/home-services-services-h1.php:69
 #: patterns/home-services-services.php:54
 msgid "Planned property care"
 msgstr ""
 
-#: patterns/home-services-services-h1.php:57
+#: patterns/home-services-services-h1.php:72
 #: patterns/home-services-services.php:57
 msgid "Bring several jobs into one visit, or discuss a maintenance plan for your home or rental property."
 msgstr ""
@@ -10511,31 +11008,35 @@ msgstr ""
 msgid "reception@forestreetdental.example · 01392 555 0146"
 msgstr ""
 
-#: patterns/medical-hours-h1.php:53
+#: patterns/medical-hours-h1.php:45
+msgid "For privacy, keep medical details out of your initial email."
+msgstr ""
+
+#: patterns/medical-hours-h1.php:63
 #: patterns/medical-hours.php:53
 msgctxt "Opening day"
 msgid "Monday – Thursday"
 msgstr ""
 
-#: patterns/medical-hours-h1.php:60
+#: patterns/medical-hours-h1.php:70
 #: patterns/medical-hours.php:60
 msgctxt "Opening hours"
 msgid "08:30 – 17:30"
 msgstr ""
 
-#: patterns/medical-hours-h1.php:81
+#: patterns/medical-hours-h1.php:91
 #: patterns/medical-hours.php:81
 msgctxt "Opening hours"
 msgid "08:30 – 16:00"
 msgstr ""
 
-#: patterns/medical-hours-h1.php:116
+#: patterns/medical-hours-h1.php:126
 #: patterns/medical-hours.php:116
 msgctxt "Opening day"
 msgid "Emergencies"
 msgstr ""
 
-#: patterns/medical-hours-h1.php:123
+#: patterns/medical-hours-h1.php:133
 #: patterns/medical-hours.php:123
 msgctxt "Opening hours"
 msgid "Ring before 09:00 any weekday"
@@ -10604,20 +11105,24 @@ msgctxt "Treatment"
 msgid "Slots held back every morning. Ring before nine and you will be seen that day."
 msgstr ""
 
-#: patterns/medical-services-h1.php:41
+#: patterns/medical-services-h1.php:45
 #: patterns/medical-services.php:41
 msgctxt "Section eyebrow label"
 msgid "Treatments"
 msgstr ""
 
-#: patterns/medical-services-h1.php:44
+#: patterns/medical-services-h1.php:48
 #: patterns/medical-services.php:44
 msgid "What we do, in plain English"
 msgstr ""
 
-#: patterns/medical-services-h1.php:47
+#: patterns/medical-services-h1.php:51
 #: patterns/medical-services.php:47
 msgid "Ask reception for a price and you will have it in writing before anything starts, including the treatments nobody likes talking about."
+msgstr ""
+
+#: patterns/medical-services-h1.php:60
+msgid "The treatment room and dental chair"
 msgstr ""
 
 #: patterns/medical-services.php
@@ -10768,19 +11273,34 @@ msgctxt "Pattern title"
 msgid "Community enquiry (opening a page)"
 msgstr ""
 
-#: patterns/nonprofit-contact-h1.php:22
+#: patterns/nonprofit-contact-h1.php:26
 #: patterns/nonprofit-contact.php:22
-#: patterns/nonprofit-cta.php:19
-msgid "Let us know how you would like to get involved"
+msgid "Get in touch with the team"
 msgstr ""
 
-#: patterns/nonprofit-contact-h1.php:25
+#: patterns/nonprofit-contact-h1.php:29
 #: patterns/nonprofit-contact.php:25
-#: patterns/nonprofit-cta.php:22
-msgid "Ask about taking part, volunteering or supporting a programme. We will reply with current information and the right person to speak to."
+msgid "Tell us how we can help or what you would like to contribute."
 msgstr ""
 
-#: patterns/nonprofit-contact-h1.php:35
+#: patterns/nonprofit-contact-h1.php:40
+#: patterns/salon-process.php:34
+msgid "Choose a starting point"
+msgstr ""
+
+#: patterns/nonprofit-contact-h1.php:45
+msgid "Ask about a community meal"
+msgstr ""
+
+#: patterns/nonprofit-contact-h1.php:48
+msgid "Offer a skill or a few hours"
+msgstr ""
+
+#: patterns/nonprofit-contact-h1.php:51
+msgid "Check which supplies are needed"
+msgstr ""
+
+#: patterns/nonprofit-contact-h1.php:67
 #: patterns/nonprofit-contact.php:35
 msgctxt "Contact form heading"
 msgid "Get involved"
@@ -10806,7 +11326,15 @@ msgctxt "Pattern description"
 msgid "Nonprofit: get in touch in editable WordPress blocks."
 msgstr ""
 
-#: patterns/nonprofit-cta.php:27
+#: patterns/nonprofit-cta.php:21
+msgid "Let us know how you would like to get involved"
+msgstr ""
+
+#: patterns/nonprofit-cta.php:24
+msgid "Ask about taking part, volunteering or supporting a programme. We will reply with current information and the right person to speak to."
+msgstr ""
+
+#: patterns/nonprofit-cta.php:33
 msgctxt "Email subject line"
 msgid "Getting involved"
 msgstr ""
@@ -10851,48 +11379,52 @@ msgctxt "Pattern title"
 msgid "Community programmes (opening a page)"
 msgstr ""
 
-#: patterns/nonprofit-programmes-h1.php:19
+#: patterns/nonprofit-programmes-h1.php:23
 #: patterns/nonprofit-programmes.php:19
 msgctxt "Section eyebrow label"
 msgid "Our programmes"
 msgstr ""
 
-#: patterns/nonprofit-programmes-h1.php:22
+#: patterns/nonprofit-programmes-h1.php:26
 #: patterns/nonprofit-programmes.php:22
 msgid "Practical ways to bring people together"
 msgstr ""
 
-#: patterns/nonprofit-programmes-h1.php:25
+#: patterns/nonprofit-programmes-h1.php:29
 #: patterns/nonprofit-programmes.php:25
 msgid "Ask about current activities, who can take part and how to get involved."
 msgstr ""
 
-#: patterns/nonprofit-programmes-h1.php:34
+#: patterns/nonprofit-programmes-h1.php:38
+msgid "Fresh produce and supplies ready for distribution"
+msgstr ""
+
+#: patterns/nonprofit-programmes-h1.php:49
 #: patterns/nonprofit-programmes.php:34
 msgid "Community meals"
 msgstr ""
 
-#: patterns/nonprofit-programmes-h1.php:37
+#: patterns/nonprofit-programmes-h1.php:52
 #: patterns/nonprofit-programmes.php:37
 msgid "A place to share food and conversation. Contact us for current sessions and ways to help with preparation."
 msgstr ""
 
-#: patterns/nonprofit-programmes-h1.php:44
+#: patterns/nonprofit-programmes-h1.php:59
 #: patterns/nonprofit-programmes.php:44
 msgid "Practical support"
 msgstr ""
 
-#: patterns/nonprofit-programmes-h1.php:47
+#: patterns/nonprofit-programmes-h1.php:62
 #: patterns/nonprofit-programmes.php:47
 msgid "Connecting offers of everyday essentials with current local needs. Check what is useful before bringing items."
 msgstr ""
 
-#: patterns/nonprofit-programmes-h1.php:54
+#: patterns/nonprofit-programmes-h1.php:69
 #: patterns/nonprofit-programmes.php:54
 msgid "Shared skills"
 msgstr ""
 
-#: patterns/nonprofit-programmes-h1.php:57
+#: patterns/nonprofit-programmes-h1.php:72
 #: patterns/nonprofit-programmes.php:57
 msgid "Opportunities to learn from neighbours and share useful skills. Ask about upcoming activities or suggest an idea."
 msgstr ""
@@ -10912,76 +11444,92 @@ msgctxt "Pattern title"
 msgid "Ways to support (opening a page)"
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:19
+#: patterns/nonprofit-support-h1.php:23
 #: patterns/nonprofit-support.php:19
 msgctxt "Section eyebrow label"
 msgid "Ways to support"
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:22
+#: patterns/nonprofit-support-h1.php:26
 #: patterns/nonprofit-support.php:22
 msgid "Find the way to help that fits you"
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:25
+#: patterns/nonprofit-support-h1.php:29
 #: patterns/nonprofit-support.php:25
 msgid "A conversation is a useful first step. We will confirm current needs and the appropriate next step with you."
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:34
+#: patterns/nonprofit-support-h1.php:40
+msgid "Before bringing supplies"
+msgstr ""
+
+#: patterns/nonprofit-support-h1.php:45
+msgid "Check what is needed this week"
+msgstr ""
+
+#: patterns/nonprofit-support-h1.php:48
+msgid "Describe the items and quantities"
+msgstr ""
+
+#: patterns/nonprofit-support-h1.php:51
+msgid "Arrange a drop-off time"
+msgstr ""
+
+#: patterns/nonprofit-support-h1.php:66
 #: patterns/nonprofit-support.php:34
 msgid "Give your time"
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:37
+#: patterns/nonprofit-support-h1.php:69
 #: patterns/nonprofit-support.php:37
 msgid "Tell us what you enjoy doing, your availability and any access needs. We will discuss suitable opportunities."
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:42
+#: patterns/nonprofit-support-h1.php:74
 #: patterns/nonprofit-support.php:42
 msgctxt "Email subject line"
 msgid "Volunteering enquiry"
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:42
+#: patterns/nonprofit-support-h1.php:74
 #: patterns/nonprofit-support.php:42
 msgid "Ask about volunteering"
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:51
+#: patterns/nonprofit-support-h1.php:83
 #: patterns/nonprofit-support.php:51
 msgid "Offer practical support"
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:54
+#: patterns/nonprofit-support-h1.php:86
 #: patterns/nonprofit-support.php:54
 msgid "Ask which items or skills are currently useful before arranging a contribution or collection."
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:59
+#: patterns/nonprofit-support-h1.php:91
 #: patterns/nonprofit-support.php:59
 msgctxt "Email subject line"
 msgid "Practical support enquiry"
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:59
+#: patterns/nonprofit-support-h1.php:91
 #: patterns/nonprofit-support.php:59
 msgid "Check current needs"
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:71
+#: patterns/nonprofit-support-h1.php:103
 #: patterns/nonprofit-support.php:71
 msgid "Get in touch for current ways to contribute and information about how support is used."
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:76
+#: patterns/nonprofit-support-h1.php:108
 #: patterns/nonprofit-support.php:76
 msgctxt "Email subject line"
 msgid "Giving enquiry"
 msgstr ""
 
-#: patterns/nonprofit-support-h1.php:76
+#: patterns/nonprofit-support-h1.php:108
 #: patterns/nonprofit-support.php:76
 msgid "Discuss a contribution"
 msgstr ""
@@ -11240,28 +11788,32 @@ msgctxt "Pattern title"
 msgid "Behind the camera (opening a page)"
 msgstr ""
 
-#: patterns/photographer-about-h1.php:19
+#: patterns/photographer-about-h1.php:21
+msgid "Light falling on a curved staircase"
+msgstr ""
+
+#: patterns/photographer-about-h1.php:30
 #: patterns/photographer-about.php:19
 msgctxt "Section eyebrow label"
 msgid "Behind the camera"
 msgstr ""
 
-#: patterns/photographer-about-h1.php:22
+#: patterns/photographer-about-h1.php:33
 #: patterns/photographer-about.php:22
 msgid "Notice what is already there."
 msgstr ""
 
-#: patterns/photographer-about-h1.php:25
+#: patterns/photographer-about-h1.php:36
 #: patterns/photographer-about.php:25
 msgid "I am drawn to ordinary materials, changing light and the feeling of a place."
 msgstr ""
 
-#: patterns/photographer-about-h1.php:32
+#: patterns/photographer-about-h1.php:47
 #: patterns/photographer-about.php:32
 msgid "The approach is patient and collaborative: understand the story, look closely and make a set of photographs that belongs together. For commissioned work, that starts with understanding your audience and the use you have in mind."
 msgstr ""
 
-#: patterns/photographer-about-h1.php:35
+#: patterns/photographer-about-h1.php:50
 #: patterns/photographer-about.php:35
 msgid "Get in touch to discuss your brief, ask about a relevant body of work or check availability. We can agree the right approach before making plans."
 msgstr ""
@@ -11281,19 +11833,33 @@ msgctxt "Pattern title"
 msgid "Photography enquiry (opening a page)"
 msgstr ""
 
-#: patterns/photographer-contact-h1.php:22
+#: patterns/photographer-contact-h1.php:26
 #: patterns/photographer-contact.php:22
-#: patterns/photographer-cta.php:19
-msgid "What would you like to make?"
+msgid "Commission a series"
 msgstr ""
 
-#: patterns/photographer-contact-h1.php:25
+#: patterns/photographer-contact-h1.php:29
 #: patterns/photographer-contact.php:25
-#: patterns/photographer-cta.php:22
-msgid "Send a short brief, intended use, location and timing. I will reply with availability and the next steps for your project."
+msgid "A rough brief is welcome, even if the shoot dates are still open."
 msgstr ""
 
-#: patterns/photographer-contact-h1.php:35
+#: patterns/photographer-contact-h1.php:40
+msgid "Include in your brief"
+msgstr ""
+
+#: patterns/photographer-contact-h1.php:45
+msgid "Location and shoot dates"
+msgstr ""
+
+#: patterns/photographer-contact-h1.php:48
+msgid "Where the images will appear"
+msgstr ""
+
+#: patterns/photographer-contact-h1.php:51
+msgid "Delivery format and deadline"
+msgstr ""
+
+#: patterns/photographer-contact-h1.php:67
 #: patterns/photographer-contact.php:35
 msgctxt "Contact form heading"
 msgid "Discuss a project"
@@ -11319,7 +11885,15 @@ msgctxt "Pattern description"
 msgid "Photographer: get in touch in editable WordPress blocks."
 msgstr ""
 
+#: patterns/photographer-cta.php:24
+msgid "What would you like to make?"
+msgstr ""
+
 #: patterns/photographer-cta.php:27
+msgid "Send a short brief, intended use, location and timing. I will reply with availability and the next steps for your project."
+msgstr ""
+
+#: patterns/photographer-cta.php:36
 msgctxt "Email subject line"
 msgid "Photography enquiry"
 msgstr ""
@@ -11620,27 +12194,35 @@ msgstr ""
 msgid "mara@lindqvist.example"
 msgstr ""
 
-#: patterns/portfolio-contact-h1.php:53
+#: patterns/portfolio-contact-h1.php:49
+msgid "Project outline"
+msgstr ""
+
+#: patterns/portfolio-contact-h1.php:52
+msgid "Share a launch date, the deliverables and a working budget range."
+msgstr ""
+
+#: patterns/portfolio-contact-h1.php:63
 #: patterns/portfolio-contact.php:53
 msgid "What to send"
 msgstr ""
 
-#: patterns/portfolio-contact-h1.php:58
+#: patterns/portfolio-contact-h1.php:68
 #: patterns/portfolio-contact.php:58
 msgid "Roughly what you are making, in a paragraph"
 msgstr ""
 
-#: patterns/portfolio-contact-h1.php:61
+#: patterns/portfolio-contact-h1.php:71
 #: patterns/portfolio-contact.php:61
 msgid "Who it is for, and who you are competing with"
 msgstr ""
 
-#: patterns/portfolio-contact-h1.php:64
+#: patterns/portfolio-contact-h1.php:74
 #: patterns/portfolio-contact.php:64
 msgid "When you need it live"
 msgstr ""
 
-#: patterns/portfolio-contact-h1.php:72
+#: patterns/portfolio-contact-h1.php:82
 #: patterns/portfolio-contact.php:72
 msgid "You will hear back within two working days, always from me."
 msgstr ""
@@ -12651,15 +13233,19 @@ msgctxt "Agency fee"
 msgid "Of the rent, monthly. Tenant find only is one month's rent."
 msgstr ""
 
-#: patterns/realestate-fees-h1.php:36
+#: patterns/realestate-fees-h1.php:40
 #: patterns/realestate-fees.php:36
 msgctxt "Section eyebrow label"
 msgid "What we charge"
 msgstr ""
 
-#: patterns/realestate-fees-h1.php:39
+#: patterns/realestate-fees-h1.php:43
 #: patterns/realestate-fees.php:39
 msgid "Our fees, in public"
+msgstr ""
+
+#: patterns/realestate-fees-h1.php:52
+msgid "A row of terraced homes"
 msgstr ""
 
 #: patterns/realestate-fees.php
@@ -12840,7 +13426,15 @@ msgstr ""
 msgid "hello@lansdown.example · 01225 555 0163"
 msgstr ""
 
-#: patterns/realestate-valuation-h1.php:42
+#: patterns/realestate-valuation-h1.php:35
+msgid "For your valuation"
+msgstr ""
+
+#: patterns/realestate-valuation-h1.php:38
+msgid "Tell us the property type, number of bedrooms and any recent improvements."
+msgstr ""
+
+#: patterns/realestate-valuation-h1.php:52
 #: patterns/realestate-valuation.php:42
 msgctxt "Contact form heading"
 msgid "Book a valuation"
@@ -13001,42 +13595,50 @@ msgstr ""
 msgid "41 Wharf Street, Bristol BS1 4RW · 0117 555 0192"
 msgstr ""
 
-#: patterns/restaurant-hours-h1.php:49
+#: patterns/restaurant-hours-h1.php:45
+msgid "Booking a table"
+msgstr ""
+
+#: patterns/restaurant-hours-h1.php:48
+msgid "Include your party size, preferred time and any dietary requirements."
+msgstr ""
+
+#: patterns/restaurant-hours-h1.php:59
 #: patterns/restaurant-hours.php:49
 msgid "When we are open"
 msgstr ""
 
-#: patterns/restaurant-hours-h1.php:56
+#: patterns/restaurant-hours-h1.php:66
 #: patterns/restaurant-hours.php:56
 msgctxt "Opening day"
 msgid "Wed – Fri"
 msgstr ""
 
-#: patterns/restaurant-hours-h1.php:63
+#: patterns/restaurant-hours-h1.php:73
 #: patterns/restaurant-hours.php:63
 msgctxt "Opening hours"
 msgid "Dinner 18:00 – 22:00"
 msgstr ""
 
-#: patterns/restaurant-hours-h1.php:84
+#: patterns/restaurant-hours-h1.php:94
 #: patterns/restaurant-hours.php:84
 msgctxt "Opening hours"
 msgid "Lunch and dinner, 12:00 – 22:30"
 msgstr ""
 
-#: patterns/restaurant-hours-h1.php:105
+#: patterns/restaurant-hours-h1.php:115
 #: patterns/restaurant-hours.php:105
 msgctxt "Opening hours"
 msgid "Lunch 12:00 – 16:00"
 msgstr ""
 
-#: patterns/restaurant-hours-h1.php:119
+#: patterns/restaurant-hours-h1.php:129
 #: patterns/restaurant-hours.php:119
 msgctxt "Opening day"
 msgid "Mon & Tue"
 msgstr ""
 
-#: patterns/restaurant-hours-h1.php:126
+#: patterns/restaurant-hours-h1.php:136
 #: patterns/restaurant-hours.php:126
 msgctxt "Opening hours"
 msgid "Closed — the kitchen rests"
@@ -13185,31 +13787,35 @@ msgctxt "Menu dish"
 msgid "Three cheeses, oatcakes"
 msgstr ""
 
-#: patterns/restaurant-menu-h1.php:33
+#: patterns/restaurant-menu-h1.php:35
+msgid "Roasted fish with spring greens and herbs"
+msgstr ""
+
+#: patterns/restaurant-menu-h1.php:44
 #: patterns/restaurant-menu.php:33
 msgctxt "Section eyebrow label"
 msgid "This week"
 msgstr ""
 
-#: patterns/restaurant-menu-h1.php:36
+#: patterns/restaurant-menu-h1.php:47
 #: patterns/restaurant-menu.php:36
 msgid "The menu changes on Wednesday"
 msgstr ""
 
-#: patterns/restaurant-menu-h1.php:39
+#: patterns/restaurant-menu-h1.php:50
 #: patterns/restaurant-menu.php:39
 msgid "Whatever the boats and the market gave us. Tell us about allergies when you book and we will work around them."
 msgstr ""
 
 #. translators: %s: price of the dish, a number.
-#: patterns/restaurant-menu-h1.php:64
+#: patterns/restaurant-menu-h1.php:79
 #: patterns/restaurant-menu.php:64
 #, php-format
 msgctxt "Menu price with currency"
 msgid "£%s"
 msgstr ""
 
-#: patterns/restaurant-menu-h1.php:77
+#: patterns/restaurant-menu-h1.php:92
 #: patterns/restaurant-menu.php:77
 msgid "Five courses at the chef's discretion, £48. The whole table, please."
 msgstr ""
@@ -13285,19 +13891,29 @@ msgctxt "Pattern title"
 msgid "Salon & Barber: enquiry details (opening a page)"
 msgstr ""
 
-#: patterns/salon-contact-h1.php:22
+#: patterns/salon-contact-h1.php:26
 #: patterns/salon-contact.php:22
-#: patterns/salon-cta.php:19
-msgid "Ready for your next look?"
+msgid "Plan your time in the chair"
 msgstr ""
 
-#: patterns/salon-contact-h1.php:25
+#: patterns/salon-contact-h1.php:29
 #: patterns/salon-contact.php:25
-#: patterns/salon-cta.php:22
-msgid "Email the service you want and a few preferred times, or call to talk it through. We will confirm availability and the right next step."
+msgid "Share a little about your hair and the result you have in mind."
 msgstr ""
 
-#: patterns/salon-contact-h1.php:35
+#: patterns/salon-contact-h1.php:45
+msgid "Cut, colour or consultation"
+msgstr ""
+
+#: patterns/salon-contact-h1.php:48
+msgid "Hair length and texture"
+msgstr ""
+
+#: patterns/salon-contact-h1.php:51
+msgid "Two dates that work for you"
+msgstr ""
+
+#: patterns/salon-contact-h1.php:67
 #: patterns/salon-contact.php:35
 msgctxt "Contact form heading"
 msgid "Request an appointment"
@@ -13321,6 +13937,14 @@ msgstr ""
 #: patterns/salon-cta.php
 msgctxt "Pattern description"
 msgid "Salon & Barber: contact request using editable native WordPress blocks."
+msgstr ""
+
+#: patterns/salon-cta.php:19
+msgid "Ready for your next look?"
+msgstr ""
+
+#: patterns/salon-cta.php:22
+msgid "Email the service you want and a few preferred times, or call to talk it through. We will confirm availability and the right next step."
 msgstr ""
 
 #: patterns/salon-cta.php:27
@@ -13372,23 +13996,39 @@ msgctxt "Pattern title"
 msgid "Salon & Barber: location and visits (opening a page)"
 msgstr ""
 
-#: patterns/salon-location-h1.php:19
+#: patterns/salon-location-h1.php:23
 #: patterns/salon-location.php:19
 msgctxt "Section eyebrow label"
 msgid "Plan your visit"
 msgstr ""
 
-#: patterns/salon-location-h1.php:22
+#: patterns/salon-location-h1.php:26
 #: patterns/salon-location.php:22
 msgid "A neighbourhood studio with time to listen"
 msgstr ""
 
-#: patterns/salon-location-h1.php:25
+#: patterns/salon-location-h1.php:29
 #: patterns/salon-location.php:25
 msgid "Visit our Bristol studio by appointment. Ask for directions, access information and current opening hours when arranging your visit."
 msgstr ""
 
-#: patterns/salon-location-h1.php:32
+#: patterns/salon-location-h1.php:40
+msgid "Getting ready"
+msgstr ""
+
+#: patterns/salon-location-h1.php:45
+msgid "Bring a reference photo"
+msgstr ""
+
+#: patterns/salon-location-h1.php:48
+msgid "Tell us about recent colour treatments"
+msgstr ""
+
+#: patterns/salon-location-h1.php:51
+msgid "Ask about access or a quiet appointment"
+msgstr ""
+
+#: patterns/salon-location-h1.php:64
 #: patterns/salon-location.php:32
 msgid "If plans change, please get in touch so we can discuss moving your appointment. Booking and cancellation terms are confirmed with you."
 msgstr ""
@@ -13417,10 +14057,6 @@ msgstr ""
 msgid "Your visit, without the guesswork"
 msgstr ""
 
-#: patterns/salon-process.php:34
-msgid "Choose a starting point"
-msgstr ""
-
 #: patterns/salon-process.php:37
 msgid "Tell us the service you are interested in, your current hair and the change you have in mind."
 msgstr ""
@@ -13446,44 +14082,63 @@ msgctxt "Pattern title"
 msgid "Salon & Barber: services (opening a page)"
 msgstr ""
 
-#: patterns/salon-services-h1.php:22
+#: patterns/salon-services-h1.php:26
 #: patterns/salon-services.php:22
 msgid "Find your next appointment"
 msgstr ""
 
-#: patterns/salon-services-h1.php:25
+#: patterns/salon-services-h1.php:29
 #: patterns/salon-services.php:25
 msgid "A starting point for your visit. We discuss the finish you want and confirm the price before the service begins."
 msgstr ""
 
-#: patterns/salon-services-h1.php:34
+#: patterns/salon-services-h1.php:38
+msgid "Styling chair and mirror in the studio"
+msgstr ""
+
+#: patterns/salon-services-h1.php:49
 #: patterns/salon-services.php:34
 msgid "Cuts and styling"
 msgstr ""
 
-#: patterns/salon-services-h1.php:37
+#: patterns/salon-services-h1.php:52
 #: patterns/salon-services.php:37
 msgid "A consultation, cut and finish shaped around your hair and the way you like to wear it. Ask about the right appointment length."
 msgstr ""
 
-#: patterns/salon-services-h1.php:44
-#: patterns/salon-services.php:44
+#: patterns/salon-services-h1.php:55
+#: patterns/salon-services.php:40
+msgid "From £42 · 60 min"
+msgstr ""
+
+#: patterns/salon-services-h1.php:62
+#: patterns/salon-services.php:47
 msgid "Barbering and shaping"
 msgstr ""
 
-#: patterns/salon-services-h1.php:47
-#: patterns/salon-services.php:47
+#: patterns/salon-services-h1.php:65
+#: patterns/salon-services.php:50
 msgid "Clipper cuts, scissor work and beard shaping. Tell us what you have in mind when requesting a visit."
 msgstr ""
 
-#: patterns/salon-services-h1.php:54
-#: patterns/salon-services.php:54
+#: patterns/salon-services-h1.php:68
+#: patterns/salon-services.php:53
+msgid "From £24 · 30 min"
+msgstr ""
+
+#: patterns/salon-services-h1.php:75
+#: patterns/salon-services.php:60
 msgid "Colour consultations"
 msgstr ""
 
-#: patterns/salon-services-h1.php:57
-#: patterns/salon-services.php:57
+#: patterns/salon-services-h1.php:78
+#: patterns/salon-services.php:63
 msgid "Talk through your colour goals, hair history and maintenance routine. We explain any checks needed before a colour appointment."
+msgstr ""
+
+#: patterns/salon-services-h1.php:81
+#: patterns/salon-services.php:66
+msgid "Consultation · 15 min"
 msgstr ""
 
 #: patterns/salon-services.php
@@ -13760,68 +14415,72 @@ msgctxt "Pattern title"
 msgid "Shop: delivery and returns (opening a page)"
 msgstr ""
 
-#: patterns/shop-faq-h1.php:19
+#: patterns/shop-faq-h1.php:23
 #: patterns/shop-faq.php:19
 msgctxt "Section eyebrow label"
 msgid "Before you order"
 msgstr ""
 
-#: patterns/shop-faq-h1.php:22
+#: patterns/shop-faq-h1.php:26
 #: patterns/shop-faq.php:22
 msgid "Delivery, returns and repairs"
 msgstr ""
 
-#: patterns/shop-faq-h1.php:28
-#: patterns/shop-faq-h1.php:29
+#: patterns/shop-faq-h1.php:35
+msgid "Stitching canvas and leather at the workbench"
+msgstr ""
+
+#: patterns/shop-faq-h1.php:43
+#: patterns/shop-faq-h1.php:44
 #: patterns/shop-faq.php:28
 #: patterns/shop-faq.php:29
 msgctxt "FAQ question"
 msgid "When will it arrive?"
 msgstr ""
 
-#: patterns/shop-faq-h1.php:31
+#: patterns/shop-faq-h1.php:46
 #: patterns/shop-faq.php:31
 msgctxt "FAQ answer"
 msgid "Ordered before 2pm on a weekday, it leaves the same afternoon and usually lands the next day in the UK. Europe is three to five days, the rest of the world a week or so. Tracking goes out with the dispatch email."
 msgstr ""
 
-#: patterns/shop-faq-h1.php:35
-#: patterns/shop-faq-h1.php:36
+#: patterns/shop-faq-h1.php:50
+#: patterns/shop-faq-h1.php:51
 #: patterns/shop-faq.php:35
 #: patterns/shop-faq.php:36
 msgctxt "FAQ question"
 msgid "What if it is not right?"
 msgstr ""
 
-#: patterns/shop-faq-h1.php:38
+#: patterns/shop-faq-h1.php:53
 #: patterns/shop-faq.php:38
 msgctxt "FAQ answer"
 msgid "Send it back within sixty days, unworn and unwashed, and we refund the lot including what you paid to have it delivered. The return postage is on us."
 msgstr ""
 
-#: patterns/shop-faq-h1.php:42
-#: patterns/shop-faq-h1.php:43
+#: patterns/shop-faq-h1.php:57
+#: patterns/shop-faq-h1.php:58
 #: patterns/shop-faq.php:42
 #: patterns/shop-faq.php:43
 msgctxt "FAQ question"
 msgid "Do you repair things?"
 msgstr ""
 
-#: patterns/shop-faq-h1.php:45
+#: patterns/shop-faq-h1.php:60
 #: patterns/shop-faq.php:45
 msgctxt "FAQ answer"
 msgid "Yes, at cost, for as long as we are still here. Post it to the workshop with a note about what happened and we will quote before doing anything."
 msgstr ""
 
-#: patterns/shop-faq-h1.php:49
-#: patterns/shop-faq-h1.php:50
+#: patterns/shop-faq-h1.php:64
+#: patterns/shop-faq-h1.php:65
 #: patterns/shop-faq.php:49
 #: patterns/shop-faq.php:50
 msgctxt "FAQ question"
 msgid "Is it really made where you say?"
 msgstr ""
 
-#: patterns/shop-faq-h1.php:52
+#: patterns/shop-faq-h1.php:67
 #: patterns/shop-faq.php:52
 msgctxt "FAQ answer"
 msgid "Cut, stitched and finished in Leeds by four people whose names are on the About page. Materials come from Devon, Dundee and one German thread mill."

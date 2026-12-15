@@ -50,17 +50,15 @@ function unapp_starter_preview_data( $slug, $page = 'home' ) {
 	}
 	// The posts index is created separately from the starter's static pages.
 	if ( 'blog' === $page && ! isset( $pages['blog'] ) ) {
-		$grid = unapp_get_pattern_markup( 'unapp/hidden-posts-grid' );
+		$journal = unapp_starter_journal( $slug );
+		$grid = unapp_get_pattern_markup( $journal['pattern'] );
 		// The admin request cannot inherit the public posts query.
-		$pages['blog'] = unapp_get_pattern_markup( 'unapp/hidden-blog-heading' ) . str_replace( '"inherit":true', '"inherit":false', $grid );
+		$pages['blog'] = unapp_journal_heading( $journal ) . str_replace( '"inherit":true', '"inherit":false', $grid );
 	}
 	if ( ! isset( $pages[ $page ] ) ) {
 		return new WP_Error( 'unapp_unknown_page', __( 'That starter page does not exist.', 'unapp' ) );
 	}
-	$variation = unapp_compose_variation( $site['colors'] ?? '', $site['type'] ?? '' );
-	if ( ! $variation ) {
-		$variation = wp_json_file_decode( get_theme_file_path( 'styles/' . $site['style'] . '.json' ), array( 'associative' => true ) );
-	}
+	$variation = unapp_starter_variation( $site );
 	unset( $variation['$schema'], $variation['title'], $variation['slug'] );
 	$variation = unapp_key_presets_by_origin( $variation );
 	$variation['version'] = WP_Theme_JSON::LATEST_SCHEMA;
@@ -110,6 +108,11 @@ add_action( 'admin_post_unapp_starter_preview', 'unapp_handle_starter_preview' )
  * @param array $data Validated preview data.
  */
 function unapp_render_starter_preview_document( $data ) {
+	// admin-post.php runs in the dashboard context where WordPress ignores
+	// the show_admin_bar filter. These previews are standalone iframe documents.
+	if ( is_admin() && ! defined( 'IFRAME_REQUEST' ) ) {
+		define( 'IFRAME_REQUEST', true );
+	}
 	$filters = array();
 	$add = static function ( $hook, $callback ) use ( &$filters ) {
 		add_filter( $hook, $callback, PHP_INT_MAX );

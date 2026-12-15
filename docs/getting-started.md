@@ -44,6 +44,8 @@ Your personalized homepage appears on **Review and build your website**. Check *
 
 Previewing leaves your live site unchanged. Build my site creates published starter content and changes your front page.
 
+On a test site, check **Include demo content** to publish illustrated examples. Shop also adds out-of-stock products. Leave it unchecked for your own content. For a faster start, open **Quick setup** on a starter card and choose **Publish starter site**. [Review what gets imported](setup-reference.md#samples).
+
 <details class="guide-extra"><summary>See the mobile preview</summary>
 
 ![Mobile width selected in the personalized preview](images/getting-started/04-preview-mobile.webp)

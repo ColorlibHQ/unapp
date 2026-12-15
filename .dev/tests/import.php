@@ -237,6 +237,7 @@ try {
 	require $root . '/.dev/tests/service-cards.php';
 	require $root . '/.dev/tests/personalized-preview.php';
 	require $root . '/.dev/tests/starter-finder.php';
+	require $root . '/.dev/tests/starter-design.php';
 	echo "WordPress import regression checks passed: $checks\n";
 } catch ( Throwable $failure ) {
 	fwrite( STDERR, get_class( $failure ) . ": " . $failure->getMessage() . "\n" . $failure->getTraceAsString() . "\n" );

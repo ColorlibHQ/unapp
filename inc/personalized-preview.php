@@ -94,8 +94,7 @@ function unapp_personalized_preview_data( $slug, $brand ) {
 	$markup = '<!-- wp:group {"tagName":"header","layout":{"type":"default"}} --><header class="wp-block-group">' . unapp_starter_preview_menu( $header, $menu ) . '</header><!-- /wp:group -->'
 		. '<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} --><main class="wp-block-group">' . $draft['pages']['home'] . '</main><!-- /wp:group -->'
 		. '<!-- wp:group {"tagName":"footer","layout":{"type":"default"}} --><footer class="wp-block-group">' . unapp_starter_preview_menu( $footer, $menu ) . '</footer><!-- /wp:group -->';
-	$variation = unapp_compose_variation( $site['colors'] ?? '', $site['type'] ?? '' );
-	if ( ! $variation ) { $variation = wp_json_file_decode( get_theme_file_path( 'styles/' . $site['style'] . '.json' ), array( 'associative' => true ) ); }
+	$variation = unapp_starter_variation( $site );
 	unset( $variation['$schema'], $variation['title'], $variation['slug'] );
 	$variation = unapp_key_presets_by_origin( $variation );
 	$variation['version'] = WP_Theme_JSON::LATEST_SCHEMA;

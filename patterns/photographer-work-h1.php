@@ -5,14 +5,14 @@
  * Inserter: no
  * Categories: unapp, unapp_photographer, unapp_content
  * Viewport Width: 1400
- * Description: The same section with its heading as the page's h1, for the first section of a page.
+ * Description: Page introduction with a single main heading and editable blocks.
  *
  * @package Unapp
  */
 
 ?>
-<!-- wp:group {"align":"full","className":"unapp-contact-sheet","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained"},"anchor":"selected-work"} -->
-<div class="wp-block-group alignfull unapp-contact-sheet" id="selected-work" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60);">
+<!-- wp:group {"align":"full","className":"unapp-contact-sheet unapp-opening unapp-page-photographer unapp-index-photographer-work","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained"},"anchor":"selected-work"} -->
+<div class="wp-block-group alignfull unapp-opening unapp-page-photographer unapp-index-photographer-work unapp-contact-sheet" id="selected-work" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60);">
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained","contentSize":"680px"}} -->
 <div class="wp-block-group">
 <!-- wp:paragraph {"align":"center","textColor":"primary","fontFamily":"heading","fontSize":"small","style":{"typography":{"fontWeight":"600","letterSpacing":"0.12em","textTransform":"uppercase"}}} -->

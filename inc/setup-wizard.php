@@ -198,6 +198,7 @@ function unapp_wizard_apply_brand( $brand ) {
 function unapp_wizard_brand_from( $source ) {
 	// phpcs:disable WordPress.Security.NonceVerification -- callers verify the nonce where state changes.
 	return array(
+		'include_samples' => '1' === unapp_design_field( $source, 'include_samples' ),
 		'title'    => isset( $source['site_title'] ) ? sanitize_text_field( wp_unslash( $source['site_title'] ) ) : '',
 		'tagline'  => isset( $source['tagline'] ) ? sanitize_text_field( wp_unslash( $source['tagline'] ) ) : '',
 		'logo'     => isset( $source['logo_id'] ) ? absint( $source['logo_id'] ) : 0,
@@ -355,7 +356,7 @@ function unapp_wizard_render_brand( $starter ) {
 		</h2>
 		<p class="unapp-wizard__lede"><?php esc_html_e( 'Everything here is optional and everything can be changed later. Leaving a field alone keeps what the site already has.', 'unapp' ); ?></p>
 		<fieldset class="unapp-wizard__panel"><legend><h3><?php esc_html_e( 'How much website do you need?', 'unapp' ); ?></h3></legend>
-			<p><label><input type="radio" name="layout" value="full" <?php checked( $carried ? $carried['layout'] : 'full', 'full' ); ?>> <strong><?php esc_html_e( 'Full website', 'unapp' ); ?></strong> — <?php esc_html_e( 'Match the live demo with its homepage, supporting pages, menu and blog. Posts and products come from your site.', 'unapp' ); ?></label></p>
+			<p><label><input type="radio" name="layout" value="full" <?php checked( $carried ? $carried['layout'] : 'full', 'full' ); ?>> <strong><?php esc_html_e( 'Full website', 'unapp' ); ?></strong> — <?php esc_html_e( 'Match the live demo with its homepage, supporting pages, menu and blog. Use your own posts and products or add examples at the last step.', 'unapp' ); ?></label></p>
 			<p><label><input type="radio" name="layout" value="one-page" <?php checked( $carried ? $carried['layout'] : 'full', 'one-page' ); ?>> <strong><?php esc_html_e( 'One-page website', 'unapp' ); ?></strong> — <?php esc_html_e( 'A complete homepage with section navigation. Add supporting pages later without rebuilding.', 'unapp' ); ?></label></p>
 			<?php if ( 'shop' === $starter ) : ?><p class="description"><?php esc_html_e( 'Shop needs WooCommerce and its store pages. The compact header leaves room for account and cart controls.', 'unapp' ); ?></p><?php endif; ?>
 		</fieldset>
@@ -556,6 +557,7 @@ function unapp_wizard_render_plugins( $starter, $brand ) {
 			<?php unapp_wizard_brand_fields( $starter, $brand ); ?>
 
 			<div class="unapp-wizard__summary">
+				<?php unapp_sample_choice( $starter ); ?>
 				<h3><?php esc_html_e( 'What happens when you press the button', 'unapp' ); ?></h3>
 				<?php $unapp_page_count = 'one-page' === ( $brand['layout'] ?? '' ) ? 1 : count( $site['pages'] ) + 1; ?>
 				<ul>
@@ -571,7 +573,7 @@ function unapp_wizard_render_plugins( $starter, $brand ) {
 						?>
 					</li>
 					<li><?php echo 'one-page' === ( $brand['layout'] ?? '' ) ? esc_html__( 'A section menu is built for the homepage; supporting pages can be added later', 'unapp' ) : esc_html__( 'A navigation menu is built from those pages', 'unapp' ); ?></li>
-					<li><?php esc_html_e( 'The palette and typeface replace the current Global Styles', 'unapp' ); ?></li>
+					<li><?php esc_html_e( 'The starter replaces Global Styles, including typography, colors, button shapes and spacing', 'unapp' ); ?></li>
 					<li><?php esc_html_e( 'The header and footer take the starter\'s wording', 'unapp' ); ?></li>
 					<li><?php esc_html_e( 'Public contact details replace sample emails and phone numbers where supplied', 'unapp' ); ?></li>
 					<li><?php esc_html_e( 'The front page is pointed at the new home page', 'unapp' ); ?></li>

@@ -5,14 +5,14 @@
  * Inserter: no
  * Categories: unapp, unapp_church, call-to-action
  * Viewport Width: 1400
- * Description: The same section with its heading as the page's h1, for the first section of a page.
+ * Description: Page introduction with a single main heading and editable blocks.
  *
  * @package Unapp
  */
 
 ?>
-<!-- wp:group {"align":"full","className":"is-style-section-gradient","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"blockGap":"0"}},"layout":{"type":"constrained"},"anchor":"give"} -->
-<div class="wp-block-group alignfull is-style-section-gradient" id="give" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70);">
+<!-- wp:group {"align":"full","className":"is-style-section-gradient unapp-opening unapp-page-church","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"blockGap":"0"}},"layout":{"type":"constrained"},"anchor":"give"} -->
+<div class="wp-block-group alignfull unapp-opening unapp-page-church is-style-section-gradient" id="give" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70);">
 <!-- wp:columns {"verticalAlignment":"center","align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}}} -->
 <div class="wp-block-columns are-vertically-aligned-center alignwide">
 <!-- wp:column {"verticalAlignment":"center","width":"62%","style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->

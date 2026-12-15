@@ -28,7 +28,7 @@ on the Starter Sites screen — which would otherwise describe a twice-daily
 request that no longer happens. The header is the switch; there is not a second
 one to remember.
 
-For 2.6.3, the packaged theme's only REQUIRED finding is the external Update
+For 2.7.0, the packaged theme's only REQUIRED finding is the external Update
 URI. Private preview frames produce informational notices. The preview title
 uses WordPress's native document-title hook. Re-check the packaged ZIP whenever
 the updater, preview documents, headers or build script change.
@@ -50,9 +50,9 @@ A live response:
 ```json
 {
 	"slug": "unapp",
-	"version": "2.6.3",
+	"version": "2.7.0",
 	"url": "https://colorlib.com/wp/themes/unapp/",
-	"package": "https://updates.colorlib.com/package/theme/unapp/2.6.3.zip",
+	"package": "https://updates.colorlib.com/package/theme/unapp/2.7.0.zip",
 	"tested": "7.2",
 	"requires": "6.6",
 	"requires_php": "7.4",
@@ -89,13 +89,13 @@ depends on being able to deploy code:
 
 # Upload. Filenames carry the version, so nothing is ever overwritten and no
 # Cloudflare cache purge is needed.
-rclone copyto /tmp/unapp-build/unapp-2.6.3.zip \
-  r2pro:colorlib-downloads/wp/unapp/unapp-2.6.3.zip
+rclone copyto /tmp/unapp-build/unapp-2.7.0.zip \
+  r2pro:colorlib-downloads/wp/unapp/unapp-2.7.0.zip
 
 # In ~/Projects/colorlib-updates: publish the row. This HEAD-checks the package
 # first and refuses to publish a release pointing at a missing or non-zip file.
-node release.mjs --product theme/unapp --version 2.6.3 \
-  --package https://downloads.colorlib.com/wp/unapp/unapp-2.6.3.zip \
+node release.mjs --product theme/unapp --version 2.7.0 \
+  --package https://downloads.colorlib.com/wp/unapp/unapp-2.7.0.zip \
   --url https://colorlib.com/wp/themes/unapp/ \
   --tested 7.2 --requires 6.6 --requires-php 7.4
 ```

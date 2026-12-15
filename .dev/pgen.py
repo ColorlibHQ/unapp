@@ -946,6 +946,23 @@ def band(title, body, buttons_list, *, width="720px", anchor=None):
         gradient="primary-to-accent", text="base", gap="0", elements=GRADIENT_ELEMENTS, anchor=anchor)
 
 
+def enquiry_band(slug, title, body, actions, anchor=None):
+    """Match the closing invitation to the service, retaining both editable actions."""
+    copy = heading(title, size="xx-large") + "\n" + para(body, size="large", color="muted")
+    links = buttons([{k: v for k, v in action.items() if k not in ("color", "bg")} for action in actions],
+                    gap="20", class_name="unapp-starter-actions")
+    if slug in ("home-services", "photographer", "nonprofit"):
+        inside = split(copy, links, left_width="58%", right_width="42%")
+        if slug == "photographer":
+            inside = separator(color="contrast") + "\n" + inside
+        return section_std(inside, bg="surface" if slug != "photographer" else "base", anchor=anchor)
+    if slug == "coach":
+        return section_std(group(copy + "\n" + links, gap="40", bg="surface", radius="36px",
+                                 pad={edge: "50" for edge in ("top", "bottom", "left", "right")}),
+                           anchor=anchor, bg="base")
+    return band(title, body, actions, anchor=anchor)
+
+
 def contact_form(title, email):
     """Whichever form plugin is active, rendered inside a card."""
     return ("<?php\n"

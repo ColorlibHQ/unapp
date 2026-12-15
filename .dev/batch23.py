@@ -74,7 +74,11 @@ for site in SITES:
                          {'text': t(site['secondary']), 'url': home_anchor(site['services_anchor']), 'style': 'outline'}],
                         note=t(site['note']))
     emit('hero', site['name'] + ': introduction', hero)
-    cards = '\n'.join(card(card_title(t(title)) + '\n' + para(t(text), color='muted')) for title, text in site['services'])
+    # Example appointment menu. Keep the service fields in their existing slots.
+    rates = ["From £42 · 60 min", "From £24 · 30 min", "Consultation · 15 min"]
+    cards = '\n'.join(card(card_title(t(title)) + '\n' + para(t(text), color='muted')
+                           + ('\n' + label(t(rates[index])) if slug == 'salon' else ''))
+                      for index, (title, text) in enumerate(site['services']))
     emit('services', site['name'] + ': services', section_std(
         intro(eyebrow_text=t('Our services', 'Section eyebrow label'), title=t(site['services_title']), lead=t(site['services_lead'])) + '\n' + grid(cards, cols=3),
         class_name='unapp-services-' + slug), site['services_anchor'])
@@ -85,11 +89,19 @@ for site in SITES:
     emit('location', site['name'] + ': location and visits', section_std(
         intro(eyebrow_text=t('Plan your visit' if slug == 'salon' else 'Where we work', 'Section eyebrow label'), title=t(site['area_title']), lead=t(site['area'])) + '\n' +
         group(para(t(site['area_note']), color='muted'), layout='constrained', content_size=READ_WIDTH)), slug + '-location')
-    emit('cta', site['name'] + ': contact request', band(t(site['cta_title']), t(site['cta_text']),
+    emit('cta', site['name'] + ': contact request', enquiry_band(slug, t(site['cta_title']), t(site['cta_text']),
          [{'text': t(site['action']), 'url': mailto(site['email'], site['subject']), 'bg': 'base', 'color': 'contrast'},
           {'text': t(site['call']), 'url': tel(site['phone']), 'style': 'outline', 'color': 'base'}]), site['anchor'])
     emit('contact', site['name'] + ': enquiry details', section_std(
-        intro(eyebrow_text=t('Get in touch', 'Section eyebrow label'), title=t(site['cta_title']), lead=t(site['cta_text'])) + '\n' +
+        intro(eyebrow_text=t('Get in touch', 'Section eyebrow label'), title=t({
+            'salon': 'Plan your time in the chair',
+            'cleaning': 'Tell us about your space',
+            'home-services': 'Show us the job',
+        }[slug]), lead=t({
+            'salon': 'Share a little about your hair and the result you have in mind.',
+            'cleaning': 'A few details help us plan a realistic visit and quote.',
+            'home-services': 'A short description helps us plan the right tools and time for your visit.',
+        }[slug])) + '\n' +
         group(contact_form(site['action'], site['email']), layout='constrained', content_size=READ_WIDTH)))
     parts = {
         'home-services': ('hero', 'services', 'location', 'process', 'cta'),

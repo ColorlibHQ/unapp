@@ -5,7 +5,7 @@
  * Inserter: no
  * Categories: unapp, unapp_events, unapp_content
  * Viewport Width: 1400
- * Description: The same section with its heading as the page's h1, for the first section of a page.
+ * Description: Page introduction with a single main heading and editable blocks.
  *
  * @package Unapp
  */
@@ -38,8 +38,19 @@ $unapp_programme = array(
 	),
 );
 ?>
-<!-- wp:group {"align":"full","className":"is-style-section-soft","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"blockGap":"var:preset|spacing|60"}},"layout":{"type":"constrained"},"anchor":"programme"} -->
-<div class="wp-block-group alignfull is-style-section-soft" id="programme" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70);">
+<!-- wp:group {"align":"full","className":"is-style-section-soft unapp-opening unapp-page-events","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"blockGap":"var:preset|spacing|60"}},"layout":{"type":"constrained"},"anchor":"programme"} -->
+<div class="wp-block-group alignfull unapp-opening unapp-page-events is-style-section-soft" id="programme" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70);">
+<!-- wp:columns {"verticalAlignment":"center","align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|60","left":"var:preset|spacing|60"}}}} -->
+<div class="wp-block-columns are-vertically-aligned-center alignwide">
+<!-- wp:column {"verticalAlignment":"center","width":"36%","style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:36%;">
+<!-- wp:image {"width":"100%","aspectRatio":"4/3","sizeSlug":"full","linkDestination":"none","className":"unapp-art-poster"} -->
+<figure class="wp-block-image size-full is-resized unapp-art-poster"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/showcase/conference-poster.svg' ) ); ?>" alt="<?php esc_attr_e( 'Longform conference poster', 'unapp' ); ?>" style="aspect-ratio:4/3;width:100%;height:auto"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column {"verticalAlignment":"center","width":"64%","style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:64%;">
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained","contentSize":"680px"}} -->
 <div class="wp-block-group">
 <!-- wp:paragraph {"align":"center","textColor":"primary","fontFamily":"heading","fontSize":"small","style":{"typography":{"fontWeight":"600","letterSpacing":"0.12em","textTransform":"uppercase"}}} -->
@@ -53,6 +64,10 @@ $unapp_programme = array(
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained","contentSize":"760px"}} -->
 <div class="wp-block-group">
 <?php foreach ( $unapp_programme as $unapp_slot ) : ?>

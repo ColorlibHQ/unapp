@@ -43,7 +43,7 @@ try {
 	update_option( 'show_on_front', 'page' );
 	update_option( 'page_on_front', $created['home'] );
 	update_option( 'page_for_posts', $created['blog'] );
-	update_option( UNAPP_STARTER_OPTION, array( 'slug' => $slug, 'pages' => $created, 'layout' => 'full', 'profile' => false, 'time' => time(), 'rebuilt' => UNAPP_VERSION, 'menu_hash' => unapp_starter_post_fingerprint( (int) get_option( UNAPP_STARTER_NAV_OPTION ) ) ) );
+	update_option( UNAPP_STARTER_OPTION, array( 'slug' => $slug, 'journal' => true, 'pages' => $created, 'layout' => 'full', 'profile' => false, 'time' => time(), 'rebuilt' => UNAPP_VERSION, 'menu_hash' => unapp_starter_post_fingerprint( (int) get_option( UNAPP_STARTER_NAV_OPTION ) ) ) );
 	update_option( UNAPP_SETUP_OPTION, array( 'home' => $created['home'], 'blog' => $created['blog'], 'version' => UNAPP_VERSION, 'time' => time() ) );
 	delete_option( UNAPP_OFFER_OPTION );
 	$wpdb->query( 'COMMIT' );

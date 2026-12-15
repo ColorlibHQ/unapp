@@ -75,12 +75,9 @@ function unapp_prepare_starter( $site ) {
 			return $result;
 		}
 	}
-	$variation = unapp_compose_variation( $site['colors'] ?? '', $site['type'] ?? '' );
-	if ( ! $variation ) {
-		$file = get_theme_file_path( 'styles/' . ( $site['style'] ?? '' ) . '.json' );
-		if ( ! is_file( $file ) || ! is_array( wp_json_file_decode( $file, array( 'associative' => true ) ) ) ) {
-			return new WP_Error( 'unapp_missing_style', __( 'The starter style could not be loaded.', 'unapp' ) );
-		}
+	$variation = unapp_starter_variation( $site );
+	if ( ! is_array( $variation ) ) {
+		return new WP_Error( 'unapp_missing_style', __( 'The starter style could not be loaded.', 'unapp' ) );
 	}
 	return $prepared;
 }
@@ -142,6 +139,11 @@ function unapp_apply_starter_site( $slug, $brand = array(), $request_id = '' ) {
 		$site = $draft['site'];
 		$prepared = $draft['pages'];
 		$business = $draft['business'];
+		$samples  = ! empty( $brand['include_samples'] ) ? unapp_prepare_samples( $slug ) : array();
+		if ( is_wp_error( $samples ) ) {
+			return $samples;
+		}
+		unset( $brand['include_samples'] );
 
 		foreach ( array( 'show_on_front', 'page_on_front', 'page_for_posts', UNAPP_STARTER_OPTION, UNAPP_SETUP_OPTION, UNAPP_OFFER_OPTION, UNAPP_STARTER_NAV_OPTION, 'blogname', 'blogdescription', 'theme_mods_' . get_option( 'stylesheet' ), 'unapp_business_details' ) as $name ) {
 			$options[ $name ] = get_option( $name, null );
@@ -162,6 +164,15 @@ function unapp_apply_starter_site( $slug, $brand = array(), $request_id = '' ) {
 				if ( get_option( 'unapp_business_details' ) !== $business ) {
 					$result = new WP_Error( 'unapp_starter_save', __( 'The public contact details could not be saved.', 'unapp' ) );
 				}
+			}
+		}
+		if ( ! is_wp_error( $result ) && $samples ) {
+			if ( $kses_active ) {
+				kses_init_filters();
+			}
+			$added = unapp_add_samples( $samples, $new );
+			if ( is_wp_error( $added ) ) {
+				$result = $added;
 			}
 		}
 		if ( ! is_wp_error( $result ) ) {

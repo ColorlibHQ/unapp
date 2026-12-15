@@ -229,6 +229,10 @@ function unapp_block_styles() {
 			'unapp-marquee__track'   => 'pattern-layouts',
 			'unapp-sticky'           => 'pattern-layouts',
 			'unapp-starter-hero'     => 'starter',
+			'unapp-opening'          => 'starter-pages',
+			'unapp-header-panel'     => 'starter',
+			'unapp-header-rule'      => 'starter',
+			'unapp-header-ticket'    => 'starter',
 			'unapp-header-masthead'  => 'starter',
 			'unapp-header-studio'    => 'starter',
 			'unapp-header-store'     => 'starter',
@@ -728,6 +732,8 @@ require get_parent_theme_file_path( 'inc/front-page-setup.php' );
 require get_parent_theme_file_path( 'inc/content.php' );
 require get_parent_theme_file_path( 'inc/starter-sites.php' );
 require get_parent_theme_file_path( 'inc/starter-finder.php' );
+require get_parent_theme_file_path( 'inc/starter-design.php' );
+require get_parent_theme_file_path( 'inc/starter-samples.php' );
 require get_parent_theme_file_path( 'inc/starter-import.php' );
 require get_parent_theme_file_path( 'inc/starter-history.php' );
 require get_parent_theme_file_path( 'inc/starter-preview.php' );

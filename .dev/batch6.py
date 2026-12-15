@@ -178,3 +178,46 @@ write_pattern("docs-topics", title="Documentation topics", cats="unapp, unapp_co
               desc="A grid of help-centre categories with icons.",
               body=body, php_prelude=prelude)
 print("batch 6 written")
+
+# Preserve the inherited archive query, pagination and empty state in each view.
+from pathlib import Path
+
+grid_source = (Path(THEME) / "patterns/hidden-posts-grid.php").read_text()
+query = grid_source.split("\n?>\n", 1)[1].strip()
+photo_story = group(
+    '<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"4/3"} /-->\n'
+    '<!-- wp:post-terms {"term":"category","fontSize":"small"} /-->\n'
+    '<!-- wp:post-title {"isLink":true,"level":2,"fontSize":"x-large"} /-->\n'
+    '<!-- wp:post-date {"fontSize":"small"} /-->', layout="default", gap="20")
+for layout, title, inside, mode in (
+    ("rows", "Journal with illustrated rows", row_inner.replace('"level":3', '"level":2'), '{"type":"default"}'),
+    ("gallery", "Two-column photo journal", photo_story, '{"type":"grid","columnCount":2}'),
+):
+    start = query.index("<!-- wp:post-template ")
+    end = query.index("<!-- /wp:post-template -->")
+    body = (query[:start] + '<!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":'
+            + mode + '} -->\n' + inside + '\n' + query[end:])
+    write_pattern("hidden-posts-" + layout, title=title, cats="query", inserter=False,
+                  keywords="journal", desc=title + " with pagination.", body=body)
+
+write_pattern("hidden-journal", title="Starter archive", cats="query", inserter=False,
+              keywords="journal", desc="Inherit the current archive query and starter layout.",
+              body=pattern_ref("<?php echo esc_attr( unapp_starter_journal()['pattern'] ); ?>"))
+write_pattern("hidden-journal-heading", title="Starter journal title", cats="query", inserter=False,
+              keywords="journal", desc="The blog title for the selected starter.",
+              body="<?php echo unapp_journal_heading( unapp_starter_journal() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped in the block builder. ?>")
+
+# Distinct single-post openings. Keep the same author, date and reading time.
+meta = pattern_ref("unapp/hidden-post-meta")
+photo = '<!-- wp:post-featured-image {"aspectRatio":"16/9","align":"wide"} /-->'
+title = '<!-- wp:post-terms {"term":"category","textAlign":"center"} /-->\n<!-- wp:post-title {"textAlign":"center","level":1} /-->'
+byline = group(title + "\n" + meta, gap="30", content_size="800px")
+standard = byline + '\n<!-- wp:post-featured-image {"aspectRatio":"16/9","align":"wide","style":{"border":{"radius":"16px"}}} /-->'
+feature = split(title + "\n" + meta, '<!-- wp:post-featured-image {"aspectRatio":"4/3","style":{"border":{"radius":"12px"}}} /-->',
+                left_width="55%", right_width="45%")
+write_pattern("hidden-story", title="Article opening", cats="posts", keywords="journal", inserter=False,
+              desc="A title, byline and featured image in the starter’s journal layout.",
+              php_prelude="$unapp_view = unapp_starter_journal()['pattern'];",
+              body=("<?php if ( 'unapp/hidden-posts-gallery' === $unapp_view ) : ?>\n" + photo + "\n" + byline +
+                    "\n<?php elseif ( 'unapp/hidden-posts-rows' === $unapp_view && has_post_thumbnail() ) : ?>\n" + feature +
+                    "\n<?php else : ?>\n" + standard + "\n<?php endif; ?>"))

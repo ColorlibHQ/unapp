@@ -213,19 +213,19 @@
 		aspect-ratio: 1.1 !important;
 	}
 
-	:is(.unapp-services-home-services, .unapp-course-list) {
+	:is(.unapp-services-home-services, .unapp-course-list):not(.unapp-opening) {
 		display: grid;
 		grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
 		gap: var(--wp--preset--spacing--50);
 		padding-inline: max(24px, (100% - 1200px) / 2);
 	}
 
-	:is(.unapp-services-home-services, .unapp-course-list) > .wp-block-group {
+	:is(.unapp-services-home-services, .unapp-course-list):not(.unapp-opening) > .wp-block-group {
 		width: 100%;
 		margin-top: 0;
 	}
 
-	:is(.unapp-services-home-services, .unapp-course-list) > .wp-block-group:first-child > * {
+	:is(.unapp-services-home-services, .unapp-course-list):not(.unapp-opening) > .wp-block-group:first-child > * {
 		text-align: start;
 	}
 
@@ -340,5 +340,11 @@
 
 	.unapp-hero-salon .wp-block-image img {
 		border-radius: 50% 50% 0 0 !important;
+	}
+}
+
+@media (min-width: 782px) {
+	.unapp-services-salon .unapp-grid-3 > .wp-block-group {
+		grid-template-columns: 2fr 3fr 1.5fr;
 	}
 }

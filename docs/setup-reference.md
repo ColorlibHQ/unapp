@@ -21,6 +21,25 @@ Choose **Continue** to see your selected sections, name, details, colors and mai
 
 Previewing leaves the live site unchanged. Build only when the choices look right.
 
+<h3 id="samples">Try the full demo on a test site</h3>
+
+Choose **Quick setup** on a starter card or use the final wizard screen. Check **Include demo content** only if you want to publish example posts. Setup downloads photos for the chosen starter from colorlibhub.com into Media. The preview uses your current posts and products until you build.
+
+![Shop starter with Quick setup expanded and Include demo content selected](images/reference/quick-setup.webp)
+
+**Publish starter site** uses your current site name and replaces your homepage, menu, styles, header and footer.
+
+![Salon setup summary listing selected sections, new pages and site changes before publishing](images/reference/guided-setup.webp)
+
+In guided setup, review the changes below the preview before choosing **Build my site**.
+
+- Each starter includes two or six example posts. Existing items with matching slugs and previously imported examples are skipped. Existing content, including the default welcome post, can also appear in the lists.
+- Shop requires WooCommerce. Its six example products use your store currency and are out of stock. Stores that hide out-of-stock items will hide them. Replace the example prices and product details before enabling sales.
+- Go to **Appearance → Finish your website** to review demo posts and products. Select examples to edit or trash in WordPress. Check all example contact details, service prices and claims before sharing.
+- **Undo this setup** restores the previous design and moves the new examples and pages to Trash, or to drafts when Trash is disabled. Editing imported content can disable Undo. Photos and categories stay available for reuse. If a download fails, retry or build without samples.
+
+Change typography, spacing and buttons in **Appearance → Editor → Styles**. Edit individual page introductions, image blocks and checklists in **Pages**. Use **Editor → Templates** for the blog, archives and single posts. Previously saved custom templates take precedence.
+
 
 
 <details class="doc-details"><summary>How selection and preview behave</summary>

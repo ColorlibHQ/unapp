@@ -27,11 +27,19 @@ def compose(slug, name, parts):
 
 
 def enquiry(slug, name, title, text, action, email, phone, subject, anchor):
-    emit(slug, 'cta', name + ': get in touch', band(t(title), t(text),
+    emit(slug, 'cta', name + ': get in touch', enquiry_band(slug, t(title), t(text),
          [{'text': t(action), 'url': mailto(email, subject), 'bg': 'base', 'color': 'contrast'},
           {'text': t('Talk it through'), 'url': tel(phone), 'style': 'outline', 'color': 'base'}]), anchor)
     emit(slug, 'contact', name + ': enquiry details', section_std(
-        intro(eyebrow_text=t('Get in touch', 'Section eyebrow label'), title=t(title), lead=t(text)) + '\n' +
+        intro(eyebrow_text=t('Get in touch', 'Section eyebrow label'), title=t({
+            'coach': 'Start a conversation',
+            'photographer': 'Commission a series',
+            'nonprofit': 'Get in touch with the team',
+        }[slug]), lead=t({
+            'coach': 'Tell me where you feel stuck. We can work out whether a session would help.',
+            'photographer': 'A rough brief is welcome, even if the shoot dates are still open.',
+            'nonprofit': 'Tell us how we can help or what you would like to contribute.',
+        }[slug])) + '\n' +
         group(contact_form(action, email), layout='constrained', content_size=READ_WIDTH)))
 
 

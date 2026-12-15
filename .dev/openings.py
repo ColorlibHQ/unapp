@@ -5,8 +5,8 @@ heading is the page's h1. The sections that open inner pages also appear
 further down other pages — church-story opens About and sits third on Plan
 your visit — so the section itself has to stay an h2. Each one listed here
 gets a hidden twin, `unapp/<slug>-h1`, whose first heading is level 1 and
-looks exactly as the h2 did. Starter definitions and page starters put the
-twin first.
+opens the page. starter_pages.py adds industry-specific compositions after
+the heading is promoted.
 
 Derived from the finished pattern file, so it runs after the grounds are
 applied (apply_grounds.py calls it last) and follows every later change to
@@ -15,6 +15,7 @@ the section, including hand-written ones such as pricing.php.
 import json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from starter_pages import page_opening
 from pgen import THEME, heading, h1  # noqa: E402
 
 OPENINGS = [
@@ -117,13 +118,13 @@ def write_variant(slug):
     head = re.sub(r"^ \* Title: .*$", f" * Title: {title} (opening a page)", head, count=1, flags=re.M)
     head = re.sub(r"^ \* Slug: .*$", f" * Slug: unapp/{slug}{SUFFIX}", head, count=1, flags=re.M)
     head = re.sub(r"^ \* Description: .*$",
-                  " * Description: The same section with its heading as the page's h1, for the first section of a page.",
+                  " * Description: Page introduction with a single main heading and editable blocks.",
                   head, count=1, flags=re.M)
     head = re.sub(r"^ \* Keywords: .*\n", "", head, count=1, flags=re.M)
     if " * Inserter: no" not in head:
         head = head.replace(" * Categories:", " * Inserter: no\n * Categories:", 1)
     out = os.path.join(THEME, "patterns", slug + SUFFIX + ".php")
-    open(out, "w").write(head + promote(body))
+    open(out, "w").write(head + page_opening(slug, promote(body)))
 
 
 def main():

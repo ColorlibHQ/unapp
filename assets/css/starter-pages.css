@@ -1,0 +1,185 @@
+/* Only page openings load this sheet. All content is made of core blocks. */
+.unapp-opening h1 {
+	text-wrap: balance;
+	overflow-wrap: anywhere;
+}
+
+.unapp-opening .unapp-aside {
+	padding-block-start: 1.25rem;
+	border-top: 1px solid var(--wp--preset--color--border);
+}
+
+.unapp-opening .unapp-brief {
+	box-sizing: border-box;
+	border-inline-start: .25rem solid var(--wp--preset--color--primary);
+}
+
+.unapp-art-plate img {
+	border-radius: 50%;
+}
+
+.unapp-art-arch img {
+	border-radius: 50% 50% 0 0;
+}
+
+.unapp-art-print {
+	padding: .75rem .75rem 2rem;
+	background: var(--wp--preset--color--base);
+	box-shadow: var(--wp--preset--shadow--card);
+	transform: rotate(-2deg);
+}
+
+.unapp-art-slice img {
+	clip-path: polygon(12% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.unapp-page-cleaning .unapp-art-inset img,
+:is(.unapp-page-cleaning, .unapp-page-medical, .unapp-page-coach) .unapp-brief {
+	border: 0;
+	border-radius: 2rem;
+}
+
+:is(.unapp-page-portfolio, .unapp-page-agency, .unapp-page-fitness, .unapp-page-events,
+.unapp-page-home-services, .unapp-page-finance, .unapp-page-nonprofit, .unapp-page-shop,
+.unapp-page-photographer, .unapp-page-coach) :is(h1, p.has-text-align-center) {
+	text-align: start;
+}
+
+.unapp-page-blog .is-style-card {
+	border-block: 3px double currentColor;
+	border-radius: 0 !important;
+}
+
+.unapp-page-restaurant .unapp-aside,
+.unapp-page-salon .unapp-brief {
+	text-align: center;
+	border-block: 1px solid var(--wp--preset--color--primary);
+	border-inline: 0;
+	padding-block: 1.25rem;
+}
+
+.unapp-page-salon .unapp-brief ul {
+	text-align: start;
+}
+
+.unapp-page-events .unapp-brief,
+.unapp-page-events .unapp-aside {
+	border: 2px dashed var(--wp--preset--color--primary);
+	padding: 1.5rem;
+}
+
+.unapp-page-finance .unapp-aside,
+.unapp-page-realestate .unapp-aside {
+	border-top: .25rem solid var(--wp--preset--color--primary);
+}
+
+.unapp-page-medical .unapp-aside,
+.unapp-page-education .unapp-aside,
+.unapp-page-saas .unapp-aside {
+	padding: 1.25rem;
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: 1rem;
+}
+
+.unapp-page-home-services .unapp-brief,
+.unapp-page-agency .unapp-aside {
+	border-top: .4rem solid currentColor;
+	border-inline: 0;
+}
+
+.unapp-page-photographer .unapp-brief {
+	border: 1px solid currentColor;
+}
+
+.unapp-page-coach .unapp-grid-3 > .wp-block-group {
+	border-width: 0;
+	border-top: 2px solid var(--wp--preset--color--primary);
+	border-radius: 0 !important;
+}
+
+.unapp-page-nonprofit .unapp-grid-3 > .wp-block-group {
+	border-bottom: .35rem solid var(--wp--preset--color--primary);
+}
+
+.unapp-index-fitness-schedule .wp-block-table thead {
+	background: var(--wp--preset--color--contrast);
+	color: var(--wp--preset--color--base);
+}
+
+.unapp-index-fitness-schedule tbody tr:nth-child(even) {
+	background: var(--wp--preset--color--base);
+}
+
+@media (min-width: 782px) {
+	:is(.unapp-index-portfolio-work, .unapp-index-agency-case-study, .unapp-index-fitness-schedule,
+	.unapp-index-realestate-listings) > .wp-block-group:first-child {
+		max-width: var(--wp--style--global--wide-size);
+	}
+
+	:is(.unapp-index-portfolio-work, .unapp-index-agency-case-study, .unapp-page-photographer, .unapp-index-fitness-schedule) h1 {
+		font-size: clamp(3rem, 6vw, 6rem) !important;
+		line-height: 1.03 !important;
+	}
+
+	.unapp-index-portfolio-work .wp-block-columns:nth-child(even) > .wp-block-column:first-child,
+	.unapp-index-portfolio-work .wp-block-columns:nth-child(odd) > .wp-block-column:last-child {
+		flex-grow: 1.65;
+	}
+
+	.unapp-index-portfolio-work .wp-block-columns {
+		align-items: end !important;
+	}
+
+	.unapp-index-photographer-work .unapp-grid-3 {
+		grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+	}
+
+	.unapp-index-photographer-work .unapp-grid-3 > :first-child {
+		grid-column: 1 / -1;
+	}
+
+	.unapp-index-photographer-work .unapp-grid-3 > :first-child img {
+		aspect-ratio: 2.4 !important;
+	}
+
+	.unapp-index-realestate-listings .unapp-grid-4 {
+		grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+	}
+
+	.unapp-page-church .unapp-art-arch,
+	.unapp-page-salon .unapp-art-arch {
+		max-width: 23rem;
+		margin-inline: auto;
+	}
+
+	.unapp-page-restaurant .wp-block-columns:first-child {
+		max-width: 940px;
+	}
+
+	.unapp-page-shop .wp-block-details {
+		max-width: 900px;
+	}
+
+	.unapp-page-photographer .unapp-art-portrait img {
+		aspect-ratio: 1 !important;
+	}
+}
+
+@media (max-width: 781px) {
+	.unapp-opening > .wp-block-columns:first-child {
+		gap: 1.5rem;
+	}
+
+	.unapp-opening :is(.unapp-art-print, .unapp-art-plate, .unapp-art-poster, .unapp-art-portrait) {
+		max-width: 16rem;
+		margin-inline: auto;
+	}
+
+	.unapp-opening :is(.unapp-art-portrait, .unapp-art-arch, .unapp-art-slice) img {
+		aspect-ratio: 1.65 !important;
+	}
+
+	.unapp-art-print {
+		transform: none;
+	}
+}

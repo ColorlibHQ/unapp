@@ -334,6 +334,7 @@ function unapp_render_finish_screen() {
 	?>
 	<div class="wrap unapp-finish">
 		<h1><?php esc_html_e( 'Finish your website', 'unapp' ); ?></h1>
+		<?php unapp_sample_review(); ?>
 		<p><?php esc_html_e( 'Your next steps, all in one place. Edit with WordPress, then return here whenever you are ready to continue.', 'unapp' ); ?></p>
 		<?php if ( ! empty( $notice['error'] ) ) : ?><div class="notice notice-error"><p><?php echo esc_html( $notice['error'] ); ?></p></div><?php elseif ( is_array( $notice ) ) : ?><div class="notice notice-success"><p><?php /* translators: 1: updated buttons, 2: customized buttons preserved. */ printf( esc_html__( 'Main action saved. %1$d buttons updated; %2$d customized buttons kept.', 'unapp' ), (int) $notice['updated'], (int) $notice['kept'] ); ?></p></div><?php endif; ?>
 		<section class="unapp-finish__next"><h2><?php esc_html_e( 'Next step', 'unapp' ); ?></h2><p><a class="button button-primary button-hero" href="<?php echo esc_url( $next[1] ); ?>"><?php echo esc_html( $next[0] ); ?></a></p>

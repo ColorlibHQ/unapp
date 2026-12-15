@@ -34,6 +34,9 @@ function unapp_starter_post_fingerprint( $id ) {
 	ksort( $post );
 	$meta = get_post_meta( $id );
 	unset( $meta['_edit_lock'], $meta['_edit_last'] );
+	if ( isset( $meta['_unapp_sample'] ) ) {
+		$meta['_unapp_terms'] = wp_get_object_terms( $id, get_object_taxonomies( $post['post_type'] ), array( 'fields' => 'tt_ids', 'orderby' => 'term_id' ) );
+	}
 	ksort( $meta );
 	return hash( 'sha256', wp_json_encode( array( $post, $meta ) ) );
 }
@@ -79,7 +82,7 @@ function unapp_restore_starter_state( $before, $new, $options ) {
 	}
 	foreach ( $new as $id => $type ) {
 		// With Trash disabled, retain a draft rather than permanently delete a page.
-		$saved = 'page' === $type
+		$saved = in_array( $type, array( 'page', 'post', 'product' ), true )
 			? ( EMPTY_TRASH_DAYS ? wp_trash_post( $id ) : wp_update_post( array( 'ID' => $id, 'post_status' => 'draft' ), true ) )
 			: wp_delete_post( $id, true );
 		$restored = $restored && $saved && ! is_wp_error( $saved );
@@ -119,7 +122,17 @@ function unapp_starter_can_undo() {
 		}
 	}
 	foreach ( $record['after_options'] as $name => $value ) {
-		if ( ! unapp_starter_options_equal( get_option( $name, null ), $value ) ) {
+		$current = get_option( $name, null );
+		// The first front-end view caches a missing Custom CSS post. This
+		// sentinel is not a user edit. A real CSS post must still block Undo.
+		if ( 'theme_mods_' . get_stylesheet() === $name && ! isset( $value['custom_css_post_id'] )
+			&& is_array( $current ) && -1 === ( $current['custom_css_post_id'] ?? null ) ) {
+			unset( $current['custom_css_post_id'] );
+			if ( null === $value && ! $current ) {
+				$current = null;
+			}
+		}
+		if ( ! unapp_starter_options_equal( $current, $value ) ) {
 			return new WP_Error( 'unapp_undo_changed', __( 'Pages or design settings have changed since setup. Undo is unavailable to protect your edits. Use page and style revisions to restore individual changes.', 'unapp' ) );
 		}
 	}
@@ -197,7 +210,7 @@ function unapp_render_starter_undo() {
 		<?php if ( is_wp_error( $allowed ) ) : ?>
 			<p><?php echo esc_html( $allowed->get_error_message() ); ?></p>
 		<?php else : ?>
-			<p><?php echo 'pages' === ( $record['kind'] ?? '' ) ? esc_html__( 'Restore the one-page page list and previous menu. Newly added pages move to the Trash or become drafts. Later page or menu edits prevent Undo.', 'unapp' ) : esc_html__( 'Restore the previous design, menu, branding and front-page settings. New starter pages move to the Trash; older pages stay in place. If Trash is disabled, new pages become drafts. Undo becomes unavailable after you edit the new pages or design.', 'unapp' ); ?></p>
+			<p><?php echo 'pages' === ( $record['kind'] ?? '' ) ? esc_html__( 'Restore the one-page page list and previous menu. Newly added pages move to the Trash or become drafts. Later page or menu edits prevent Undo.', 'unapp' ) : esc_html__( 'Restore the previous design, menu, branding and front-page settings. New pages, example posts and products move to the Trash or become drafts if Trash is disabled. Media and categories stay available. Editing imported content or the design disables Undo.', 'unapp' ); ?></p>
 			<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
 				<?php wp_nonce_field( 'unapp_undo_starter' ); ?>
 				<input type="hidden" name="action" value="unapp_undo_starter">

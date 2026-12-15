@@ -5,7 +5,7 @@
  * Inserter: no
  * Categories: unapp, unapp_proof, testimonials, featured
  * Viewport Width: 1400
- * Description: The same section with its heading as the page's h1, for the first section of a page.
+ * Description: Page introduction with a single main heading and editable blocks.
  *
  * @package Unapp
  */

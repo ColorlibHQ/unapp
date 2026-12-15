@@ -3,7 +3,7 @@ Contributors: colorlib
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.6.3
+Stable tag: 2.7.0
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Tags: blog, one-column, rtl-language-support, wide-blocks, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-site-editing, style-variations, template-editing, threaded-comments, translation-ready
@@ -90,7 +90,7 @@ The wizard's optional homepage section picker lets you omit unneeded sections wh
 
 Appearance → Finish your website is the return point after setup: business details, branding, homepage editing, contact forms and launch checks, with a suggested next step. Its main-action selector connects generated header, hero and closing buttons to calls, email, bookings, quotes or your WooCommerce Shop page. It preserves secondary links and directly edited buttons. Call/email actions follow Business profile updates; Keep starter buttons restores original actions. All editing remains native to WordPress.
 
-Full website matches the live demo layout, including supporting pages and a Blog page. Choose One-page website for section navigation. The theme uses your own posts and products. Optional sample imports are available at https://docs.colorlib.com/unapp/starters/#sample-content. Colors, fonts, location, services and opening hours are optional; Shop still requires WooCommerce and its store pages.
+Full website matches the live demo layout, including supporting pages and a Blog page. Choose One-page website for section navigation. The theme uses your own posts and products by default. On a test site, choose Include demo content in Quick setup or the final wizard step to publish example posts and download photos from colorlibhub.com. Shop adds six out-of-stock products priced in the store currency. Review examples in Finish your website. Undo retains media and categories. Colors, fonts, location, services and opening hours are optional; Shop still requires WooCommerce and its store pages.
 
 Appearance → Business profile updates shared public details created by the wizard on the current starter's pages and footer. Directly edited fields, older pages and other demo copy are preserved. Review your content before launch. Add supporting pages later without rebuilding your homepage or design. An untouched starter menu expands automatically; custom menus stay intact. The latest page addition has a guarded Undo under Starter Sites.
 
@@ -125,6 +125,11 @@ Yes. Every section is a pattern: open the block inserter, choose the Patterns ta
 They are simple SVGs drawn for this theme — invented brand names for the logo cloud and duotone silhouettes for the team and testimonials. Nothing is licensed from a third party, so replace them with your own at any time.
 
 == Changelog ==
+
+= 2.7.0 =
+* Give all 19 starters their own site styles, headers, footers and blog layouts. Refresh 59 supporting pages and the starter previews.
+* Choose Quick setup or guided setup. Optionally publish illustrated example posts and, for Shop, out-of-stock WooCommerce products. Leave the checkbox clear to keep your own content.
+* Review examples from Finish your website. Undo keeps downloaded images and categories. Existing sites keep their saved layouts.
 
 = 2.6.3 =
 

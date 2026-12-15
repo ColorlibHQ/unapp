@@ -4,9 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-**Unapp 2.6.2** is a Colorlib WordPress block theme with **nineteen free starter sites** and 310 pattern files (232 available in the inserter; 78 hidden, including 64 page openings). It uses native WordPress blocks, the Site Editor and theme.json, without a page-builder dependency. Requirements are WordPress 6.6+ and PHP 7.4+; repository: github.com/ColorlibHQ/unapp. The companion Starter Library is version 1.1.0 and remains optional.
+**Unapp** is a Colorlib WordPress block theme with **nineteen free starter sites** and 321 pattern files (238 available in the inserter, 83 hidden, including 64 page openings). It uses native WordPress blocks, the Site Editor and theme.json, without a page-builder dependency. Requirements are WordPress 6.6+ and PHP 7.4+; repository: github.com/ColorlibHQ/unapp. The companion Starter Library is version 1.1.0 and remains optional.
 
-Setup includes a niche finder, one-page/full-site choices, personalized preview, shared business details and service cards, main-action selection, guided page/image editing, section swaps with Undo, and optional launch recommendations. See README.md and docs/getting-started.md for current behavior. This is a WordPress theme; static HTML-template publishing instructions do not apply.
+Setup includes a niche finder, optional demo content, one-page/full-site choices, personalized preview, shared business details and service cards, main-action selection, guided page/image editing, section swaps with Undo, and optional launch recommendations. See README.md and docs/getting-started.md for current behavior. This is a WordPress theme; static HTML-template publishing instructions do not apply.
 
 Requires WP 6.6+ (theme.json v3, section styles); tested on WP 7.2. No build step, no npm, no SCSS — every file is committed as-is.
 
@@ -125,4 +125,4 @@ Useful checks with it: `wp eval 'echo do_blocks("<!-- wp:pattern {\"slug\":\"una
 4. Regenerate `languages/unapp.pot` and `screenshot.png` if strings or the hero changed.
 
 5. Publish the immutable ZIPs to GitHub and R2, then update both native feed entries with the existing update service. Verify a real upgrade from the previous release and preserve owners' auto-update preferences. Reuse the published ZIP bytes for every distribution channel; a fresh ZIP build can differ in directory timestamps even when all packaged files are identical.
-6. Refresh every demo, screenshot and public catalogue entry from `.dev/export-catalog.php`; verify supporting-page links and the update host's demo monitoring. See `docs/releases/2.6.3.md` for the latest rollout and `docs/releases/2.6.0.md` for the starter inventory.
+6. Refresh every demo, screenshot and public catalogue entry from `.dev/export-catalog.php`; verify supporting-page links and the update host's demo monitoring. See `docs/releases/2.7.0.md` for the latest rollout and `docs/releases/2.6.0.md` for the starter inventory.

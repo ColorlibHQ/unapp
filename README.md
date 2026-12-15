@@ -84,14 +84,20 @@ Every section is built from the same measurements, held in one place (`.dev/pgen
 
 Spacing that is not on the scale is refused at build time, sections alternate their ground by role (explanation on the page ground; proof, prices, answers and contact on the tinted one), and where two same-ground sections meet a hairline seam separates them. The repository audits check heading structure, section-ground rhythm, contact destinations and text contrast across all palettes. Browser keyboard regressions run in CI; see `.dev/README.md` for the commands.
 
+## Starter designs and examples
+
+New setups carry typography, navigation, button shapes and spacing through the whole site. Supporting pages use editable WordPress blocks. Journals use illustrated rows, photo galleries or grids. Change the look in **Appearance → Editor → Styles**.
+
+**Quick setup** applies a full site with your current branding. On a private test site, opt into **Include demo content** to publish illustrated example posts and, for Shop, out-of-stock products. This option fetches the selected photographs from colorlibhub.com. See [sample content and recovery](docs/setup-reference.md#samples).
+
 ## Highlights
 
 - **Complete landing page on activation** – a real "Home" page (editable page content, *Page (No Title)* template) and a "Blog" page are created and assigned in Settings → Reading; this happens automatically only on a fresh install, and a site with existing content gets a one-click notice instead. Gradient hero with product screenshot, services grid, image & text, features around a phone, animated stats, screenshot gallery (core lightbox), pricing table, team, latest posts, call to action and contact cards.
-- **232 inserter patterns and 19 niche starter sites**, grouped into native inserter categories (Heroes, Features, Social proof, Pricing, Calls to action, Content & blog, Company, Utility, Portfolio, Church, Fitness, Finance, Blog & magazine, Full pages).
+- **238 inserter patterns and 19 niche starter sites**, grouped into native inserter categories (Heroes, Features, Social proof, Pricing, Calls to action, Content & blog, Company, Utility, Portfolio, Church, Fitness, Finance, Blog & magazine, Full pages).
 - **Section styles** for Group/Columns/Column: Card, Soft background, Dark, Gradient, Frosted glass, Outline, Elevated. **Block styles**: List (Checklist, Dashed, Numbered steps, Two columns), Image (Device frame, Browser frame, Framed), Quote (Testimonial card), Details (FAQ card), Table (Comparison), Separator (Gradient line), Button (Text link with arrow), Columns (Divided).
 - **Mix-and-match styles**: 12 colour palettes × 5 typography presets = 60 combinations, plus 12 curated looks. Colour and typography are separate partials in `styles/colors/` and `styles/typography/`.
-- **Performance**: The default design uses system body text and one local Poppins weight. Bundled photos have responsive sources. Block styles load on demand. See the [WordPress 7.2 mobile comparison](https://colorlib.com/wp/free-wordpress-themes/#mobile-comparison) and [release validation](https://github.com/ColorlibHQ/unapp/blob/master/docs/releases/2.6.3.md).
-- **Security**: escaped pattern output and direct-file guards. Fonts and images are local; automatic update checks make the documented requests described in `docs/updates.md`.
+- **Performance**: The default design uses system body text and one local Poppins weight. Bundled photos have responsive sources. Block styles load on demand. See the [WordPress 7.2 mobile comparison](https://colorlib.com/wp/free-wordpress-themes/#mobile-comparison) and [release validation](https://github.com/ColorlibHQ/unapp/blob/master/docs/releases/2.7.0.md).
+- **Security**: escaped pattern output and direct-file guards. Fonts and theme images are local. Optional demo imports download photos to Media. Automatic update checks are documented in `docs/updates.md`.
 
 ## Requirements
 
