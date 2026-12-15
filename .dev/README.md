@@ -290,3 +290,13 @@ UNAPP_CATALOG_OUTPUT=/tmp/unapp-catalog.json wp --skip-themes --skip-plugins eva
 ```
 
 The Colorlib documentation and product catalogue use this manifest. The preview exporter, catalog and demo publisher share the allowlist and example titles in `demo-sites.php`. Keep that file alongside the CLI scripts when running them outside this checkout. Keep all demo URLs, screenshot names and finder keywords in sync; do not maintain a separate hand-counted list. `.dev/publish-demo.php` refreshes only allowlisted Colorlibhub Unapp demos, preserves existing page IDs and requires a private backup directory in `UNAPP_DEMO_BACKUP`. It is an operator tool, excluded from release ZIPs. Never run it on customer sites. See [the 2.6.0 release record](../docs/releases/2.6.0.md) for publishing and verification.
+
+### Release checks shared with other Colorlib themes
+
+1. Export each theme’s catalog from the release commit. Use its version, pattern count, demo URLs and screenshot keys in the docs and landing page. Verify the old version and save page IDs, product IDs, URLs and private backups before touching a demo.
+2. Build the installable ZIP once. Compare its contents with a clean build. Upload the same bytes to the versioned download and GitHub, verify SHA-256, then publish the release row for that product only. Leave site owners in control of automatic updates.
+3. Exercise the live WordPress updater from the previous release with auto-updates off and on. Compare saved content, navigation, templates, Global Styles and preferences. Check the public download and native package URL against the same hash.
+4. Use a theme-specific allowlist and importer for demos. Verify page URLs and product IDs after the refresh. Compare fresh installations at phone and desktop widths using the same sample data. Capture screenshots only after the new version is visible.
+5. Update all three catalogs. Refresh the theme’s cached release facts, then the affected page and image caches. Check canonical URLs for the visible counts, SEO description, SoftwareApplication version, screenshot bytes and demo links. Confirm the monitoring service sees every expected demo on the new version.
+
+See the [2.7.0 release record](../docs/releases/2.7.0.md) for the checks completed on Unapp.
