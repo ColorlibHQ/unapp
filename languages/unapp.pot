@@ -2,7 +2,7 @@
 # This file is distributed under the GNU General Public License v3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Unapp 2.7.0\n"
+"Project-Id-Version: Unapp 2.7.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/unapp\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -15816,4 +15816,105 @@ msgstr ""
 #: styles/typography/typography-5-geometric.json
 msgctxt "Style variation name"
 msgid "Manrope"
+msgstr ""
+
+#: inc/showcase.php:54
+#: inc/showcase.php:100
+msgid "Share your site with Colorlib"
+msgstr ""
+
+#: inc/showcase.php:55
+msgid "Share your site"
+msgstr ""
+
+#: inc/showcase.php:66
+msgid "Share your finished site with Colorlib"
+msgstr ""
+
+#: inc/showcase.php:67
+msgid "Optional, for private review only."
+msgstr ""
+
+#: inc/showcase.php:85
+msgid "Submitted for private review. Keep this theme or plugin active while Colorlib checks your site."
+msgstr ""
+
+#: inc/showcase.php:86
+msgid "Colorlib verified your site. It is visible only in the team’s private showcase."
+msgstr ""
+
+#: inc/showcase.php:87
+msgid "Submission could not be confirmed. Check the status or try sending it again."
+msgstr ""
+
+#: inc/showcase.php:90
+msgid "Your site has been removed from the showcase."
+msgstr ""
+
+#: inc/showcase.php:91
+msgid "There is no longer a matching submission."
+msgstr ""
+
+#: inc/showcase.php:92
+msgid "Colorlib could not confirm the request. Your local details are saved so you can retry."
+msgstr ""
+
+#: inc/showcase.php:93
+msgid "This address is already submitted or the review queue is full. No new submission was made."
+msgstr ""
+
+#: inc/showcase.php:94
+msgid "Check that your site has a public HTTPS address and uses a supported Colorlib theme."
+msgstr ""
+
+#: inc/showcase.php:105
+msgid "Your submission"
+msgstr ""
+
+#: inc/showcase.php:105
+msgid "Show us what you built"
+msgstr ""
+
+#: inc/showcase.php:106
+msgid "Only the Colorlib team can review your submission. Sharing is optional and does not affect updates. Your site will not be published in a public gallery."
+msgstr ""
+
+#: inc/showcase.php:108
+msgid "Sharing is available for public HTTPS production sites running a supported Colorlib theme."
+msgstr ""
+
+#: inc/showcase.php:110
+msgid "Website"
+msgstr ""
+
+#: inc/showcase.php:111
+msgid "Theme"
+msgstr ""
+
+#: inc/showcase.php:112
+msgid "We send the address and theme shown above, your consent and random submission credentials to updates.colorlib.com. A special verification link on your site shows a code to the reviewer. No email, login or update identifier is included."
+msgstr ""
+
+#: inc/showcase.php:113
+msgid "Pending submissions expire after 30 days. Verified sites stay until removed. You can withdraw here at any time. Withdraw before switching themes or removing this feature."
+msgstr ""
+
+#: inc/showcase.php:120
+msgid "Check status"
+msgstr ""
+
+#: inc/showcase.php:121
+msgid "Withdraw site"
+msgstr ""
+
+#: inc/showcase.php:126
+msgid "I manage this website and agree to share it with Colorlib for private review."
+msgstr ""
+
+#: inc/showcase.php:127
+msgid "Submit my site"
+msgstr ""
+
+#: inc/showcase.php:233
+msgid "You cannot manage this submission."
 msgstr ""

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.7.1 — 2026-12-21
+
+- Add Appearance → Share your site. Administrators can opt in to a private Colorlib review, check status and withdraw without a plugin.
+
 ## 2.7.0 — 2026-12-15
 
 - Give all 19 starters distinct site styles, headers and footers. Add industry-specific introductions to 59 supporting pages and vary the blog, archive and article layouts. Refresh starter thumbnails.

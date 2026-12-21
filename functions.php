@@ -805,3 +805,5 @@ if ( ! function_exists( 'unapp_modern_supports' ) ) {
 	}
 	add_action( 'after_setup_theme', 'unapp_modern_supports', 20 );
 }
+
+require get_parent_theme_file_path( 'inc/showcase.php' );
